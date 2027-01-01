@@ -1,0 +1,73 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# auku_ • runtime selection. These results are data, never shell commands.
+# Event 0 returns the menu name, layer request and execution label.
+# A value of -1 delegates placement to the local runtime.
+ 0
+ local
+ 0
+ 1
+
+ remote
+# Event 1 maps a working context to its reply limit and input budget.
+ 1
+ 2048
+
+ long
+ 512
+
+ 3500
+
+
+long:
+ 1
+ 8192
+
+ standard
+ 1536
+
+ 14700
+
+
+standard:
+ 1024
+
+ 7700
+
+
+remote:
+# Event 2 only uses the current focus. It has no memory or chat input.
+ "You are auku_, the nu_ desktop assistant. Answer clearly in the user's language. Use plain text. You cannot see this computer, access saved facts, change settings or perform device actions. Be candid about uncertainty."
+
+
+local:
+ 1
+ 1
+
+ gpu
+ "CPU only"
+
+ 0
+
+ "CPU"
+
+
+gpu:
+ 1
+ 2
+
+ auto
+ "GPU acceleration"
+
+ 999
+
+ "GPU"
+
+
+auto:
+ "Automatic"
+
+ -1
+
+ "Auto"
+
+

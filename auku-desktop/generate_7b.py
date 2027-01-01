@@ -20,3 +20,13 @@ symbols=r.nu.notation(src,True)
 assert r.evaluate(r.nu.notation(symbols,False),0)==r.evaluate(src,0)
 (root/'auku_7B.nus').write_text(symbols,encoding='utf8',newline='\n')
 print('auku_ 7B program verified. Generated nu_ symbols and Ollama settings.')
+
+for name in ('Focus','Compute'):
+    program=(root/(name+'.nu')).read_text('utf8')
+    symbols=r.nu.notation(program,True)
+    restored=r.nu.notation(symbols,False)
+    tests=[(mode,'General') for mode in range(5)] if name=='Focus' else [(0,0),(0,1),(0,2),(1,2048),(1,4096),(1,8192),(2,0)]
+    for arguments in tests:
+        assert r.evaluate(restored,*arguments)==r.evaluate(program,*arguments)
+    (root/(name+'.nus')).write_text(symbols,encoding='utf8',newline='\n')
+    print(name+' symbol round trip passed.')

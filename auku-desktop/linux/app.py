@@ -12,6 +12,8 @@ from design import box,button,text,line,icon,setup,Mark,Composer
 from memory_ui import Memory,confirm,teach,choose_style
 import engine as e
 import profile_store
+import compute
+from voice import Voice
 
 def readable(value):
     # No HTML or Markdown loader. Keep code, strip simple emphasis in prose.
@@ -35,6 +37,11 @@ class Chat(QWidget):
     def __init__(self,path,probe=True):
         super().__init__()
         self.path=path;self.data=e.check(profile_store.load(path))
+        self.endpoint=None;self.last_run=None
+        self.voice=Voice(self)
+        self.voice.words.connect(self.insert_words)
+        self.voice.activity.connect(self.voice_mode)
+        self.voice.status.connect(self.voice_status)
         self.rows=[];self.chat=None;self.busy=False;self.serial=0;self.request=None;self.tags=None
         self.setWindowTitle('auku_');self.setObjectName('root');self.setAttribute(Qt.WA_StyledBackground,True)
         self.resize(1100,754);self.setMinimumSize(720,520)
@@ -66,6 +73,7 @@ class Chat(QWidget):
         self.expand=button('',self.collapse,'tiny','side','Show sidebar');self.expand.hide();top.addWidget(self.expand)
         self.new_small=button('',self.new_chat,'tiny','new','New chat');self.new_small.hide();top.addWidget(self.new_small)
         self.title=text('','status');self.title.setSizePolicy(QSizePolicy.Ignored,QSizePolicy.Preferred);top.addWidget(self.title,1)
+        self.compute_btn=button('',self.devices,'model','compute','Compute and devices   Ctrl+D');top.addWidget(self.compute_btn)
         self.model=button('',self.pick_model,'model','down','Local Ollama model');top.addWidget(self.model)
         self.plus_model=button('',self.add_model,'tiny','new','Add model');top.addWidget(self.plus_model)
         self.delete=button('',self.delete_current,'tiny','trash','Delete this chat');top.addWidget(self.delete)
@@ -88,6 +96,7 @@ class Chat(QWidget):
         panel.addWidget(self.input)
         toolbar=box(False,gap=6);panel.addLayout(toolbar)
         self.attach=button('',self.attach_text,'tiny','attach','Insert a UTF-8 text file');toolbar.addWidget(self.attach)
+        self.mic=button('',self.dictate,'tiny','mic','Dictate locally   Ctrl+Shift+M');toolbar.addWidget(self.mic)
         self.focus_mode=0
         self.mode=button('',self.pick_focus,'minor','down','Choose how auku_ should answer')
         toolbar.addWidget(self.mode)
@@ -106,7 +115,7 @@ class Chat(QWidget):
         v.addWidget(self.notice)
         self.ticker=QTimer(self);self.ticker.setSingleShot(True);self.ticker.timeout.connect(self.footer)
         self.part.connect(self.update_reply);self.done.connect(self.finish);self.online.connect(self.status)
-        for key,fn in [('Ctrl+N',self.new_chat),('Ctrl+L',self.input.setFocus),('Ctrl+M',self.memory),('Ctrl+B',self.collapse),('Esc',self.cancel)]:
+        for key,fn in [('Ctrl+D',self.devices),('Ctrl+Shift+M',self.dictate),('Ctrl+N',self.new_chat),('Ctrl+L',self.input.setFocus),('Ctrl+M',self.memory),('Ctrl+B',self.collapse),('Esc',self.cancel)]:
             QShortcut(QKeySequence(key),self,activated=fn)
         self.new_chat()
         if probe:self.check_ollama()
@@ -121,6 +130,55 @@ class Chat(QWidget):
     def collapse(self):
         visible=self.rail.isHidden();self.rail.setVisible(visible);self.expand.setVisible(not visible);self.new_small.setVisible(not visible)
         if visible and self.width()<835:self.resize(850,self.height())
+    def devices(self):
+        if self.busy:return
+        self.voice.stop()
+        from compute_ui import Settings
+        dlg=Settings(self)
+        dark_title(dlg)
+        if dlg.exec():
+            self.endpoint=dlg.endpoint
+            self.data['compute']=compute.local_settings(dlg.prefs)
+            self.controls()
+            self.footer()
+            self.persist()
+        dlg.endpoint=None
+        dlg.deleteLater()
+        self.input.setFocus()
+    def voice_status(self,message):
+        if self.voice.mode:
+            self.ticker.stop()
+            self.notice.setText(message)
+        else:self.flash(message)
+    def voice_mode(self,mode):
+        if not hasattr(self,'mic'):return
+        active=bool(mode)
+        self.mic.setIcon(icon('stop' if active else 'mic'))
+        hint={'recording':'Stop recording and transcribe','transcribing':'Cancel transcription','speaking':'Stop reading aloud'}.get(mode,'Dictate locally   Ctrl+Shift+M')
+        self.mic.setToolTip(hint);self.mic.setAccessibleName(hint)
+        self.activate()
+    def dictate(self):
+        if self.busy:return
+        if self.voice.mode=='recording':self.voice.transcribe()
+        elif self.voice.mode:self.voice.stop();self.footer()
+        else:self.voice.record(compute.local_settings(self.data.get('compute'))['input'])
+    def insert_words(self,words):
+        old=self.input.toPlainText()
+        self.fill(old+(' ' if old and not old[-1].isspace() else '')+words)
+    def read_aloud(self,value):
+        if self.busy:return
+        if self.voice.mode:self.voice.stop();self.footer()
+        else:self.voice.read(value,compute.local_settings(self.data.get('compute'))['output'])
+    def review(self,query):
+        from compute_ui import Review
+        if e.secret(query):
+            raise ValueError('This may contain a private detail. Remove it or use local processing.')
+        outbound=compute.draft(self.endpoint,query,e.focus(self.focus_mode)[2])
+        dialog=Review(self,outbound)
+        dark_title(dialog)
+        approved=dialog.exec()
+        dialog.deleteLater()
+        return outbound if approved else None
     def check_ollama(self):
         def probe():
             try:found=e.Request().tags()
@@ -130,6 +188,9 @@ class Chat(QWidget):
         self.connection.setText(' Checking Ollama');threading.Thread(target=probe,daemon=True).start()
     def status(self,found):
         self.tags=found
+        if self.endpoint:
+            self.connection.setText(' Local Ollama off' if found is None else ' Local Ollama on')
+            self.footer();return
         if found is None:
             self.connection.setText(' Ollama offline');self.flash('Open Ollama, then click “Ollama offline” to reconnect. nu_ tools still work.',10000)
         elif self.data['model'] not in found:
@@ -137,6 +198,7 @@ class Chat(QWidget):
         else:
             self.connection.setText(' nu_ model available' if found==[e.SMALL] else ' Ollama connected');self.footer()
     def pick_model(self):
+        if self.endpoint:self.devices();return
         menu=QMenu(self)
         for name,(label,_) in e.MODELS.items():
             a=menu.addAction(label+('   ·   unavailable' if self.tags is not None and name not in self.tags else ''))
@@ -159,7 +221,11 @@ class Chat(QWidget):
         except Exception:
             QMessageBox.warning(self,'Could not save changes','Your changes are only in this window. Check free space or delete old chats before closing.');return False
     def footer(self):
-        if self.data['learning']:
+        if self.voice.mode:return
+        if self.endpoint:
+            save='Chat saved locally.' if self.data['learning'] else 'Temporary chat.'
+            self.notice.setText(self.endpoint.title+' · Review each prompt before sending. '+save)
+        elif self.data['learning']:
             self.notice.setText('Chats and learning stay on this PC. News uses public feeds.')
         else:self.notice.setText('Temporary chat. Saved memories and styles are paused.')
     def flash(self,msg,delay=4500):
@@ -167,18 +233,27 @@ class Chat(QWidget):
     def controls(self):
         self.learn.setText('  Learning '+('on' if self.data['learning'] else 'paused'))
         self.learn.setToolTip('Pause learning and use temporary chat' if self.data['learning'] else 'Resume learning and chat history')
-        self.model.setText('  '+e.MODELS[self.data['model']][0][:31].replace('&','&&'))
+        target=compute.local_settings(self.data.get('compute'))
+        label=self.endpoint.title if self.endpoint else compute.policy(0,target['device'])[2]
+        self.compute_btn.setIcon(icon('globe' if self.endpoint else 'compute'))
+        self.compute_btn.setText('  '+(label if self.endpoint else 'Compute · '+label))
+        self.compute_btn.setAccessibleName('Compute and devices · '+label)
+        title=self.endpoint.model if self.endpoint else e.MODELS[self.data['model']][0]
+        self.model.setText('  '+(title[:20]+'…' if len(title)>21 else title).replace('&','&&'))
+        self.model.setToolTip(title+' · '+label)
+        self.model.setAccessibleName('Choose model · '+title)
+        self.plus_model.setVisible(not self.endpoint)
         self.delete.setVisible(self.chat is not None)
         title=e.clean(self.chat[0]['q']) if self.chat else ''
         self.title.setText('Temporary chat' if not self.data['learning'] else title[:38].rstrip()+'…' if len(title)>38 else title)
         self.hint.setText('Shift + Enter for a new line' if not self.busy else 'Replying…')
-        for widget in (self.mem,self.learn,self.model,self.plus_model,self.mode,self.delete,self.recent,self.attach):widget.setEnabled(not self.busy)
+        for widget in (self.mem,self.learn,self.compute_btn,self.mic,self.model,self.plus_model,self.mode,self.delete,self.recent,self.attach):widget.setEnabled(not self.busy)
         self.submit_button.setIcon(icon('stop' if self.busy else 'send','#111111',21))
         self.submit_button.setToolTip('Stop reply' if self.busy else 'Send message   Enter')
         self.submit_button.setAccessibleName('Stop reply' if self.busy else 'Send message')
         self.activate()
     def activate(self):
-        self.submit_button.setEnabled(self.busy or bool(self.input.toPlainText().strip()))
+        self.submit_button.setEnabled(self.busy or (self.voice.mode not in ('recording','transcribing') and bool(self.input.toPlainText().strip())))
     def attach_text(self):
         file,_=QFileDialog.getOpenFileName(self,'Insert text','','Text (*.txt *.nu *.md *.csv *.py *.json *.js *.html *.css);;All files (*)')
         if not file:return
@@ -244,6 +319,7 @@ class Chat(QWidget):
     def chat_menu(self,pos):
         item=self.recent.itemAt(pos)
         if not item or self.busy:return
+        self.voice.stop();self.footer()
         chat=self.data['chats'][item.data(Qt.UserRole)]
         menu=QMenu(self);menu.addAction('Delete chat',lambda:self.delete_chat(chat))
         menu.exec(self.recent.mapToGlobal(pos))
@@ -297,6 +373,7 @@ class Chat(QWidget):
         def copy():
             QApplication.clipboard().setText(row['a']);self.flash('Copied')
         tools.addWidget(button('',copy,'tiny','copy','Copy reply'))
+        tools.addWidget(button('',lambda:self.read_aloud(row['a']),'tiny','sound','Read aloud on selected speaker'))
         if self.data['learning'] and row.get('topic'):
             idx=row['style'];key=row['topic']
             up=button('',None,'tiny','up','More replies in this style')
@@ -319,13 +396,22 @@ class Chat(QWidget):
         if self.busy:self.cancel()
         else:self.submit()
     def submit(self):
-        if self.busy:return
+        if self.busy or self.voice.mode in ('recording','transcribing'):return
+        if self.voice.mode:self.voice.stop();self.footer()
         q=self.input.toPlainText().strip()
         if not q:return
+        if self.endpoint and self.endpoint.key and self.endpoint.key in q:
+            self.flash('Remove the session key from the message.',8000);return
         try:
             job=e.local(self.data,q,self.focus_mode)
+            if self.endpoint and e.norm(q) in ('what model are you','what model are you using','who are you','name and size'):
+                job={'a':'I’m auku_. The selected provider is '+self.endpoint.title+' and the model is '+self.endpoint.model+'. I ask before sending each message.', 'label':'auku_'}
             if job.get('job')=='chat':
-                job['turns']=e.messages(job,q,self.rows)
+                if self.endpoint:
+                    reviewed=self.review(q)
+                    if reviewed is None:self.input.setFocus();return
+                    job=dict(job='remote',outbound=reviewed,label=self.endpoint.title+' · '+self.endpoint.model[:29])
+                else:job['turns']=e.messages(job,q,self.rows)
         except ValueError as ex:self.flash(str(ex));return
         except Exception:self.flash('Could not process that message. Try shorter text.');return
         self.landing(False);self.input.clear()
@@ -337,15 +423,21 @@ class Chat(QWidget):
         self.serial+=1;number=self.serial;self.busy=True;self.controls()
         if 'a' in job:
             self.finish(number,job);return
-        self.request=req=e.Request()
+        self.request=req=compute.RemoteRequest() if job['job']=='remote' else e.Request()
         if job['job']=='news':self.message.setText('Checking public news feeds…')
         def work():
             try:
                 if job['job']=='news':
                     answer,links=e.read_news(job)
+                elif job['job']=='remote':
+                    try:answer=req.chat(job['outbound'],lambda s:self.part.emit(number,s));links=[]
+                    except Exception as exc:raise ValueError(compute.failure(exc)) from None
                 else:
                     answer=req.chat(job,job['turns'],lambda s:self.part.emit(number,s));links=[]
                 outcome={'a':answer,'links':links}
+                if job['job']=='chat':
+                    outcome['requested']=job['compute']['device']
+                    outcome['measured']=getattr(req,'placement',None)
             except (OSError,ConnectionError):
                 outcome={'error':'Could not reach Ollama. Open Ollama and try again.' if job['job']=='chat' else 'News feeds are unavailable.'}
             except ValueError as exc:outcome={'error':str(exc)}
@@ -367,6 +459,17 @@ class Chat(QWidget):
             if not self.input.toPlainText():self.fill(self.pending['q'])
             self.controls();self.bottom();self.input.setFocus();return
         row=self.pending;row['a']=out['a']
+        if 'requested' in out:
+            actual=out['measured']
+            chosen=compute.policy(0,out['requested'])[2]
+            self.last_run='Automatic placement. Refresh Hardware to see the loaded model.' if chosen=='Auto' else 'Requested '+chosen+'. Placement was unavailable.'
+            if actual:
+                used,mb,ctx=actual
+                self.last_run=f'{used}   ·   {mb:,} MiB in VRAM'+(f'   ·   {ctx:,} tokens' if type(ctx) is int else '   ·   native runtime')
+                self.flash(self.last_run,6000)
+                if (chosen=='GPU' and used=='CPU') or (chosen=='CPU' and used!='CPU'):
+                    self.flash('Requested '+chosen+', Ollama reported '+used+'. See Hardware in Compute.',12000)
+            elif chosen!='Auto':self.flash(self.last_run,7000)
         if out.get('links'):row['links']=out['links']
         self.message.setText(readable(row['a']));self.actions(self.layout_now,row)
         self.rows.append(row)
@@ -378,6 +481,7 @@ class Chat(QWidget):
             self.persist()
         self.controls();self.refresh_list();self.bottom();self.input.setFocus()
     def cancel(self):
+        if self.voice.mode:self.voice.stop();self.footer()
         if not self.busy:return
         self.serial+=1;self.busy=False
         if self.request:self.request.stop();self.request=None
@@ -385,7 +489,7 @@ class Chat(QWidget):
         if not self.input.toPlainText():self.fill(self.pending['q'])
         self.controls();self.input.setFocus()
     def closeEvent(self,ev):
-        self.cancel();super().closeEvent(ev)
+        self.cancel();self.endpoint=None;super().closeEvent(ev)
 
 def main():
     os.umask(0o077)

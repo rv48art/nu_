@@ -7,7 +7,7 @@ repo=here.parent
 if len(sys.argv)!=2 or sys.argv[1] not in ('windows','linux'):
     raise SystemExit('Run python prepare.py windows or python prepare.py linux')
 platform=sys.argv[1]
-out=here/'out'/'1.2'/platform
+out=here/'out'/'1.3'/platform
 if out.exists():raise SystemExit('Keep your old work. Use a fresh checkout or rename the previous output first.')
 def copy(src,rel):
     dest=out/rel

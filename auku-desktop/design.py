@@ -8,6 +8,9 @@ from PySide6.QtSvg import QSvgRenderer
 from pathlib import Path
 import math, struct
 GLYPHS={
+ 'compute':'M5 5h14v14H5z M9 9h6v6H9z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3',
+ 'mic':'M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0zM5 10v2a7 7 0 0 0 14 0v-2m-7 9v3m-3 0h6',
+ 'sound':'M3 9h4l5-4v14l-5-4H3z M16 9a5 5 0 0 1 0 6M19 6a9 9 0 0 1 0 12',
  'new':'M12 5v14 M5 12h14',
  'close':'M6 6l12 12M6 18L18 6',
  'send':'M12 20V4m-7 7 7-7 7 7',

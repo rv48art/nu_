@@ -1,0 +1,69 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# auku_ 7B • focus for one conversation
+# Input 0 is the user's selection. Input 1 is the inferred topic.
+# Return the title, learning topic, guidance and composer hint.
+ 0
+ 1
+
+ write
+ "Explain"
+
+ "Knowledge"
+
+ "Start with an intuitive explanation in plain language. Use one concrete example. Define any necessary specialist terms and distinguish assumptions from facts."
+
+ "What would you like to understand?"
+
+
+write:
+ 0
+ 2
+
+ code
+ "Write"
+
+ "Creative"
+
+ "Draft the actual text for the intended reader. Preserve names, facts and voice. Use a short placeholder for any essential fact you do not know. Return the draft first."
+
+ "What should we write, and for whom?"
+
+
+code:
+ 0
+ 3
+
+ plan
+ "Code"
+
+ "Code"
+
+ "Address the programming task directly. Use the user's language or framework. Include a small verification case and its expected result. Distinguish tested facts from predictions."
+
+ "Describe a feature or paste a bug…"
+
+
+plan:
+ 0
+ 4
+
+ auto
+ "Plan"
+
+ "How-to"
+
+ "Identify the desired result and work backwards to a short ordered plan. Surface the main dependency, give one concrete first action, and include a way to check completion."
+
+ "What do you want to get done?"
+
+
+auto:
+ "Auto"
+
+ 1
+
+ ""
+
+ "Message auku_"
+
+

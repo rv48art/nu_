@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Memory and learning settings. Edits are explicit and per Windows user."""
+"""Memory and learning settings. Edits are explicit and stored in the local user profile."""
 from PySide6.QtWidgets import (QDialog,QMessageBox,QInputDialog,QListWidget,
     QLineEdit,QMenu,QListWidgetItem,QAbstractItemView)
 from PySide6.QtCore import Qt
@@ -64,7 +64,15 @@ class Memory(QDialog):
     def update_view(self):
         on=self.data['learning']
         self.toggle.setText('Pause learning' if on else 'Resume learning')
-        self.hint.setText(('Learning is on. Memories, ratings and recent chats are saved under your Windows account. Up to six saved details go to local Ollama per chat message. ' if on else 'Learning is paused. New chats are temporary. Saved memories and styles are not used until you resume. ')+'Deleting a memory leaves any mentions in previous chats.')
+        if on:
+            status = 'Learning is on. Memories, ratings and recent chats are saved in your local profile. '
+            if self.owner.endpoint is None:
+                status += 'Local Ollama can use up to six saved details per reply. '
+            else:
+                status += 'Cloud requests include the approved message and focus instructions. Stored memories and chat history are left out. '
+        else:
+            status = 'Learning is paused. New chats are temporary. Saved memories and styles stay off until you resume. '
+        self.hint.setText(status + 'Deleting a memory leaves mentions in earlier chats.')
         self.saved.setText(f"Memories  {len(self.data['facts'])}/{e.LIMIT}")
         self.add.setEnabled(on)
         self.list.clear()

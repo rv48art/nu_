@@ -20,6 +20,34 @@ class AssistantTests(unittest.TestCase):
         self.data = e.default_data()
         self.enterContext(patch("socket.create_connection", side_effect=AssertionError("Offline test")))
 
+    def test_native_thread_cap_and_timeout(self):
+        request = e.Request()
+        turns = [{'role':'user','content':'hello'}]
+        with patch.object(e.subprocess, 'Popen') as start, patch.object(request, '_warm_live_model'):
+            worker = start.return_value
+            worker.communicate.return_value=(b'hello',None)
+            worker.returncode=0
+            events=[]
+            self.assertEqual('hello', request.native_small(turns,32,events.append))
+            self.assertEqual('8', start.call_args.args[0][-1])
+            self.assertIn('8 threads',events[-1])
+            worker.returncode=4
+            with self.assertRaisesRegex(ValueError,'time limit'):
+                request.native_small(turns,1)
+            self.assertEqual('1', start.call_args.args[0][-1])
+
+    def test_live_medium_warmup_can_stop_before_generation(self):
+        with tempfile.TemporaryDirectory() as directory:
+            p=Path(directory)/'model'
+            p.write_bytes(b'local test only')
+            request = e.Request()
+            with patch.object(e,'NU_MODEL',p), patch.object(Path,'is_dir',return_value=True), patch.object(e.subprocess,'Popen') as start:
+                def on_progress(s):
+                    self.assertIn('live media',s)
+                    request.stopped.set()
+                self.assertEqual('',request.native_small([],3,on_progress))
+                start.assert_not_called()
+
     def test_direct_answers_and_actions(self):
         self.assertIn("auku_", e.local(self.data, "Who are you?")["a"])
         self.assertRegex(e.local(self.data, "What time is it?")["a"], r"\d\d:\d\d")

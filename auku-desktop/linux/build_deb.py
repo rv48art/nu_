@@ -4,7 +4,7 @@ from pathlib import Path
 import hashlib,io,tarfile,lzma
 root=Path(__file__).resolve().parent
 epoch=1798761600
-name='auku-desktop_1.2.0-1_all.deb'
+name='auku-desktop_1.3.0-3_all.deb'
 payload={}
 prefix='usr/lib/auku-desktop/'
 def add(path,blob,mode=0o644):
@@ -15,17 +15,17 @@ for folder in ('shared','sdk','studio','oidar'):
         if path.is_file() and '__pycache__' not in path.parts:
             assert path.resolve().is_relative_to(root)
             add(prefix+path.relative_to(root).as_posix(),path.read_bytes())
-for file in ['app.py','engine.py','memory_ui.py','profile_store.py','design.py','auku_.ico','Modelfile.7b','auku_7B.nu','auku_7B.nus','model_ui.py','Focus.nu']:
+for file in ['app.py','engine.py','memory_ui.py','profile_store.py','design.py','auku_.ico','Modelfile.7b','auku_7B.nu','auku_7B.nus','model_ui.py','Focus.nu','Compute.nu','Compute.nus','Focus.nus','compute.py','compute_ui.py','hardware.py','voice.py']:
     add(prefix+file,(root/file).read_bytes())
 for file in ['LICENSE','FREEWARE.md','NOTICE.md','README.md']:
     add('usr/share/doc/auku-desktop/'+file,(root/file).read_bytes())
-add('usr/share/doc/auku-desktop/copyright',b'nu_ OS / auku_ Desktop. GPL-3.0-or-later. See LICENSE, NOTICE.md and /usr/lib/auku-desktop/sdk/fonts/OFL.txt. For private owner use.\n')
+add('usr/share/doc/auku-desktop/copyright',b'nu_ OS / auku_ Desktop. GPL-3.0-or-later. See LICENSE, NOTICE.md and /usr/lib/auku-desktop/sdk/fonts/OFL.txt.\n')
 add('usr/bin/auku_',b'#!/bin/sh\nexec /usr/bin/python3 -IB /usr/lib/auku-desktop/app.py\n',0o755)
 add('usr/share/applications/art.nu.auku.desktop',b'''[Desktop Entry]
 Type=Application
 Name=auku_
-GenericName=Local assistant
-Comment=Chat, learn and write nu_ code with local models
+GenericName=Desktop assistant
+Comment=Use local models, select hardware or review a cloud prompt
 Exec=auku_
 Icon=art.nu.auku
 Terminal=false
@@ -36,16 +36,18 @@ StartupNotify=false
 add('usr/share/icons/hicolor/256x256/apps/art.nu.auku.png',(root/'auku_.png').read_bytes())
 size=sum((len(b)+1023)//1024 for b,_ in payload.values())
 control=f"""Package: auku-desktop
-Version: 1.2.0-1
+Version: 1.3.0-3
 Architecture: all
 Section: utils
 Priority: optional
 Installed-Size: {size}
 Maintainer: nu_ OS <desktop@nu.invalid>
 Depends: python3 (>= 3.11), python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtwidgets, python3-pyside6.qtsvg, qt6-qpa-plugins, libsodium23, ca-certificates
-Description: auku_ local desktop assistant for nu_ OS
+Recommends: python3-pyside6.qtmultimedia, espeak-ng
+Description: auku_ desktop assistant for nu_ OS
  Local Qwen chat via Ollama, native nu_ examples, saved memories and
- feedback-based response styles. Language model weights are separate.
+ device selection, optional voice and reviewed cloud prompts.
+ Language model weights and provider credentials are separate.
 """
 def pack(entries):
     buff=io.BytesIO()
