@@ -1,0 +1,81 @@
+# user phrase	intent	optional argument
+Open Calendar.	open	Calendar
+Launch Notes	open	Notes
+Hey Auku, can you please open Settings?	open	Settings
+Open Camera please.	open	Camera
+start the clock	open	the clock
+pair my Bluetooth headphones	bluetooth
+please connect my headset	bluetooth
+Connect my earbuds	bluetooth
+Connect to my speaker	bluetooth
+connect a device	devices
+devices	devices
+cast to tv	cast
+mirror	cast
+connect to wi-fi	wifi
+open Wi‑Fi settings	wifi
+connect Bluetooth and WiFi	devices
+What is Bluetooth?	knowledge
+Play music	play
+play my music	play
+Pause music	pause
+Stop the music	stop
+Play the song An Example by Me	song	An Example by Me
+play My Favourite Song	song	My Favourite Song
+resume music	resume
+Go home	chat
+Play file	file
+choose a file	file
+pick audio	file
+play local music	file
+music	player
+music controls	player
+next song	next
+previous track	previous
+skip	next
+next Tuesday	chat
+play the violin	song	the violin
+web	web	
+web search for clouds	web	clouds
+search web for rain	web	rain
+search the web for E=mc²	web	E=mc²
+search online for mountains	web	mountains
+look up Europa	web	Europa
+who is Ada Lovelace?	knowledge
+Can you explain calculus?	knowledge
+tell me about Mars	knowledge
+What’s a rainbow?	knowledge
+summarize the book	summary	the book
+summarise: flowers need water.	summary	flowers need water.
+read book	summary
+read aloud	speak
+read that	speak
+read my messages	decline
+translate hello to French	translate	hello to French
+Translate: مرحبا إلى اليابانية	translate	مرحبا إلى اليابانية
+Translate good morning please to German	translate	good morning please to German
+text jane	decline
+send money	decline
+install a game	decline
+erase everything	decline
+open	chat
+I said open camera	chat
+I said play music	chat
+without opening anything	chat
+I read a book about Cast	chat
+do not launch a game	chat
+summarize open Guard	summary	open Guard
+translate stop the music into French	translate	stop the music into French
+Read this article	chat
+Auku, stop	stop
+play the next song	next
+play the previous track	previous
+play previous song	previous
+play the next chapter	song	the next chapter
+play next	next
+play back to black	song	back to black
+play the next song from my library	song	the next song from my library
+please play next song	next
+Hey auku_, open Settings	open	Settings
+auku_ stop	stop
+auku underscore open Calendar	open	Calendar

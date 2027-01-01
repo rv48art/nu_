@@ -1,0 +1,2 @@
+# 1.0.20 Optical noise preview
+Adds a bounded local contrast fallback after framed and frameless recognition. A 17-pixel morphological opening estimates background illumination; two fixed contrast thresholds are attempted. Existing credential bytes and authentication are unchanged. Tested with synthetic gradients, sinusoidal textures and seeded Gaussian noise. Not general projective correction or arbitrary artwork recognition. Physical camera and storage validation remain outstanding.

@@ -1,0 +1,42 @@
+[Unit]
+Description=nu_ Guard on-access file protection
+After=nu-scanner.service
+Wants=nu-scanner.service
+PartOf=nu-scanner.service
+StartLimitIntervalSec=600
+StartLimitBurst=8
+
+[Service]
+Type=exec
+Environment=LD_LIBRARY_PATH=/var/lib/nu-engine/current/lib
+ExecStart=/usr/bin/python3 -I /usr/lib/nu-os/guard/watch.py
+Restart=always
+RestartSec=10
+TimeoutStopSec=30
+PrivateNetwork=yes
+ProtectHome=read-only
+RestrictAddressFamilies=AF_UNIX
+CapabilityBoundingSet=CAP_SYS_ADMIN CAP_DAC_READ_SEARCH CAP_DAC_OVERRIDE
+UMask=0077
+TasksMax=48
+MemoryMax=320M
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectControlGroups=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+ProtectClock=yes
+ProtectHostname=yes
+LockPersonality=yes
+RestrictSUIDSGID=yes
+RestrictRealtime=yes
+RestrictNamespaces=yes
+SystemCallArchitectures=native
+RemoveIPC=yes
+LimitCORE=0
+
+[Install]
+WantedBy=multi-user.target

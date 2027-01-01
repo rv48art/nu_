@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=nu_ Create
+Icon=applications-graphics
+Exec=/usr/local/bin/nu_ create
+Terminal=false
+StartupNotify=true
+Categories=Development;Graphics;

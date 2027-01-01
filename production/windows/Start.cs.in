@@ -1,0 +1,163 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Private Windows desktop bridge. The build evaluates both forms of Startup.nu.
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.IO;
+using System.Reflection;
+using System.Security.Cryptography;
+using System.Text;
+using System.Windows.Forms;
+
+[assembly: AssemblyTitle("nu_ OS for Windows")]
+[assembly: AssemblyProduct("nu_ OS")]
+[assembly: AssemblyVersion("2.1.0.4")]
+[assembly: AssemblyFileVersion("2.1.0.4")]
+[assembly: AssemblyInformationalVersion("2.1 RC4")]
+
+internal static class Start {
+    const string Name = "nu_ OS 2.1 RC4";
+    const string Binary = "Start nu_ OS.exe";
+    static readonly string Root = AppDomain.CurrentDomain.BaseDirectory;
+    static readonly UTF8Encoding Strict = new UTF8Encoding(false, true);
+
+    static string Local(string entry) {
+        string path = Root;
+        foreach (string part in entry.Split('/')) {
+            if (part.Length == 0 || part == "." || part == ".." ||
+                part.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0)
+                throw new InvalidDataException("Unexpected workspace path.");
+            path = Path.Combine(path, part);
+            if ((File.GetAttributes(path) & FileAttributes.ReparsePoint) != 0)
+                throw new InvalidDataException("Linked workspace file. " + entry);
+        }
+        return path;
+    }
+    static string Digest(string entry) {
+        using (var stream = new FileStream(Local(entry), FileMode.Open, FileAccess.Read,
+                                          FileShare.Read, 1048576, FileOptions.SequentialScan))
+        using (var h = SHA256.Create()) {
+            return BitConverter.ToString(h.ComputeHash(stream)).Replace("-", "").ToLowerInvariant();
+        }
+    }
+
+    // The full inventory is inside this executable. A separate editable file
+    // cannot authorize a different script or runtime. Verify the archive itself
+    // against a trusted copy before use. This check is not a publisher signature.
+    static int CheckFiles(bool all) {
+        var entries = new Dictionary<string, string>(StringComparer.Ordinal);
+        using (var file = Assembly.GetExecutingAssembly().GetManifestResourceStream("nu.inventory"))
+        using (var input = new StreamReader(file, Strict, false)) {
+            string item;
+            while ((item = input.ReadLine()) != null)
+                entries.Add(item.Substring(68), item.Substring(0, 64));
+        }
+        if (!entries.ContainsKey("runtime/pythonw.exe") ||
+            !entries.ContainsKey("studio/desktop.py") ||
+            !entries.ContainsKey("sdk/fonts/NuMono-Regular.ttf"))
+            throw new InvalidDataException("Incomplete runtime inventory.");
+        entries.Add(Binary, Digest(Binary));
+        var index = new FileInfo(Local("SHA256SUMS"));
+        if (index.Length < 1000 || index.Length > 300000)
+            throw new InvalidDataException("Invalid length of SHA256SUMS.");
+        var known = new HashSet<string>(StringComparer.Ordinal);
+        foreach (var line in File.ReadLines(index.FullName, Strict)) {
+            if (line.Length < 69 || line.Substring(64, 4) != "  ./")
+                throw new InvalidDataException("Invalid SHA256SUMS.");
+            string name = line.Substring(68), expected;
+            if (!known.Add(name) || !entries.TryGetValue(name, out expected) ||
+                expected != line.Substring(0, 64))
+                throw new InvalidDataException("Inventory mismatch. " + name);
+        }
+        if (known.Count != entries.Count)
+            throw new InvalidDataException("Incomplete SHA256SUMS.");
+        CheckDirectory("", known);
+        foreach (string folder in new [] { "runtime", "studio", "sdk", "tools", "desktop/bin", "shared", "oidar" })
+            CheckDirectory(folder, known);
+        int count = 0;
+        foreach (var entry in entries) {
+            string name = entry.Key;
+            bool runtime = name.StartsWith("runtime/", StringComparison.Ordinal)
+                || name.StartsWith("studio/", StringComparison.Ordinal)
+                || name.StartsWith("shared/", StringComparison.Ordinal)
+                || name.StartsWith("oidar/", StringComparison.Ordinal)
+                || name.StartsWith("sdk/", StringComparison.Ordinal)
+                || name.StartsWith("tools/", StringComparison.Ordinal)
+                || name == "desktop/bin/nu-model.exe" || name == "volt/Windows.nu";
+            if (!runtime && !all) continue;
+            if (!String.Equals(Digest(name), entry.Value, StringComparison.Ordinal))
+                throw new InvalidDataException("Changed file. " + name);
+            count++;
+        }
+        return count;
+    }
+
+    static void CheckDirectory(string folder, HashSet<string> expected) {
+        string path = folder.Length == 0 ? Root : Local(folder);
+        foreach (var item in Directory.EnumerateFileSystemEntries(path)) {
+            string key = (folder.Length == 0 ? "" : folder + "/") + Path.GetFileName(item);
+            FileAttributes kind = File.GetAttributes(item);
+            if ((kind & FileAttributes.Directory) != 0) {
+                if (folder.Length == 0 || !HasChildren(expected, key)) continue;
+                if ((kind & FileAttributes.ReparsePoint) != 0)
+                    throw new InvalidDataException("Linked runtime directory. " + key);
+                CheckDirectory(key, expected);
+                continue;
+            }
+            if (expected.Contains(key)) continue;
+            switch (Path.GetExtension(key).ToLowerInvariant()) {
+                case ".dll": case ".pyd": case ".py": case ".pyc": case ".pyo":
+                case ".pyw": case ".pth": case "._pth": case ".exe": case ".config":
+                    throw new InvalidDataException("Unexpected file in the application folder. " + key);
+            }
+        }
+    }
+
+    static bool HasChildren(HashSet<string> expected, string prefix) {
+        foreach (string name in expected)
+            if (name.StartsWith(prefix + "/", StringComparison.OrdinalIgnoreCase)) return true;
+        return false;
+    }
+
+    static string Mode(string value) {
+        switch (value) {
+            case "": return "";
+            // @NU_ENTRY_POINTS@
+            default: throw new ArgumentException("Choose a nu_ shortcut or start Home.");
+        }
+    }
+    [STAThread] static int Main(string[] args) {
+        bool verify = args.Length == 1 && args[0] == "--verify";
+        bool inspect = args.Length == 1 && args[0] == "--inspect";
+        bool check = args.Length == 1 && args[0] == "--check-startup";
+        try {
+            if (args.Length > 1)
+                throw new ArgumentException("Select only one nu_ app.");
+            int total = CheckFiles(verify || inspect);
+            if (inspect) MessageBox.Show(total + " files match the application inventory.\n\nThis checks the supplied files. Use Windows Security for antivirus status.",
+                Name, MessageBoxButtons.OK, MessageBoxIcon.Information);
+            if (verify || inspect || check) return 0;
+            string mode = Mode(args.Length == 0 ? "" : args[0]);
+            var launch = new ProcessStartInfo(Local("runtime/pythonw.exe"),
+                @"-IB -X utf8 studio\desktop.py" + mode) {
+                WorkingDirectory = Root, UseShellExecute = false
+            };
+            foreach (string name in new [] { "PYTHONHOME", "PYTHONPATH", "QT_PLUGIN_PATH",
+                    "QT_QPA_PLATFORM_PLUGIN_PATH", "QML_IMPORT_PATH", "QML2_IMPORT_PATH",
+                    "QT_QPA_GENERIC_PLUGINS", "QT_QPA_PLATFORM", "QT_QPA_PLATFORMTHEME",
+                    "QT_QUICK_CONTROLS_STYLE_PATH", "QT_STYLE_OVERRIDE" })
+                launch.EnvironmentVariables.Remove(name);
+            using (var desktop = Process.Start(launch)) {
+                desktop.WaitForExit();
+                if (desktop.ExitCode != 0)
+                    throw new ApplicationException("The desktop closed unexpectedly.");
+            }
+            return 0;
+        } catch (Exception ex) {
+            if (!verify && !check)
+                MessageBox.Show(ex.Message + "\n\nKeep your files. Extract a verified copy to a new folder.",
+                    Name, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            return 1;
+        }
+    }
+}

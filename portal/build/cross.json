@@ -1,0 +1,226 @@
+[
+  {
+    "name": "binutils-riscv64-linux-gnu",
+    "version": "2.44-3",
+    "url": "https://deb.debian.org/debian/pool/main/b/binutils/binutils-riscv64-linux-gnu_2.44-3_amd64.deb",
+    "size": 1428404,
+    "sha256": "a7e5304f538357983164454ae2ccc7b9bfb8023f54ec6be4e682c6d8067f76ab"
+  },
+  {
+    "name": "bison",
+    "version": "2:3.8.2+dfsg-1+b2",
+    "url": "https://deb.debian.org/debian/pool/main/b/bison/bison_3.8.2+dfsg-1+b2_amd64.deb",
+    "size": 1169636,
+    "sha256": "ce6eb1f7aad18850e32d223a68f54bcbe756d74f138c8ec5460ad9d220f4d335"
+  },
+  {
+    "name": "cpp-14-riscv64-linux-gnu",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/cpp-14-riscv64-linux-gnu_14.2.0-19cross1_amd64.deb",
+    "size": 13271660,
+    "sha256": "7b188d1754125dbb1553c50a7419bbb88da689a26858f517ba38c3cfbef7e9cb"
+  },
+  {
+    "name": "cpp-riscv64-linux-gnu",
+    "version": "4:14.2.0-1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-defaults/cpp-riscv64-linux-gnu_14.2.0-1_amd64.deb",
+    "size": 4848,
+    "sha256": "ab7df1122a3c536f57736b379523e338e162344e6fd1fdbf29d656afc8cf18f2"
+  },
+  {
+    "name": "device-tree-compiler",
+    "version": "1.7.2-2+b1",
+    "url": "https://deb.debian.org/debian/pool/main/d/device-tree-compiler/device-tree-compiler_1.7.2-2+b1_amd64.deb",
+    "size": 230060,
+    "sha256": "1d2ee77671eb76db21ad455a0e0211ece67f57c6d12b7501b92876bbcea390d6"
+  },
+  {
+    "name": "flex",
+    "version": "2.6.4-8.2+b4",
+    "url": "https://deb.debian.org/debian/pool/main/f/flex/flex_2.6.4-8.2+b4_amd64.deb",
+    "size": 423136,
+    "sha256": "75f963765232c356d0a2fb70e780dfa9de2425aca036ec60eefb7fc98a2c905b"
+  },
+  {
+    "name": "gcc-14-cross-base",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/gcc-14-cross-base_14.2.0-19cross1_all.deb",
+    "size": 44884,
+    "sha256": "a6c277ad0961c1e69bebd2509151733961ea49bb53ff64aa1dac72b5929babf0"
+  },
+  {
+    "name": "gcc-14-riscv64-linux-gnu",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/gcc-14-riscv64-linux-gnu_14.2.0-19cross1_amd64.deb",
+    "size": 25741616,
+    "sha256": "fca814820c63cd7cc7ffe6a4c63e0b4dd677028a23e1584e1eecc2e08dbfa394"
+  },
+  {
+    "name": "gcc-14-riscv64-linux-gnu-base",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/gcc-14-riscv64-linux-gnu-base_14.2.0-19cross1_amd64.deb",
+    "size": 49648,
+    "sha256": "392321d96d4fefca7a0461541ec197a8880e12590d387739878c17aee831f5d7"
+  },
+  {
+    "name": "gcc-riscv64-linux-gnu",
+    "version": "4:14.2.0-1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-defaults/gcc-riscv64-linux-gnu_14.2.0-1_amd64.deb",
+    "size": 1444,
+    "sha256": "c11880a5271fee10e123905ccb08d4337032bba10e570e438ef310432a68179f"
+  },
+  {
+    "name": "libasan8-riscv64-cross",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/libasan8-riscv64-cross_14.2.0-19cross1_all.deb",
+    "size": 2353864,
+    "sha256": "a3b94b5633851d7366db16f576c6ef9d501946695ec0292fb2857678b4a0c873"
+  },
+  {
+    "name": "libatomic1-riscv64-cross",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/libatomic1-riscv64-cross_14.2.0-19cross1_all.deb",
+    "size": 8316,
+    "sha256": "1ee832ad1b3583cc5fadf0ac9430d87d90911ed8a138a15a27dd523927d43f9e"
+  },
+  {
+    "name": "libc6-dev-riscv64-cross",
+    "version": "2.41-11cross1",
+    "url": "https://deb.debian.org/debian/pool/main/c/cross-toolchain-base/libc6-dev-riscv64-cross_2.41-11cross1_all.deb",
+    "size": 3121272,
+    "sha256": "b76e06ca31dba05b94f0b648c4896c0e74bf6c50dc35a2fe4328fd7971dc802f"
+  },
+  {
+    "name": "libc6-riscv64-cross",
+    "version": "2.41-11cross1",
+    "url": "https://deb.debian.org/debian/pool/main/c/cross-toolchain-base/libc6-riscv64-cross_2.41-11cross1_all.deb",
+    "size": 1170268,
+    "sha256": "d91109b719920cb503ec5146abd2cc4ba838da5bac4c8c84f698b86b779613eb"
+  },
+  {
+    "name": "libelf-dev",
+    "version": "0.192-4",
+    "url": "https://deb.debian.org/debian/pool/main/e/elfutils/libelf-dev_0.192-4_amd64.deb",
+    "size": 93212,
+    "sha256": "7a67f944281523d6e3c55c1797449bab223b08665cc6ad8b51293056b65d9bd6"
+  },
+  {
+    "name": "libfdt1",
+    "version": "1.7.2-2+b1",
+    "url": "https://deb.debian.org/debian/pool/main/d/device-tree-compiler/libfdt1_1.7.2-2+b1_amd64.deb",
+    "size": 19996,
+    "sha256": "8e37034d7864807ae2063efcc82fc79aad59069546212e6e0908ed67f9f7e107"
+  },
+  {
+    "name": "libgcc-14-dev-riscv64-cross",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/libgcc-14-dev-riscv64-cross_14.2.0-19cross1_all.deb",
+    "size": 5177540,
+    "sha256": "f7e759ee96231bc83e98c0f5a7a70460cabf08399a1eac23ab17f08288ff4b17"
+  },
+  {
+    "name": "libgcc-s1-riscv64-cross",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/libgcc-s1-riscv64-cross_14.2.0-19cross1_all.deb",
+    "size": 56764,
+    "sha256": "873ce7e703da35fff92aefc4b27661909529200000c2f3ee892f1aa06e072e3a"
+  },
+  {
+    "name": "libgomp1-riscv64-cross",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/libgomp1-riscv64-cross_14.2.0-19cross1_all.deb",
+    "size": 127948,
+    "sha256": "5966e60a1f1c3e02b3cf5c2e419f08138f38c928e5647210a0d937606d5024a3"
+  },
+  {
+    "name": "libitm1-riscv64-cross",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/libitm1-riscv64-cross_14.2.0-19cross1_all.deb",
+    "size": 25240,
+    "sha256": "cf05996a46f5187adf3a8ffea90add45657247d8624859c56dbe2956f7b243b7"
+  },
+  {
+    "name": "liblsan0-riscv64-cross",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/liblsan0-riscv64-cross_14.2.0-19cross1_all.deb",
+    "size": 1075984,
+    "sha256": "6e08f624200ade65a8dab7e4cf1efbef6a28c5231c6e5518618738d2ff109fb6"
+  },
+  {
+    "name": "libpkgconf3",
+    "version": "1.8.1-4",
+    "url": "https://deb.debian.org/debian/pool/main/p/pkgconf/libpkgconf3_1.8.1-4_amd64.deb",
+    "size": 36436,
+    "sha256": "85087cd04e57fd4ab7d6e816d348c335047823ab60c78878336b74f07b352ca1"
+  },
+  {
+    "name": "libstdc++6-riscv64-cross",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/libstdc++6-riscv64-cross_14.2.0-19cross1_all.deb",
+    "size": 660052,
+    "sha256": "adbe5405e1e99baa964b3d0a4f8cc1d091f484e4089243e1b9dd00d0c03aa31a"
+  },
+  {
+    "name": "libtsan2-riscv64-cross",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/libtsan2-riscv64-cross_14.2.0-19cross1_all.deb",
+    "size": 2230044,
+    "sha256": "aa2b93b80abe7129c3b7f3c9c42a55e693dd8398d5a7adaa6278be08406f709c"
+  },
+  {
+    "name": "libubsan1-riscv64-cross",
+    "version": "14.2.0-19cross1",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14-cross/libubsan1-riscv64-cross_14.2.0-19cross1_all.deb",
+    "size": 978472,
+    "sha256": "4330f9dd0a753a5374202e4c0d508cb8f3bb5f33b48f88ca2b61cea4bccb696a"
+  },
+  {
+    "name": "libzstd-dev",
+    "version": "1.5.7+dfsg-1+deb13u1",
+    "url": "https://deb.debian.org/debian-security/pool/updates/main/libz/libzstd/libzstd-dev_1.5.7+dfsg-1+deb13u1_amd64.deb",
+    "size": 371500,
+    "sha256": "b3830d44bc032361dd116f119f44bdfb22db138f444b775c85ae365563b5b87e"
+  },
+  {
+    "name": "linux-libc-dev-riscv64-cross",
+    "version": "6.12.38-1cross1",
+    "url": "https://deb.debian.org/debian/pool/main/c/cross-toolchain-base/linux-libc-dev-riscv64-cross_6.12.38-1cross1_all.deb",
+    "size": 2440048,
+    "sha256": "e8683a94aad15e044efdd862e6da7e417e80747a6636bd8d19011dc220b9e825"
+  },
+  {
+    "name": "linux-source-6.12",
+    "version": "6.12.122-1",
+    "url": "https://deb.debian.org/debian-security/pool/updates/main/l/linux/linux-source-6.12_6.12.122-1_all.deb",
+    "size": 153821836,
+    "sha256": "3472bf028ae51e39ff3459b7154f1d1cfd0fed40b9f51e5da980cc96c234ccbc"
+  },
+  {
+    "name": "m4",
+    "version": "1.4.19-8",
+    "url": "https://deb.debian.org/debian/pool/main/m/m4/m4_1.4.19-8_amd64.deb",
+    "size": 293956,
+    "sha256": "221b3e224708c1da2a1a88b6824380593579b2254ae7d914afa14cbd5d343334"
+  },
+  {
+    "name": "pkg-config",
+    "version": "1.8.1-4",
+    "url": "https://deb.debian.org/debian/pool/main/p/pkgconf/pkg-config_1.8.1-4_amd64.deb",
+    "size": 13968,
+    "sha256": "385209ba52e5c97808bbdc2fc4da22aea9020f96fbab6fbfb144921c4a31d400"
+  },
+  {
+    "name": "pkgconf",
+    "version": "1.8.1-4",
+    "url": "https://deb.debian.org/debian/pool/main/p/pkgconf/pkgconf_1.8.1-4_amd64.deb",
+    "size": 26172,
+    "sha256": "f1fcad470ca3ac80b4a0f4af6f03cd215089473996b07e508b3ee342bbb11af7"
+  },
+  {
+    "name": "pkgconf-bin",
+    "version": "1.8.1-4",
+    "url": "https://deb.debian.org/debian/pool/main/p/pkgconf/pkgconf-bin_1.8.1-4_amd64.deb",
+    "size": 30220,
+    "sha256": "54efef2aef4db5fcb5e0f5b7746465000c6a779b06f3686d0ec3d2a901b20aeb"
+  }
+]

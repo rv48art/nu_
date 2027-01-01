@@ -1,0 +1,14 @@
+{
+  "dictionary": {
+    "name": "ai",
+    "version": 1,
+    "base": "f657c7c03a06127837557e16bd0fc16dc1fd4b282e707213726f75692fe05e5f",
+    "aliases": {
+      "relu": 274,
+      "sigmoid": 275,
+      "matmul": 278,
+      "softmax": 280
+    }
+  },
+  "sha256": "2e3a99c583530cd989bf818044cbb150d8c0e00cc129a31fd694e7d076932a11"
+}

@@ -1,0 +1,20 @@
+#!/bin/bash
+set -e
+umask 077
+if [ -e /run/live/medium/live/filesystem.squashfs ]; then
+    # Locked live accounts cannot unlock a screensaver.
+    xfconf-query -c xfce4-screensaver -p /lock/enabled -n -t bool -s false || :
+    xfconf-query -c xfce4-power-manager -p /xfce4-power-manager/lock-screen-suspend-hibernate -n -t bool -s false || :
+    xset s off || :
+    xfconf-query -c xfce4-screensaver -p /saver/enabled -n -t bool -s false || :
+fi
+if [ ! -e "$HOME/.config/nu-os/initial-desktop" ]; then
+    mkdir -p "$HOME/.config/nu-os"
+    # Keep the panel monochrome. Input sources remain available in Settings.
+    if command -v gsettings >/dev/null && gsettings list-keys org.freedesktop.ibus.panel 2>/dev/null | grep -qx show-icon-on-systray; then
+        gsettings set org.freedesktop.ibus.panel show-icon-on-systray false || :
+    fi
+    /usr/local/bin/nu-theme black || :
+    touch "$HOME/.config/nu-os/initial-desktop"
+fi
+exec /usr/local/bin/nu_ studio

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=nu_ Games
+Icon=applications-games
+Exec=/usr/local/bin/nu_ games
+Terminal=false
+StartupNotify=true
+Categories=Game;

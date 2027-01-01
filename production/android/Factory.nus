@@ -1,0 +1,32 @@
+# A private emulator may retain owner-supplied test packages.
+# A handset candidate fails closed on any unverified file in a split set.
+# @input verified
+ 0
+ deny
+# @input identity
+ 0
+ deny
+# @input development
+ 1
+ appcheck
+# @input private
+ 0
+ replace
+ "test-only"
+
+
+appcheck:
+# @input compatible
+ 0
+ deny
+ "include"
+
+
+replace:
+ "replace"
+
+
+deny:
+ "reject"
+
+

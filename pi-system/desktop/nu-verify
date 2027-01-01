@@ -1,0 +1,32 @@
+#!/usr/bin/python3 -ISB
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Read installed workspace metadata and software checksums."""
+import hashlib,sys,subprocess as sp,json,os
+from pathlib import Path
+root=Path('/usr/lib/nu-os')
+def verify():
+    res={}
+    for pkg in ('nu-os-desktop','nu-auku-data'):
+        try:
+            actual=sp.run(['/usr/bin/dpkg','--verify',pkg],capture_output=True,timeout=420,env={'PATH':'/usr/bin:/bin','LC_ALL':'C.UTF-8'})
+            res[pkg]=actual.returncode==0 and not actual.stdout and not actual.stderr
+        except (OSError,sp.SubprocessError):res[pkg]=False
+    try:
+        table=json.loads((root/'manifest.json').read_bytes())
+        ok=True
+        for key,digest in table.items():
+            f=root/key
+            if f.resolve()!=f or not f.resolve().is_relative_to(root) or not f.is_file():ok=False;break
+            with f.open('rb') as r:
+                if hashlib.file_digest(r,'sha256').hexdigest()!=digest:ok=False;break
+        res['Installed SHA-256 files']=ok and len(table)>650
+    except (OSError,ValueError,TypeError):res['Installed SHA-256 files']=False
+    return res
+if __name__=='__main__':
+    if sys.argv[1:] not in ([],['--json']):sys.exit('Run nu_ verify [--json]')
+    report=verify()
+    if sys.argv[1:]:print(json.dumps(report))
+    else:
+        for k,v in report.items():print('OK' if v else 'REVIEW',' ',k)
+        print('Checks installed files against local records. Run Guard for security checks.')
+    sys.exit(0 if all(report.values()) else 1)

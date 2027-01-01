@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=nu_ Files
+Icon=nu-files
+Exec=/usr/local/bin/nu_ files %f
+Terminal=false
+StartupNotify=true
+Categories=Utility;Viewer;
+MimeType=image/x-nu-image;audio/x-nu-audio;video/x-nu-video;application/x-nu-program;application/x-nu-file;text/plain;image/png;image/jpeg;image/webp;audio/mpeg;audio/ogg;audio/flac;audio/x-wav;video/mp4;video/webm;application/pdf;application/zip;

@@ -1,0 +1,2 @@
+# HaruDots 1.0.59 — validation snapshot
+Native C runtime rebuilt. Focused regression: 22 passed. Security regression: 18 passed (overlap possible). Discovery run timed out after 106 recorded successes, with no reported failures in captured output; this is not a full pass. No functional changes to 1.0.58. Hardware and systemd deployment remain unverified. See the three result logs. Rebuild native using make native; run python -m unittest discover -v on target hardware.

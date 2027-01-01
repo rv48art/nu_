@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "podcast",
+    "title": "The Daily",
+    "by": "The New York Times · News",
+    "url": "https://feeds.simplecast.com/Sl5CSM3S",
+    "source": "https://www.nytimes.com/the-daily"
+  },
+  {
+    "kind": "podcast",
+    "title": "Serial",
+    "by": "Serial Productions · Documentary",
+    "url": "https://feeds.simplecast.com/xl36XBC2",
+    "source": "https://serialpodcast.org"
+  },
+  {
+    "kind": "podcast",
+    "title": "TED Radio Hour",
+    "by": "NPR · Ideas",
+    "url": "https://feeds.npr.org/510298/podcast.xml",
+    "source": "https://www.npr.org/podcasts/510298/ted-radio-hour"
+  },
+  {
+    "kind": "podcast",
+    "title": "This American Life",
+    "by": "Stories · Chicago Public Media",
+    "url": "https://www.thisamericanlife.org/podcast/rss.xml",
+    "source": "https://www.thisamericanlife.org/"
+  },
+  {
+    "kind": "podcast",
+    "title": "Science Weekly",
+    "by": "The Guardian · Science",
+    "url": "https://www.theguardian.com/science/series/science/podcast.xml",
+    "source": "https://www.theguardian.com/science/series/science"
+  },
+  {
+    "kind": "podcast",
+    "title": "Up First from NPR",
+    "by": "NPR · News",
+    "url": "https://feeds.npr.org/510318/podcast.xml",
+    "source": "https://www.npr.org/podcasts/510318/up-first"
+  },
+  {
+    "kind": "podcast",
+    "title": "Football Weekly",
+    "by": "The Guardian · Sport",
+    "url": "https://www.theguardian.com/football/series/footballweekly/podcast.xml",
+    "source": "https://www.theguardian.com/football/series/footballweekly"
+  },
+  {
+    "kind": "podcast",
+    "title": "The Indicator from Planet Money",
+    "by": "NPR · Economics",
+    "url": "https://feeds.npr.org/510325/podcast.xml",
+    "source": "https://www.npr.org/podcasts/510325/the-indicator-from-planet-money"
+  },
+  {
+    "kind": "podcast",
+    "title": "Throughline",
+    "by": "NPR · History",
+    "url": "https://feeds.npr.org/510333/podcast.xml",
+    "source": "https://www.npr.org/podcasts/510333/throughline"
+  },
+  {
+    "kind": "podcast",
+    "title": "Today in Focus",
+    "by": "The Guardian · News",
+    "url": "https://www.theguardian.com/news/series/todayinfocus/podcast.xml",
+    "source": "https://www.theguardian.com/news/series/todayinfocus"
+  },
+  {
+    "kind": "podcast",
+    "title": "Invisibilia",
+    "by": "NPR · Psychology archive",
+    "url": "https://feeds.npr.org/510307/podcast.xml",
+    "source": "https://www.npr.org/podcasts/510307/invisibilia"
+  }
+]

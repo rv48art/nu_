@@ -1,0 +1,41 @@
+# Settings descriptions appear alongside the chosen options in the live VM window.
+# @input hardware
+ 0
+ open
+ "Adds device firmware for more PCs. Includes third-party licences."
+
+ firmware
+open:
+ "Start here for a virtual machine. Includes the full nu_ desktop."
+
+firmware:
+# @input secure
+ 1
+ fast
+ "Checks the signed boot chain. Allow several minutes for startup."
+
+ network
+fast:
+ "Uses Windows Hypervisor Platform. Secure Boot will be off."
+
+network:
+# @input online
+ 0
+ disconnected
+ "Apps can connect through Windows. No ports are forwarded."
+
+ audio
+disconnected:
+ "No guest network adapter. auku_ can still write code locally."
+
+audio:
+# @input muted
+ 0
+ audible
+ "The guest stays silent. Windows volume stays unchanged."
+
+
+audible:
+ "Play through Windows speakers or headphones. No microphone."
+
+

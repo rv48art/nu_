@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>nu_ Type · Round and Mono</title>
+<style>
+@font-face{font-family:"nu_ Round";font-weight:400;src:url("fonts/NuRound-Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"nu_ Round";font-weight:600;src:url("fonts/NuRound-SemiBold.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"nu_ Round";font-weight:700;src:url("fonts/NuRound-Bold.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"nu_ Mono";font-weight:400;src:url("fonts/NuMono-Regular.ttf") format("truetype");font-display:swap}
+:root{
+ --round:"nu_ Round",system-ui,sans-serif;--mono:"nu_ Mono",ui-monospace,monospace;
+ --paper:#070707;--ink:#fafafa;--mid:#bcbcbc;--rule:#353535;--axis:#242424;--fill:#131313;
+ --pad:clamp(18px,5vw,86px);color-scheme:dark;
+ background:var(--paper);color:var(--ink);font:17px/1.5 var(--round);
+ font-variant-ligatures:none;font-synthesis:none;
+}
+:root.light{--paper:#fcfcfc;--ink:#090909;--mid:#484848;--rule:#c9c9c9;--axis:#e5e5e5;--fill:#ededed;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+::selection{background:var(--ink);color:var(--paper)}
+body{margin:auto;max-width:1550px;padding:0 var(--pad)}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+button,input,select{font:inherit;line-height:1.35;color:inherit;accent-color:var(--ink)}
+button,select{cursor:pointer}
+button,select,input[type="search"]{background:var(--paper);border:1px solid var(--rule);border-radius:8px;min-height:44px;padding:8px 15px}
+button,select,a{touch-action:manipulation}
+button:hover,a.file:hover,select:hover{background:var(--fill);border-color:var(--mid)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,#preview:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+svg{display:block;flex:none}
+header,nav,.row,.actions,.step,.files,.toolbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,.row,.step,.toolbar{justify-content:space-between}
+header{padding:21px 0;border-bottom:1px solid var(--rule)}
+.brand{font-size:27px;font-weight:700;letter-spacing:-.04em}
+.brand span{font-weight:400;letter-spacing:-.015em}
+nav{column-gap:clamp(16px,3vw,48px)}
+nav a{text-decoration:none;font-size:16px}
+nav a:hover{text-decoration:underline}
+#invert{border-radius:50%;width:44px;display:grid;place-items:center;padding:0}
+h1,h2,h3,p,pre,figure{margin:0}
+h1,h2{font-size:clamp(40px,5.1vw,77px);font-weight:600;letter-spacing:-.048em;line-height:1.08;overflow-wrap:anywhere}
+h3{font-size:21px;line-height:1.25;font-weight:600}
+p{max-width:58ch;color:var(--mid)}
+.tag,.number,.caption,label,output,.credit,footer{font:13px/1.5 var(--mono);letter-spacing:.01em;color:var(--mid)}
+.tag{letter-spacing:.07em;text-transform:uppercase}
+.top{padding:clamp(22px,3vw,48px) 0 0}
+.top .row{padding-bottom:20px}
+.top .row p{font-size:16px;max-width:45ch}
+.top h1{font-size:clamp(29px,3vw,45px);letter-spacing:-.038em}
+.hero{display:grid;grid-template-columns:1.95fr 1fr;border-block:1px solid var(--rule)}
+.playground{display:flex;flex-direction:column;justify-content:space-between;padding:18px 26px 19px 0;gap:9px}
+.playground .row{padding:0}
+.hint{display:flex;align-items:center;gap:9px}
+#editing{display:grid;align-items:center;min-height:clamp(240px,24vw,365px)}
+#preview{
+ font-family:var(--round);font-size:clamp(110px,22vw,340px);font-weight:600;
+ letter-spacing:0;line-height:1.21;min-height:1.21em;padding:0 3px;outline-offset:4px;
+ white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;caret-color:var(--ink);
+}
+#preview:empty:before{content:attr(data-placeholder);color:var(--mid);font:24px/1.4 var(--round)}
+#preview:focus-visible{outline-offset:3px;outline-style:dotted;outline-width:1px}
+.actions{gap:7px}
+.actions button{font-size:15px;min-height:44px;padding:7px 13px;border-radius:22px}
+.actions button:first-child{margin-left:0}
+.actions button[aria-pressed="true"],button.primary{color:var(--paper);background:var(--ink);border-color:var(--ink);font-weight:600}
+#reset{margin-left:auto;border-color:transparent;text-decoration:underline;text-underline-offset:4px}
+#graphic{display:flex;flex-direction:column;justify-content:space-between;border-left:1px solid var(--rule);padding:18px 0 19px 26px}
+.field{background:
+ linear-gradient(to right,transparent calc(50% - .5px),var(--axis) calc(50% - .5px),var(--axis) calc(50% + .5px),transparent calc(50% + .5px)),
+ linear-gradient(to bottom,transparent calc(50% - .5px),var(--axis) calc(50% - .5px),var(--axis) calc(50% + .5px),transparent calc(50% + .5px));
+ border:1px solid var(--axis);position:relative;display:grid;place-items:center;aspect-ratio:1/1}
+.field:before,.field:after{content:"";position:absolute;inset:-1px;pointer-events:none;background:
+ linear-gradient(var(--mid) 0 0) top left,
+ linear-gradient(var(--mid) 0 0) bottom left,
+ linear-gradient(var(--mid) 0 0) top right,
+ linear-gradient(var(--mid) 0 0) bottom right;background-size:9px 1px;background-repeat:no-repeat}
+.field:after{background-size:1px 9px}
+#graphic .field{width:min(100%,clamp(204px,19vw,286px));align-self:center;margin:15px 0;container-type:inline-size}
+#mark{font:clamp(164px,16vw,238px)/1 var(--round)}
+@supports(font-size:1cqw){#mark{font-size:84cqw}}
+.step{gap:6px;flex-wrap:nowrap}
+.step .name{font:clamp(12px,1.3vw,17px)/1.45 var(--mono);overflow-wrap:anywhere;text-align:center}
+.arrow{border-radius:50%;padding:0;width:44px;height:44px;flex:none;display:grid;place-items:center}
+.toolbar{padding:20px 0;border-bottom:1px solid var(--rule);gap:16px 3vw}
+.toolbar label{display:flex;align-items:center;gap:15px}
+.toolbar select{font:16px/1.4 var(--round);color:var(--ink);max-width:100%}
+.scale{flex:1}
+.scale input{width:100%;margin:0;height:44px;cursor:ew-resize}
+.scale output{white-space:nowrap;min-width:6ch;color:var(--ink);text-align:right}
+.files,section.block{scroll-margin:20px}
+.block{padding:clamp(48px,6.6vw,104px) 0;border-bottom:1px solid var(--rule)}
+.heading{display:grid;grid-template-columns:1.1fr 1fr;align-items:end;gap:25px;margin-bottom:clamp(28px,4vw,62px)}
+.heading p{max-width:40ch}
+.deck{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-block:1px solid var(--rule)}
+.deck figure{padding:21px 16px 23px 0}
+.deck figure+figure{border-left:1px solid var(--rule);padding:21px 0 23px clamp(14px,3vw,43px)}
+.deck pre{font:clamp(16px,2.1vw,32px)/1.48 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;padding-top:22px}
+.deck figure .row{padding:0}
+#code .result{padding-top:22px;display:flex;align-items:baseline;gap:12px 30px;flex-wrap:wrap}
+.result code{font:clamp(18px,2vw,26px)/1.4 var(--mono);overflow-wrap:anywhere}
+#symbols{position:relative}
+.library{display:grid;grid-template-columns:minmax(0,2fr) minmax(252px,1fr);gap:clamp(25px,4vw,70px);align-items:start}
+.find{margin-bottom:20px;align-items:center;flex-wrap:nowrap}
+.find input{width:100%;max-width:375px}
+.find output{white-space:nowrap}
+#glyphs{display:grid;grid-template-columns:repeat(auto-fill,minmax(73px,1fr));gap:7px}
+#glyphs button{min-height:85px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:5px 0}
+#glyphs .shape{font:46px/1.1 var(--round)}
+#glyphs .number{font-size:12px}
+#glyphs [aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+#glyphs [aria-pressed=true] .number{color:var(--paper)}
+#inspector{position:sticky;top:24px}
+#symbol{font:clamp(160px,14vw,213px)/1 var(--round)}
+#inspector .field{background-color:var(--fill);margin-bottom:23px}
+#symbolName{display:block;font:clamp(23px,2.5vw,34px)/1.24 var(--mono);overflow-wrap:anywhere}
+#symbolCode{display:block;margin:10px 0 0;font:15px/1.5 var(--mono);color:var(--mid)}
+#other{font-size:15px;margin-top:8px;overflow-wrap:anywhere}
+#insert{margin-top:19px;width:100%}
+#fonts .heading{margin-bottom:36px}
+.files{display:grid;grid-template-columns:1fr 1fr;gap:0 5vw}
+.file{display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;padding:17px 4px;border-top:1px solid var(--rule)}
+.file span{font-size:clamp(17px,2vw,27px);line-height:1.35}
+.file .tag{font-size:13px;flex:none}
+.credit{max-width:91ch;margin-top:35px;font-size:13px}
+footer{padding:20px 0 38px;display:flex;justify-content:space-between;gap:15px}
+[hidden]{display:none!important}
+@media(max-width:850px){
+ .hero{grid-template-columns:1.6fr 1fr}
+ .playground{padding-right:17px}
+ #graphic{padding-left:17px}
+ .actions{gap:5px}
+ .actions button{font-size:14px;padding-inline:11px}
+ #reset{margin-left:0}
+ .heading{grid-template-columns:1fr;gap:14px}
+ .heading p{max-width:56ch}
+ .toolbar{gap:12px 18px}
+ .library{grid-template-columns:minmax(0,1.6fr) minmax(205px,1fr)}
+ #glyphs{grid-template-columns:repeat(auto-fill,minmax(59px,1fr))}
+ #glyphs button{min-height:71px}
+ #glyphs .shape{font-size:39px}
+ .step .name{font-size:12px}
+ .files{grid-template-columns:1fr}
+}
+@media(max-width:670px){
+ header{padding:11px 0;gap:3px 14px}
+ .brand{font-size:23px}
+ nav{order:3;flex:0 0 100%;justify-content:space-between;column-gap:5px}
+ nav a{display:flex;align-items:center;font-size:14px;min-height:40px}
+ #invert{margin-left:auto}
+ .hero{display:flex;flex-direction:column}
+ .playground{padding-right:0}
+ .top .row{gap:8px}
+ .top .row p{font-size:15px}
+ #editing{min-height:clamp(158px,42vw,220px)}
+ #graphic{display:grid;grid-template-columns:auto 1fr;column-gap:14px;border:0;border-top:1px solid var(--rule);padding:15px 0;align-items:center}
+ #graphic .field{width:clamp(74px,18vw,112px);grid-column:1;grid-row:1/3;margin:0}
+ #mark{font-size:65px;font-size:82cqw}
+ #graphic .row{grid-column:2;grid-row:1;justify-content:center;padding-bottom:7px}
+ #graphic .tag{font-size:11px}
+ #graphic .step{gap:3px;grid-column:2;grid-row:2}
+ .actions{display:grid;grid-template-columns:repeat(4,auto);width:100%}
+ .actions button{font-size:14px;padding-inline:6px}
+ .toolbar{gap:9px;padding-block:12px}
+ .toolbar label{flex:0 0 100%;gap:13px}
+ .toolbar label>span{width:42px}
+ .toolbar select{width:100%}
+ .deck{grid-template-columns:1fr}
+ .deck figure+figure{border:0;border-top:1px solid var(--rule);padding:22px 0}
+ .deck pre{font-size:clamp(16px,4.7vw,22px)}
+ .library{display:flex;flex-direction:column;gap:16px;align-items:stretch}
+ #inspector{position:sticky;top:0;order:-1;display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:center;background:var(--paper);z-index:1;border-block:1px solid var(--rule);padding:12px 0}
+ #inspector .field{width:clamp(78px,21vw,102px);grid-row:1/3;margin:0}
+ #symbol{font-size:64px}
+ #symbolName{font-size:17px}
+ #symbolCode,#other{margin-top:3px;font-size:12px}
+ #insert{margin-top:8px;font-size:14px;padding:6px 7px}
+ #glyphs{grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:5px}
+ #glyphs button{scroll-margin-top:196px}
+ #glyphs .shape{font-size:35px}
+ #glyphs .number{font-size:11px}
+ .find{gap:12px;scroll-margin-top:196px}
+ .find input{font-size:16px;padding:10px}
+ .tag,.caption,.number,label,output{font-size:12px}
+}
+@media(max-height:500px){#inspector{position:static}}
+@media print{
+ :root{--ink:#000;--paper:#fff;--mid:#444;--rule:#aaa;--fill:#fff}
+ nav,.actions,.toolbar,.find,#insert,.arrow,#invert{display:none}
+ .block{break-inside:avoid}
+ #inspector{position:static}
+}
+</style>
+</head>
+<body id="top">
+<header>
+ <div class="brand">nu_ <span>Type</span></div>
+ <nav aria-label="Sections"><a href="#try">Try it</a><a href="#code">Code</a><a href="#symbols">Symbols</a><a href="#fonts">Font files</a></nav>
+ <button id="invert" type="button" aria-label="Light background" title="Toggle light background" aria-pressed="false">
+  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M10 2a8 8 0 0 0 0 16Z" fill="currentColor"/></svg>
+ </button>
+</header>
+<main>
+<section id="try" class="top" aria-labelledby="title">
+ <div class="row"><h1 id="title">nu_ Round &amp; nu_ Mono</h1><p>Rounded tips for the screen. Fixed spacing for code.</p></div>
+ <div class="hero">
+  <div class="playground">
+   <div class="row">
+    <span class="tag hint"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 14l1-4 9-9 3 3-9 9-4 1Zm8-11 3 3" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Edit the text</span><span id="faceName" class="caption">Round / SemiBold</span>
+   </div>
+   <div id="editing"><div id="preview" contenteditable="plaintext-only" role="textbox" aria-label="Editable type sample" aria-multiline="true" data-placeholder="Type here" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off">nu_</div></div>
+   <div class="actions">
+    <button id="wordmark" aria-pressed="true">nu_</button>
+    <button id="alphabet" aria-pressed="false">Alphabet</button>
+    <button id="digits" aria-pressed="false">Digits</button>
+    <button id="reset">Reset</button>
+   </div>
+  </div>
+  <div id="graphic">
+   <div class="row"><span class="tag">Instruction</span><span class="caption" id="markCode"></span></div>
+   <div class="field" aria-hidden="true"><span id="mark"></span></div>
+   <div class="step">
+    <button id="previous" class="arrow" aria-label="Previous instruction"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <a class="name" href="#symbols" id="markName"></a>
+    <button id="next" class="arrow" aria-label="Next instruction"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h16m-7 7 7-7-7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+   </div>
+  </div>
+ </div>
+ <div class="toolbar">
+  <label for="face"><span>Face</span>
+   <select id="face">
+    <option value="400">nu_ Round Regular</option>
+    <option value="600">nu_ Round SemiBold</option>
+    <option value="700">nu_ Round Bold</option>
+    <option value="mono" selected>nu_ Mono Regular</option>
+   </select>
+  </label>
+  <label for="size" class="scale"><span>Size</span><input id="size" type="range" min="14" max="360" step="1" value="260"><output for="size" id="sizeLabel">260 px</output></label>
+ </div>
+ <p id="fontError" role="alert" hidden>Could not load a typeface. Keep this page beside the fonts folder and reopen it in a browser.</p>
+</section>
+<section class="block" id="code" aria-labelledby="codeTitle">
+ <div class="heading">
+  <h2 id="codeTitle">One program,<br>two ways to read it.</h2>
+  <p>In nu_ Mono, each instruction symbol occupies one character. Compare the words and symbols in the first program from nu_ Studio.</p>
+ </div>
+ <div class="deck">
+  <figure>
+   <figcaption class="row"><h3>Words</h3><span class="caption">hello.nu</span></figcaption>
+   <pre id="sourceWords"># First program
+push "Hello from nu_ OS"
+print
+push 6
+push 7
+mul
+print
+halt</pre>
+  </figure>
+  <figure>
+   <figcaption class="row"><h3>Symbols</h3><span class="caption">hello.nus</span></figcaption>
+   <pre id="sourceSymbols" aria-label="The same first program written with nu_ instruction symbols"># First program
+ "Hello from nu_ OS"
+
+ 6
+ 7
+
+
+</pre>
+  </figure>
+ </div>
+ <div class="result"><span class="tag">Output</span><code>Hello from nu_ OS</code><code>42</code></div>
+</section>
+<section class="block" id="symbols" aria-labelledby="symbolTitle">
+ <div class="heading">
+  <h2 id="symbolTitle">59 instructions</h2>
+  <p>Each symbol has its own private-use character in all four fonts. Select a symbol to see its command, code point and any alternate spelling.</p>
+ </div>
+ <div class="library">
+  <div>
+   <div class="row find"><input type="search" autocomplete="off" spellcheck="false" id="query" placeholder="Search command or U+ code" aria-label="Filter symbols by name, ID or code point"><output for="query" id="count" aria-live="polite"></output></div>
+   <div id="glyphs" role="group" aria-label="Select an instruction"></div>
+   <p id="noMatch" hidden>No matches. Try “add” or clear the search.</p>
+  </div>
+  <div id="inspector">
+   <div class="field" aria-hidden="true"><span id="symbol"></span></div>
+   <div aria-live="polite" aria-atomic="true">
+    <strong id="symbolName"></strong>
+    <output id="symbolCode"></output>
+    <p id="other"></p>
+   </div>
+   <button id="insert" class="primary">Add to sample</button>
+  </div>
+ </div>
+</section>
+<section class="block" id="fonts" aria-labelledby="filesTitle">
+ <div class="heading">
+  <h2 id="filesTitle">Font files</h2>
+  <p>nu_ is freeware. Open a TrueType file to preview it or install the face on a supported computer.</p>
+ </div>
+ <div class="files">
+  <a class="file" href="fonts/NuRound-Regular.ttf" download><span>nu_ Round Regular</span><span class="tag">TTF ↘</span></a>
+  <a class="file" href="fonts/NuRound-SemiBold.ttf" download><span style="font-weight:600">nu_ Round SemiBold</span><span class="tag">TTF ↘</span></a>
+  <a class="file" href="fonts/NuRound-Bold.ttf" download><span style="font-weight:700">nu_ Round Bold</span><span class="tag">TTF ↘</span></a>
+  <a class="file" href="fonts/NuMono-Regular.ttf" download><span style="font-family:var(--mono)">nu_ Mono Regular</span><span class="tag">TTF ↘</span></a>
+ </div>
+ <p class="credit">nu_ Round is based on Inter. nu_ Mono is based on JetBrains Mono. Both families include the nu_ language symbols. The original font licences and credits remain with the files.</p>
+</section>
+</main>
+<footer><span>nu_ OS / Type</span><a href="#top">Back to top ↑</a></footer>
+<script>
+"use strict";
+const commands=[[0,"halt"],[1,"const"],[2,"load"],[3,"store"],[4,"add"],[5,"sub"],[6,"mul"],[7,"div"],[8,"mod"],[9,"lt"],[10,"eq"],[11,"print"],[12,"jump"],[13,"jz"],[14,"call"],[15,"ret"],[16,"array"],[17,"index"],[18,"len"],[19,"pop"],[20,"le"],[21,"gt"],[22,"ge"],[23,"ne"],[24,"true_div"],[25,"sqrt"],[26,"sin"],[27,"cos"],[28,"setindex"],[256,"square","triangle:horizontal"],[257,"hypot","triangle:vertical"],[258,"sum3","triangle:diagonal"],[259,"mean2","triangle:cross"],[260,"abs","triangle:ring"],[261,"min2","square:horizontal"],[262,"max2","square:vertical"],[263,"clamp","square:diagonal"],[264,"distance2","square:cross"],[265,"text_equal","square:ring"],[266,"array_sum","pentagon:horizontal"],[267,"dot2","pentagon:vertical"],[268,"distance3","pentagon:diagonal"],[269,"array_mean","pentagon:cross"],[270,"array_min","pentagon:ring"],[271,"array_max","hexagon:horizontal"],[272,"array_variance","hexagon:vertical"],[273,"dot3","hexagon:diagonal"],[274,"relu","hexagon:cross"],[275,"sigmoid","hexagon:ring"],[276,"cross3","octagon:horizontal"],[277,"normalize3","octagon:vertical"],[278,"matmul","octagon:diagonal"],[279,"transpose","octagon:cross"],[280,"softmax","octagon:ring"],[281,"arc:relu-square"],[282,"arc:square-sqrt"],[283,"wave:sum3-relu"],[284,"wave:dot3-relu"],[285,"ring:mean-relu"]];
+const byId=id=>document.getElementById(id);
+const preview=byId('preview'),face=byId('face'),range=byId('size');
+const samples={
+ wordmark:'nu_',
+ alphabet:'ABCDEFGHIJKLMNOPQRSTUVWXYZ\nabcdefghijklmnopqrstuvwxyz',
+ digits:'0123456789\nO0  Il1  B8  S5  Z2\n+ - × ÷ = ( ) < > { } [ ] _'
+};
+let active='wordmark',auto=true;
+function resize(px){
+ range.value=String(Math.round(px));
+ preview.style.fontSize=range.value+'px';
+ byId('sizeLabel').value=range.value+' px';
+}
+function fit(){
+ if(!auto||!active)return;
+ const box=byId('editing');
+ const ctx=document.createElement('canvas').getContext('2d');
+ const css=getComputedStyle(preview);
+ ctx.font=css.fontWeight+' 100px '+css.fontFamily;
+ const width=Math.max(...samples[active].split('\n').map(s=>ctx.measureText(s).width));
+ const available=Math.max(1,box.clientWidth-12);
+ let size=Math.floor(available*98/Math.max(1,width));
+ if(active==='wordmark'){
+  size=Math.min(size,Math.round(available*.44),310);
+ }else if(active==='alphabet'&&size<18){
+  const pair=samples.alphabet.split('\n');
+  preview.textContent=pair.map(s=>s.slice(0,13)+'\n'+s.slice(13)).join('\n');
+  size=Math.floor(size*1.72);
+ }else{
+  preview.textContent=samples[active];
+  if(active==='digits'&&size<17){
+   preview.textContent='0123456789\nO0  Il1  B8  S5  Z2\n+ - × ÷ = ( )\n< > { } [ ] _';
+   size=Math.floor(size*1.25);
+  }
+ }
+ resize(size);
+}
+function pickSample(key){
+ active=key;
+ Object.keys(samples).forEach(id=>byId(id).setAttribute('aria-pressed',String(key===id)));
+ if(key){auto=true;preview.textContent=samples[key];fit()}
+}
+function changeFace(){
+ const mono=face.value==='mono';
+ preview.style.fontFamily=mono?'var(--mono)':'var(--round)';
+ preview.style.fontWeight=mono?'400':face.value;
+ byId('faceName').textContent=['Round / Regular','Round / SemiBold','Round / Bold','Mono / Regular'][face.selectedIndex];
+ fit();
+}
+range.addEventListener('input',()=>{auto=false;resize(range.value)});
+face.addEventListener('change',changeFace);
+for(const id of Object.keys(samples))byId(id).addEventListener('click',()=>pickSample(id));
+preview.addEventListener('input',()=>{
+ pickSample(null);
+ if(auto){
+  const len=Array.from(preview.innerText).length;
+  const minWidth=Math.max(120,preview.clientWidth-10);
+  resize(Math.min(310,minWidth*(len>20?.069:len>8?.136:len>4?.24:.44)));
+ }
+});
+window.addEventListener('resize',fit);
+byId('invert').addEventListener('click',()=>{
+ byId('invert').setAttribute('aria-pressed',String(document.documentElement.classList.toggle('light')));
+});
+const query=byId('query');
+const items=commands.map(([id,name,other])=>{
+ const cp=0xe000+id,key='U+'+cp.toString(16).toUpperCase(),glyph=String.fromCodePoint(cp);
+ return {id,name,key,glyph,alias:id===1?'push':other||''};
+});
+let current=items.length-1;
+function choose(index){
+ current=(index+items.length)%items.length;
+ const item=items[current];
+ byId('mark').textContent=byId('symbol').textContent=item.glyph;
+ byId('markName').textContent=byId('symbolName').textContent=item.name;
+ byId('markCode').textContent=item.key;
+ byId('symbolCode').value=item.key+'  /  ID '+item.id;
+ byId('other').textContent=item.alias?'Also written '+item.alias:'';
+ byId('other').hidden=!item.alias;
+ items.forEach((v,i)=>v.button.setAttribute('aria-pressed',String(i===current)));
+}
+items.forEach((item,index)=>{
+ const el=document.createElement('button');
+ item.button=el;
+ el.dataset.id=item.id;
+ el.title=item.name+' · '+item.key;
+ el.setAttribute('aria-label',el.title);
+ const glyph=document.createElement('span');
+ glyph.className='shape';glyph.textContent=item.glyph;
+ const n=document.createElement('span');
+ n.className='number';n.textContent=item.key.slice(2);
+ el.append(glyph,n);
+ el.addEventListener('click',()=>choose(index));
+ byId('glyphs').append(el);
+});
+function filter(){
+ const q=query.value.trim().toLowerCase();
+ let n=0,first=-1;
+ items.forEach((v,i)=>{
+  const keep=[v.key,v.alias,v.name,v.glyph,String(v.id)].some(t=>t.toLowerCase().includes(q));
+  v.button.hidden=!keep;
+  if(keep){n++;if(first<0)first=i}
+ });
+ byId('count').value=n+' / '+items.length;
+ byId('noMatch').hidden=!!n;
+ if(n&&items[current].button.hidden)choose(first);
+}
+query.addEventListener('input',filter);
+function step(delta){query.value='';filter();choose(current+delta)}
+byId('previous').addEventListener('click',()=>step(-1));
+byId('next').addEventListener('click',()=>step(1));
+byId('insert').addEventListener('click',()=>{
+ const old=preview.innerText;
+ pickSample(null);
+ preview.textContent=old+items[current].glyph;
+ if(auto&&old.length>2)resize(Math.max(19,Math.min(+range.value,(preview.clientWidth-12)/(old.length+1))));
+ preview.focus({preventScroll:true});
+ const selection=window.getSelection();
+ selection.selectAllChildren(preview);selection.collapseToEnd();
+ byId('try').scrollIntoView();
+});
+byId('reset').addEventListener('click',()=>{
+ face.value='mono';changeFace();pickSample('wordmark');
+ query.value='';filter();choose(items.length-1);
+});
+choose(current);
+filter();
+changeFace();
+if(document.fonts){
+ Promise.all(['400 20px "nu_ Round"','600 20px "nu_ Round"','700 20px "nu_ Round"','400 20px "nu_ Mono"'].map(f=>document.fonts.load(f,'nu_'+items[0].glyph))).then(arr=>{
+  if(arr.some(set=>set.length===0))byId('fontError').hidden=false;
+  fit();
+ }).catch(()=>byId('fontError').hidden=false);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="art.nu.create" android:versionCode="100" android:versionName="0.1.0">
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="35"/>
+    <application android:allowBackup="false" android:usesCleartextTraffic="false" android:label="nu_ Create"
+        android:icon="@drawable/mark" android:theme="@style/HomeTheme" android:fullBackupContent="false"
+        android:enableOnBackInvokedCallback="false">
+        <activity android:name=".Create" android:exported="true" android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden|uiMode" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

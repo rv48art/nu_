@@ -1,0 +1,58 @@
+# A live session owns one read-only install disc. No shared path or writable disk.
+# @input hardware
+ 0
+ open
+ "Hardware"
+
+ firmware
+open:
+ "Open"
+
+firmware:
+# @input secure
+ 1
+ fast
+ "Secure"
+
+ ram
+fast:
+# @input uefi
+ 0
+ bios
+ "UEFI"
+
+ ram
+bios:
+ "BIOS"
+
+ram:
+# @input light
+ 1
+ full
+ 3072
+
+ link
+full:
+ 4096
+
+link:
+# @input online
+ 0
+ offline
+ "user,model=virtio-net-pci"
+
+ audio
+offline:
+ "none"
+
+audio:
+# @input muted
+ 0
+ audible
+ "none"
+
+
+audible:
+ "dsound"
+
+

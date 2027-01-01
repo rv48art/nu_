@@ -1,0 +1,13 @@
+[Unit]
+Description=nu_ Guard per-connection file scan interface
+
+[Socket]
+ListenStream=/run/nu-scan.sock
+SocketMode=0666
+Accept=yes
+MaxConnections=6
+MaxConnectionsPerSource=2
+RemoveOnStop=yes
+
+[Install]
+WantedBy=sockets.target

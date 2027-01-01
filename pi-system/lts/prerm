@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+if [ "$1" = remove ] && [ -d /run/systemd/system ]; then
+    deb-systemd-invoke stop nu-guard-engine.timer nu-guard-engine.service >/dev/null || true
+fi

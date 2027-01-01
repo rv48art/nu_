@@ -1,0 +1,133 @@
+#!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The build lab runs entirely in an offline Debian guest. Never attach a
+# physical disk, folder share, data disk or network adapter to this VM.
+set -Eeuo pipefail
+trap 'rc=$?; df -hT /tmp /mnt/work /mnt/build /mnt/pkg /mnt/iso /run/nu /mnt/target 2>/dev/null || true; echo "NU-MEDIA-ERROR at $LINENO result $rc"; exit "$rc"' ERR
+umask 022
+test "$PWD" = /run/nu
+test -f /nu-builder
+test "$(id -u)" = 0
+test "$(cat /sys/block/vda/serial)" = NU-RETURN
+test "$(cat /sys/block/vdb/serial)" = NU-SOURCES
+test "$(cat /sys/block/vdc/serial)" = NU-ORIGINAL
+test "$(cat /sys/block/vdb/ro)" = 1
+test "$(cat /sys/block/vdc/ro)" = 1
+test "$(cat /sys/block/vda/ro)" = 0
+test ! -e /sys/class/net/eth0
+test ! -e /run/systemd/system
+test "$(uname -m)" = x86_64
+sha256sum --strict -c SHA256SUMS
+kind='@KIND@'
+mode='@MODE@'
+case "$kind" in Open|Hardware) ;; *) exit 30 ;; esac
+case "$mode" in sample|media) ;; *) exit 30 ;; esac
+test "$(blockdev --getsize64 /dev/vdc)" = '@LENGTH@'
+cd /run/nu
+modprobe loop
+modprobe overlay
+modprobe squashfs
+for path in /mnt/{disc,lower,work,target,build,pkg,iso};do
+    test ! -e "$path"
+    mkdir "$path"
+done
+mount -t iso9660 -o ro,nosuid,nodev /dev/vdc /mnt/disc
+test -f /mnt/disc/live/filesystem.squashfs
+test -f /mnt/disc/boot/grub/efi.img
+test -f /mnt/disc/isolinux/isolinux.bin
+test -f /mnt/disc/sha256sum.txt
+test -f /mnt/disc/md5sum.txt
+test -f /mnt/disc/.disk/info
+echo '@LIST@  /mnt/disc/live/filesystem.packages' | sha256sum --strict -c -
+mount -t squashfs -o ro,nodev,loop /mnt/disc/live/filesystem.squashfs /mnt/lower
+echo '@MANIFEST@  /mnt/lower/usr/share/nu-os/manifest.json' | sha256sum --strict -c -
+test -x /mnt/lower/usr/bin/mksquashfs
+test -x /mnt/lower/usr/bin/xorriso
+test -x /mnt/lower/usr/local/bin/nu_
+test ! -e /mnt/lower/usr/lib/nu-os/volt
+# dpkg makes a hard-link backup of each previous file. OverlayFS may
+# copy that file up, so allow both 1.5 GiB trees during the transaction.
+mount -t tmpfs -o size=3650M,nodev tmpfs /mnt/work
+mount -t tmpfs -o size=2200M,nodev tmpfs /mnt/build
+mount -t tmpfs -o size=1890M,nodev tmpfs /mnt/pkg
+mkdir /mnt/work/{root,changes}
+mount -t overlay overlay -o lowerdir=/mnt/lower,upperdir=/mnt/work/root,workdir=/mnt/work/changes /mnt/target
+test -e /mnt/target/usr/share/nu-os/manifest.json
+echo NU-MEDIA-LOWER-VERIFIED "$kind"
+dpkg-deb -x desktop.deb extra
+python3 -IBSu workspace.py build "$kind"
+pkg=/mnt/pkg/nu-os-workspace.deb
+# dpkg-deb prepares a full compressed member before writing the ar file.
+# Put that stream on a separate guest tmpfs. The regular /tmp is 1 GiB.
+test "$(findmnt -rn -o FSTYPE -T /tmp)" = tmpfs
+mount -o remount,size=2150M /tmp
+mkdir /tmp/pkg-build
+df -h /tmp /mnt/pkg /mnt/build /mnt/work
+TMPDIR=/tmp/pkg-build dpkg-deb --root-owner-group -Zzstd -z3 --threads-max=2 --build /mnt/build/workspace "$pkg"
+rmdir /tmp/pkg-build
+echo NU-MEDIA-DEB-BYTES "$(stat -c %s "$pkg")"
+sha256sum "$pkg" | tee /run/nu/Workspace.sha256
+test "$(dpkg-deb -f "$pkg" Package)" = nu-os-workspace
+test "$(dpkg-deb -f "$pkg" Version)" = '2.1~rc3-1'
+umount /mnt/build
+target=/mnt/target
+mount -t tmpfs -o size=256M,nodev tmpfs "$target/run"
+mount -t tmpfs -o size=512M,nodev tmpfs "$target/tmp"
+mount -t proc -o nodev,nosuid,noexec proc "$target/proc"
+mount --bind /dev "$target/dev"
+mount --bind /sys "$target/sys"
+mkdir "$target/run/nu"
+mount --bind /mnt/pkg "$target/run/nu"
+mount -o remount,bind,ro "$target/run/nu"
+t(){
+    chroot "$target" /usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin LC_ALL=C.UTF-8 HOME=/root TERM=dumb DEBIAN_FRONTEND=noninteractive "$@"
+}
+test ! -d "$target/run/systemd/system"
+t dpkg --install /run/nu/nu-os-workspace.deb
+test -z "$(t dpkg --audit)"
+t apt-get check
+t dpkg-query -W >/run/nu/filesystem.packages
+python3 -IBS - <<'PY'
+from pathlib import Path
+src=Path('/mnt/disc/live/filesystem.packages').read_bytes()
+a=b'nu-os-workspace\t2.0~rc4-3\n'
+b=b'nu-os-workspace\t2.1~rc3-1\n'
+assert src.count(a)==1 and src.replace(a,b)==Path('filesystem.packages').read_bytes()
+PY
+t nu_ --version | grep -F 'Workspace 2.1 RC3'
+install -d -o nobody -g nogroup -m 0700 "$target/tmp/nu-test"
+user(){
+    t runuser -u nobody -- env -i HOME=/tmp/nu-test PATH=/usr/local/bin:/usr/bin:/bin LC_ALL=C.UTF-8 "$@"
+}
+t sh -ec 'cd /usr/lib/nu-os/games && sha256sum --quiet -c SHA256SUMS'
+user nu_ reference /usr/lib/nu-os/studio/Programs/Signal.nu >/run/nu/Signal.txt
+grep -Ex '49([.]0)?' Signal.txt
+grep -Ex '8([.]0)?' Signal.txt
+for key in yolk yolk-bit;do user nu_ "$key" --check;done
+for key in yolk-volt yolk-volt-1bit;do
+    user timeout -k 8s 120s "/usr/lib/nu-os/volt/$key" --headless --audio-driver Dummy --quit-after 12 >"run-$key.txt" 2>&1 || { tail -15 "run-$key.txt";exit 26; }
+    grep -F 'Godot Engine v4.8' "run-$key.txt"
+    if grep -Ei '(^| )(ERROR:|SCRIPT ERROR|failed to (load|open)|crash handler|Segmentation fault|fatal)' "run-$key.txt";then exit 27;fi
+    echo NU-MEDIA-PLAYER "$key"
+done
+install -m0644 views.py "$target/tmp/nu-test/inspect-ui.py"
+user python3 -IBu /tmp/nu-test/inspect-ui.py
+for view in Home Games;do
+   pic="$target/tmp/nu-test/$view.png"
+   test -s "$pic" && test ! -L "$pic"
+   cp -- "$pic" .
+done
+umount "$target/run/nu"
+umount "$target/sys"
+umount "$target/dev"
+umount "$target/proc"
+umount "$target/tmp"
+umount "$target/run"
+umount /mnt/pkg
+python3 -IBSu workspace.py installed "$kind"
+cp /mnt/target/usr/share/nu-os/manifest.json /run/nu/manifest.json
+echo NU-MEDIA-INSTALL-PASS
+evidence=(Package.json Workspace.sha256 filesystem.packages Signal.txt run-yolk-volt.txt run-yolk-volt-1bit.txt Home.png Games.png manifest.json)
+tar -cf /dev/vda "${evidence[@]}"
+source ./image.sh
+echo NU-MEDIA-PASS "$kind" "$mode"

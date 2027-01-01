@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Files
+OnlyShowIn=XFCE;
+Icon=nu-files
+Exec=thunar
+StartupNotify=true
+Categories=System;FileTools;FileManager;

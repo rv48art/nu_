@@ -1,0 +1,5 @@
+button-icon=view-app-grid-symbolic
+button-title=Applications
+show-button-title=false
+show-button-icon=true
+favorites=nu-studio.desktop,xfce4-file-manager.desktop,xfce4-terminal-emulator.desktop,firefox-esr.desktop,nu-guide.desktop,xfce-settings-manager.desktop

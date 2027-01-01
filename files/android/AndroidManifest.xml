@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="art.nu.files" android:versionCode="101" android:versionName="0.1.1">
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="35"/>
+    <application android:allowBackup="false" android:usesCleartextTraffic="false" android:label="nu_ Files"
+        android:icon="@drawable/mark" android:theme="@style/HomeTheme" android:fullBackupContent="false">
+        <service android:name=".Paper" android:exported="false" android:process=":paper"
+            android:isolatedProcess="true" android:stopWithTask="true"/>
+        <activity android:name=".Files" android:exported="true" android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="image/x-nu-image"/>
+                <data android:mimeType="audio/x-nu-audio"/>
+                <data android:mimeType="video/x-nu-video"/>
+                <data android:mimeType="application/x-nu-program"/>
+                <data android:mimeType="application/x-nu-file"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content" android:host="*" android:mimeType="application/octet-stream"/>
+                <data android:pathPattern=".*\\.nuimg"/>
+                <data android:pathPattern=".*\\.nuaud"/>
+                <data android:pathPattern=".*\\.nuvid"/>
+                <data android:pathPattern=".*\\.nuapp"/>
+                <data android:pathPattern=".*\\.nufile"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="*/*"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

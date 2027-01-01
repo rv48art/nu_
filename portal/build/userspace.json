@@ -1,0 +1,149 @@
+[
+  {
+    "name": "libbz2-1.0",
+    "version": "1.0.8-6",
+    "url": "https://deb.debian.org/debian/pool/main/b/bzip2/libbz2-1.0_1.0.8-6_riscv64.deb",
+    "size": 40280,
+    "sha256": "27c7937eb4d2e314e1f0a57a99a20c141c55f720e5ee93d2244de432fd247a55"
+  },
+  {
+    "name": "libdb5.3t64",
+    "version": "5.3.28+dfsg2-9",
+    "url": "https://deb.debian.org/debian/pool/main/d/db5.3/libdb5.3t64_5.3.28+dfsg2-9_riscv64.deb",
+    "size": 716044,
+    "sha256": "3f8a92882a38f877711912c82d6013112b9c086bd83215a3adade0801b36c29c"
+  },
+  {
+    "name": "libexpat1",
+    "version": "2.9.0-1~deb13u1",
+    "url": "https://deb.debian.org/debian/pool/main/e/expat/libexpat1_2.9.0-1~deb13u1_riscv64.deb",
+    "size": 124228,
+    "sha256": "c7cf285224886b6c1ce01f0f85a7cae4097e61eda3221be3521b3aff7058551c"
+  },
+  {
+    "name": "fonts-inter",
+    "version": "4.1+ds-1",
+    "url": "https://deb.debian.org/debian/pool/main/f/fonts-inter/fonts-inter_4.1+ds-1_all.deb",
+    "size": 4616468,
+    "sha256": "a4dbb3dc2f8b012a881cd2be5b39e14b779a69dc9c1688eb15a8ea13f33fcb96"
+  },
+  {
+    "name": "fonts-jetbrains-mono",
+    "version": "2.304+ds-5",
+    "url": "https://deb.debian.org/debian/pool/main/f/fonts-jetbrains-mono/fonts-jetbrains-mono_2.304+ds-5_all.deb",
+    "size": 720872,
+    "sha256": "a3b42e1de29a93d8e78ae14ea6898a4534af5838ce946234ec3d8c7ab8ac271d"
+  },
+  {
+    "name": "libgcc-s1",
+    "version": "14.2.0-19",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14/libgcc-s1_14.2.0-19_riscv64.deb",
+    "size": 56788,
+    "sha256": "16d3f9f534028615413d23f649e5d246baef48fe7db739ad564ef8b9a6e5587c"
+  },
+  {
+    "name": "libc6",
+    "version": "2.41-12+deb13u5",
+    "url": "https://deb.debian.org/debian/pool/main/g/glibc/libc6_2.41-12+deb13u5_riscv64.deb",
+    "size": 2474016,
+    "sha256": "107a6b5d327f81122549b1c5bfa9cfdea2532c4fddd9e0211a915bdfdf22d7f5"
+  },
+  {
+    "name": "libffi8",
+    "version": "3.4.8-2",
+    "url": "https://deb.debian.org/debian/pool/main/libf/libffi/libffi8_3.4.8-2_riscv64.deb",
+    "size": 21668,
+    "sha256": "f2dc7319a32fb0af68723f781667aa876efb402301e9cb170d2979d394c11bfb"
+  },
+  {
+    "name": "libzstd1",
+    "version": "1.5.7+dfsg-1",
+    "url": "https://deb.debian.org/debian/pool/main/libz/libzstd/libzstd1_1.5.7+dfsg-1_riscv64.deb",
+    "size": 360352,
+    "sha256": "5967f5f97bfb6e7a8036d4e615c0ecd6861a9bb686bd60ee0c81422581faf0ad"
+  },
+  {
+    "name": "libmpdec4",
+    "version": "4.0.1-5",
+    "url": "https://deb.debian.org/debian/pool/main/m/mpdecimal/libmpdec4_4.0.1-5_riscv64.deb",
+    "size": 84580,
+    "sha256": "d046afd745f532067519c85fe2cb156cb276d07706a7febfc086b620874b63ae"
+  },
+  {
+    "name": "libncursesw6",
+    "version": "6.5+20250216-2",
+    "url": "https://deb.debian.org/debian/pool/main/n/ncurses/libncursesw6_6.5+20250216-2_riscv64.deb",
+    "size": 140584,
+    "sha256": "16debd916a1ecd95f6449d5bb739015dbb0d4c07f5aaa2360f11d1028b182eac"
+  },
+  {
+    "name": "libtinfo6",
+    "version": "6.5+20250216-2",
+    "url": "https://deb.debian.org/debian/pool/main/n/ncurses/libtinfo6_6.5+20250216-2_riscv64.deb",
+    "size": 347128,
+    "sha256": "9b902c0d5a1561c2e721fb90128281c9957ae6e37817acba2547aba91ff104ea"
+  },
+  {
+    "name": "libssl3t64",
+    "version": "3.5.9-1~deb13u1",
+    "url": "https://deb.debian.org/debian/pool/main/o/openssl/libssl3t64_3.5.9-1~deb13u1_riscv64.deb",
+    "size": 2245768,
+    "sha256": "78aaace4e2e72c8b17f99d43c5227974502de6b403f9b28aeb0831bb405ccdc8"
+  },
+  {
+    "name": "libpython3.13-minimal",
+    "version": "3.13.5-2+deb13u5",
+    "url": "https://deb.debian.org/debian/pool/main/p/python3.13/libpython3.13-minimal_3.13.5-2+deb13u5_riscv64.deb",
+    "size": 858560,
+    "sha256": "5d170a02c4127b58cffe299d579803a32653e488e02eaa00548d54a7af589ca9"
+  },
+  {
+    "name": "libpython3.13-stdlib",
+    "version": "3.13.5-2+deb13u5",
+    "url": "https://deb.debian.org/debian/pool/main/p/python3.13/libpython3.13-stdlib_3.13.5-2+deb13u5_riscv64.deb",
+    "size": 1921220,
+    "sha256": "0a8cd5a602d1464cd67fe3c5b864cd062f0e5492768ff6dc80d0f4d2b371409b"
+  },
+  {
+    "name": "python3.13-minimal",
+    "version": "3.13.5-2+deb13u5",
+    "url": "https://deb.debian.org/debian/pool/main/p/python3.13/python3.13-minimal_3.13.5-2+deb13u5_riscv64.deb",
+    "size": 2169280,
+    "sha256": "2d21f0475e95c00468421f914ecb3d7f89cd199617e5a6dc7c693e975c225156"
+  },
+  {
+    "name": "libreadline8t64",
+    "version": "8.2-6",
+    "url": "https://deb.debian.org/debian/pool/main/r/readline/libreadline8t64_8.2-6_riscv64.deb",
+    "size": 169460,
+    "sha256": "a9a66fa49aed31e4d5ce6ab2fd4999ccc28bb185b58d645539ff6955c279eb47"
+  },
+  {
+    "name": "libsqlite3-0",
+    "version": "3.46.1-7+deb13u2",
+    "url": "https://deb.debian.org/debian/pool/main/s/sqlite3/libsqlite3-0_3.46.1-7+deb13u2_riscv64.deb",
+    "size": 907260,
+    "sha256": "a878475db5df8361879060e65bfc7bc7ac7fa0e44635ac2107cf5bd7e497e330"
+  },
+  {
+    "name": "libuuid1",
+    "version": "2.41.5-0+deb13u1",
+    "url": "https://deb.debian.org/debian/pool/main/u/util-linux/libuuid1_2.41.5-0+deb13u1_riscv64.deb",
+    "size": 39960,
+    "sha256": "8855961e9dd50ae01e93d8ceebc1b717afa28d7f22dc3854e2286cf1cc1bed6c"
+  },
+  {
+    "name": "liblzma5",
+    "version": "5.8.1-1+deb13u2",
+    "url": "https://deb.debian.org/debian/pool/main/x/xz-utils/liblzma5_5.8.1-1+deb13u2_riscv64.deb",
+    "size": 312884,
+    "sha256": "26d2554c6cc1b37946cadcea9cda254e0884100599475f47b1cef6217c3171cd"
+  },
+  {
+    "name": "zlib1g",
+    "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+    "url": "https://deb.debian.org/debian/pool/main/z/zlib/zlib1g_1.3.dfsg+really1.3.1-1+deb13u1_riscv64.deb",
+    "size": 85616,
+    "sha256": "9ef7002c66324b32b66d894dbe2fd045db8fab38da32be5007c4a01ed0a7b495"
+  }
+]

@@ -1,0 +1,2 @@
+# Guardian lifecycle 1.0.54
+`guardian_service.guardian` is an in-process context manager combining authenticated monitored sessions with explicit recovery provider startup. It checks the gate before and after cleanup, yields the gate and removed names, and delegates shutdown locking to monitored_session. No automatic provider fallback. Use a dedicated private recovery parent. This is not a systemd daemon; cleanup is not cancellable mid-operation, and hardware validation remains pending.

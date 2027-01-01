@@ -1,0 +1,2 @@
+# Planning template only. Confirm makefile discovery in the pinned AOSP branch.
+PRODUCT_MAKEFILES := $(LOCAL_DIR)/nu_avd_x86_64.mk

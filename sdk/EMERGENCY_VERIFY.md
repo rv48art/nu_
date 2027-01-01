@@ -1,0 +1,2 @@
+# Emergency recovery verification — 1.0.45
+Use recovery_verify.verify(primary, emergency) to explicitly load and compare two 32-byte secrets using constant-time comparison. Returns True on equality; otherwise raises. No cleanup, writes or automatic fallback. Providers must be independently configured. TPM tests use mocks; matching secrets do not prove physical independence. Orphan provisioning cleanup remains pending.

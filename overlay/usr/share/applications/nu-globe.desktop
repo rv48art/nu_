@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Paradise Globe
+Icon=nu-globe
+Exec=/usr/local/bin/nu_ globe
+Terminal=false
+StartupNotify=true
+Categories=Game;Simulation;

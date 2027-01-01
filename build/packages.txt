@@ -1,0 +1,19 @@
+xorriso squashfs-tools util-linux-extra python3-pyside6.qtwidgets python3-pyside6.qtsvg python3-pyside6.qttest
+python3-pil python3-cryptography python3-venv python3-pip python3-apt python3-yaml
+libssl-dev zlib1g-dev build-essential git curl vim nano htop ripgrep jq rsync shellcheck
+xfce4-whiskermenu-plugin xfce4-screensaver thunar-archive-plugin xarchiver xterm
+apparmor-utils unattended-upgrades apt-listchanges needrestart debsecan
+cryptsetup-initramfs gnome-disk-utility gparted keepassxc
+wireguard-tools network-manager-openvpn-gnome network-manager-gnome
+fonts-inter fonts-jetbrains-mono papirus-icon-theme
+xvfb xauth x11-utils 
+firefox-esr libreoffice-writer libreoffice-calc libreoffice-impress vlc
+synaptic usbutils pciutils gnome-calculator
+plymouth-themes desktop-file-utils libcap2-bin bubblewrap
+tpm2-tools fuse3 python3-fusepy python3-psutil btrfs-progs timeshift btop
+ovmf mokutil sbsigntool efibootmgr plymouth-label network-manager-openvpn
+python3-cffi-backend
+python3-numpy python3-opencv python3-scipy python3-argon2 python3-tk python3-gi-cairo fonts-noto-core python3-xdg
+python3-qrcode python3-zbar zbar-tools
+python3-pyside6.qtmultimediawidgets python3-pyside6.qttexttospeech qt6-speech-speechd-plugin blueman libphonenumber8
+gimp inkscape krita blender kdenlive audacity godot3 geany ffmpeg poppler-utils nodejs esbuild cmake ninja-build python3-pygame sqlite3

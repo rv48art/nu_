@@ -1,0 +1,27 @@
+# nu_ OS / Raspberry Pi 4 and 5, ARM64
+# Produce startup settings for the prepared card.
+ "nu_ OS 2.1 RC4 / Raspberry Pi"
+
+ "nu_ OS"
+
+ "nu_ desktop for Raspberry Pi 4 and 5"
+
+ "Raspberry Pi OS 64-bit, Debian 13"
+
+ "kernel8.img"
+
+ "bcm2711-rpi-4-b.dtb"
+
+ "initramfs8"
+
+ "kernel_2712.img"
+
+ "bcm2712-rpi-5-b.dtb"
+
+ "initramfs_2712"
+
+ "start4.elf"
+
+ "fixup4.dat"
+
+

@@ -1,0 +1,506 @@
+[
+  {
+    "name": "halt",
+    "id": 0,
+    "codepoint": "U+E000",
+    "file": "000_halt.svg"
+  },
+  {
+    "name": "const",
+    "id": 1,
+    "codepoint": "U+E001",
+    "file": "001_const.svg"
+  },
+  {
+    "name": "load",
+    "id": 2,
+    "codepoint": "U+E002",
+    "file": "002_load.svg"
+  },
+  {
+    "name": "store",
+    "id": 3,
+    "codepoint": "U+E003",
+    "file": "003_store.svg"
+  },
+  {
+    "name": "add",
+    "id": 4,
+    "codepoint": "U+E004",
+    "file": "004_add.svg"
+  },
+  {
+    "name": "sub",
+    "id": 5,
+    "codepoint": "U+E005",
+    "file": "005_sub.svg"
+  },
+  {
+    "name": "mul",
+    "id": 6,
+    "codepoint": "U+E006",
+    "file": "006_mul.svg"
+  },
+  {
+    "name": "div",
+    "id": 7,
+    "codepoint": "U+E007",
+    "file": "007_div.svg"
+  },
+  {
+    "name": "mod",
+    "id": 8,
+    "codepoint": "U+E008",
+    "file": "008_mod.svg"
+  },
+  {
+    "name": "lt",
+    "id": 9,
+    "codepoint": "U+E009",
+    "file": "009_lt.svg"
+  },
+  {
+    "name": "eq",
+    "id": 10,
+    "codepoint": "U+E00A",
+    "file": "010_eq.svg"
+  },
+  {
+    "name": "print",
+    "id": 11,
+    "codepoint": "U+E00B",
+    "file": "011_print.svg"
+  },
+  {
+    "name": "jump",
+    "id": 12,
+    "codepoint": "U+E00C",
+    "file": "012_jump.svg"
+  },
+  {
+    "name": "jz",
+    "id": 13,
+    "codepoint": "U+E00D",
+    "file": "013_jz.svg"
+  },
+  {
+    "name": "call",
+    "id": 14,
+    "codepoint": "U+E00E",
+    "file": "014_call.svg"
+  },
+  {
+    "name": "ret",
+    "id": 15,
+    "codepoint": "U+E00F",
+    "file": "015_ret.svg"
+  },
+  {
+    "name": "array",
+    "id": 16,
+    "codepoint": "U+E010",
+    "file": "016_array.svg"
+  },
+  {
+    "name": "index",
+    "id": 17,
+    "codepoint": "U+E011",
+    "file": "017_index.svg"
+  },
+  {
+    "name": "len",
+    "id": 18,
+    "codepoint": "U+E012",
+    "file": "018_len.svg"
+  },
+  {
+    "name": "pop",
+    "id": 19,
+    "codepoint": "U+E013",
+    "file": "019_pop.svg"
+  },
+  {
+    "name": "le",
+    "id": 20,
+    "codepoint": "U+E014",
+    "file": "020_le.svg"
+  },
+  {
+    "name": "gt",
+    "id": 21,
+    "codepoint": "U+E015",
+    "file": "021_gt.svg"
+  },
+  {
+    "name": "ge",
+    "id": 22,
+    "codepoint": "U+E016",
+    "file": "022_ge.svg"
+  },
+  {
+    "name": "ne",
+    "id": 23,
+    "codepoint": "U+E017",
+    "file": "023_ne.svg"
+  },
+  {
+    "name": "true_div",
+    "id": 24,
+    "codepoint": "U+E018",
+    "file": "024_true_div.svg"
+  },
+  {
+    "name": "sqrt",
+    "id": 25,
+    "codepoint": "U+E019",
+    "file": "025_sqrt.svg"
+  },
+  {
+    "name": "sin",
+    "id": 26,
+    "codepoint": "U+E01A",
+    "file": "026_sin.svg"
+  },
+  {
+    "name": "cos",
+    "id": 27,
+    "codepoint": "U+E01B",
+    "file": "027_cos.svg"
+  },
+  {
+    "name": "setindex",
+    "id": 28,
+    "codepoint": "U+E01C",
+    "file": "028_setindex.svg"
+  },
+  {
+    "name": "square",
+    "id": 256,
+    "codepoint": "U+E100",
+    "file": "256_square.svg"
+  },
+  {
+    "name": "hypot",
+    "id": 257,
+    "codepoint": "U+E101",
+    "file": "257_hypot.svg"
+  },
+  {
+    "name": "sum3",
+    "id": 258,
+    "codepoint": "U+E102",
+    "file": "258_sum3.svg"
+  },
+  {
+    "name": "mean2",
+    "id": 259,
+    "codepoint": "U+E103",
+    "file": "259_mean2.svg"
+  },
+  {
+    "name": "abs",
+    "id": 260,
+    "codepoint": "U+E104",
+    "file": "260_abs.svg"
+  },
+  {
+    "name": "min2",
+    "id": 261,
+    "codepoint": "U+E105",
+    "file": "261_min2.svg"
+  },
+  {
+    "name": "max2",
+    "id": 262,
+    "codepoint": "U+E106",
+    "file": "262_max2.svg"
+  },
+  {
+    "name": "clamp",
+    "id": 263,
+    "codepoint": "U+E107",
+    "file": "263_clamp.svg"
+  },
+  {
+    "name": "distance2",
+    "id": 264,
+    "codepoint": "U+E108",
+    "file": "264_distance2.svg"
+  },
+  {
+    "name": "text_equal",
+    "id": 265,
+    "codepoint": "U+E109",
+    "file": "265_text_equal.svg"
+  },
+  {
+    "name": "array_sum",
+    "id": 266,
+    "codepoint": "U+E10A",
+    "file": "266_array_sum.svg"
+  },
+  {
+    "name": "dot2",
+    "id": 267,
+    "codepoint": "U+E10B",
+    "file": "267_dot2.svg"
+  },
+  {
+    "name": "distance3",
+    "id": 268,
+    "codepoint": "U+E10C",
+    "file": "268_distance3.svg"
+  },
+  {
+    "name": "array_mean",
+    "id": 269,
+    "codepoint": "U+E10D",
+    "file": "269_array_mean.svg"
+  },
+  {
+    "name": "array_min",
+    "id": 270,
+    "codepoint": "U+E10E",
+    "file": "270_array_min.svg"
+  },
+  {
+    "name": "array_max",
+    "id": 271,
+    "codepoint": "U+E10F",
+    "file": "271_array_max.svg"
+  },
+  {
+    "name": "array_variance",
+    "id": 272,
+    "codepoint": "U+E110",
+    "file": "272_array_variance.svg"
+  },
+  {
+    "name": "dot3",
+    "id": 273,
+    "codepoint": "U+E111",
+    "file": "273_dot3.svg"
+  },
+  {
+    "name": "relu",
+    "id": 274,
+    "codepoint": "U+E112",
+    "file": "274_relu.svg"
+  },
+  {
+    "name": "sigmoid",
+    "id": 275,
+    "codepoint": "U+E113",
+    "file": "275_sigmoid.svg"
+  },
+  {
+    "name": "cross3",
+    "id": 276,
+    "codepoint": "U+E114",
+    "file": "276_cross3.svg"
+  },
+  {
+    "name": "normalize3",
+    "id": 277,
+    "codepoint": "U+E115",
+    "file": "277_normalize3.svg"
+  },
+  {
+    "name": "matmul",
+    "id": 278,
+    "codepoint": "U+E116",
+    "file": "278_matmul.svg"
+  },
+  {
+    "name": "transpose",
+    "id": 279,
+    "codepoint": "U+E117",
+    "file": "279_transpose.svg"
+  },
+  {
+    "name": "softmax",
+    "id": 280,
+    "codepoint": "U+E118",
+    "file": "280_softmax.svg"
+  },
+  {
+    "name": "arc:relu-square",
+    "id": 281,
+    "codepoint": "U+E119",
+    "file": "281_arc-relu-square.svg"
+  },
+  {
+    "name": "arc:square-sqrt",
+    "id": 282,
+    "codepoint": "U+E11A",
+    "file": "282_arc-square-sqrt.svg"
+  },
+  {
+    "name": "wave:sum3-relu",
+    "id": 283,
+    "codepoint": "U+E11B",
+    "file": "283_wave-sum3-relu.svg"
+  },
+  {
+    "name": "wave:dot3-relu",
+    "id": 284,
+    "codepoint": "U+E11C",
+    "file": "284_wave-dot3-relu.svg"
+  },
+  {
+    "name": "ring:mean-relu",
+    "id": 285,
+    "codepoint": "U+E11D",
+    "file": "285_ring-mean-relu.svg"
+  },
+  {
+    "name": "triangle:horizontal",
+    "id": 256,
+    "codepoint": "U+E100",
+    "file": "256_triangle-horizontal.svg"
+  },
+  {
+    "name": "triangle:vertical",
+    "id": 257,
+    "codepoint": "U+E101",
+    "file": "257_triangle-vertical.svg"
+  },
+  {
+    "name": "triangle:diagonal",
+    "id": 258,
+    "codepoint": "U+E102",
+    "file": "258_triangle-diagonal.svg"
+  },
+  {
+    "name": "triangle:cross",
+    "id": 259,
+    "codepoint": "U+E103",
+    "file": "259_triangle-cross.svg"
+  },
+  {
+    "name": "triangle:ring",
+    "id": 260,
+    "codepoint": "U+E104",
+    "file": "260_triangle-ring.svg"
+  },
+  {
+    "name": "square:horizontal",
+    "id": 261,
+    "codepoint": "U+E105",
+    "file": "261_square-horizontal.svg"
+  },
+  {
+    "name": "square:vertical",
+    "id": 262,
+    "codepoint": "U+E106",
+    "file": "262_square-vertical.svg"
+  },
+  {
+    "name": "square:diagonal",
+    "id": 263,
+    "codepoint": "U+E107",
+    "file": "263_square-diagonal.svg"
+  },
+  {
+    "name": "square:cross",
+    "id": 264,
+    "codepoint": "U+E108",
+    "file": "264_square-cross.svg"
+  },
+  {
+    "name": "square:ring",
+    "id": 265,
+    "codepoint": "U+E109",
+    "file": "265_square-ring.svg"
+  },
+  {
+    "name": "pentagon:horizontal",
+    "id": 266,
+    "codepoint": "U+E10A",
+    "file": "266_pentagon-horizontal.svg"
+  },
+  {
+    "name": "pentagon:vertical",
+    "id": 267,
+    "codepoint": "U+E10B",
+    "file": "267_pentagon-vertical.svg"
+  },
+  {
+    "name": "pentagon:diagonal",
+    "id": 268,
+    "codepoint": "U+E10C",
+    "file": "268_pentagon-diagonal.svg"
+  },
+  {
+    "name": "pentagon:cross",
+    "id": 269,
+    "codepoint": "U+E10D",
+    "file": "269_pentagon-cross.svg"
+  },
+  {
+    "name": "pentagon:ring",
+    "id": 270,
+    "codepoint": "U+E10E",
+    "file": "270_pentagon-ring.svg"
+  },
+  {
+    "name": "hexagon:horizontal",
+    "id": 271,
+    "codepoint": "U+E10F",
+    "file": "271_hexagon-horizontal.svg"
+  },
+  {
+    "name": "hexagon:vertical",
+    "id": 272,
+    "codepoint": "U+E110",
+    "file": "272_hexagon-vertical.svg"
+  },
+  {
+    "name": "hexagon:diagonal",
+    "id": 273,
+    "codepoint": "U+E111",
+    "file": "273_hexagon-diagonal.svg"
+  },
+  {
+    "name": "hexagon:cross",
+    "id": 274,
+    "codepoint": "U+E112",
+    "file": "274_hexagon-cross.svg"
+  },
+  {
+    "name": "hexagon:ring",
+    "id": 275,
+    "codepoint": "U+E113",
+    "file": "275_hexagon-ring.svg"
+  },
+  {
+    "name": "octagon:horizontal",
+    "id": 276,
+    "codepoint": "U+E114",
+    "file": "276_octagon-horizontal.svg"
+  },
+  {
+    "name": "octagon:vertical",
+    "id": 277,
+    "codepoint": "U+E115",
+    "file": "277_octagon-vertical.svg"
+  },
+  {
+    "name": "octagon:diagonal",
+    "id": 278,
+    "codepoint": "U+E116",
+    "file": "278_octagon-diagonal.svg"
+  },
+  {
+    "name": "octagon:cross",
+    "id": 279,
+    "codepoint": "U+E117",
+    "file": "279_octagon-cross.svg"
+  },
+  {
+    "name": "octagon:ring",
+    "id": 280,
+    "codepoint": "U+E118",
+    "file": "280_octagon-ring.svg"
+  }
+]

@@ -1,0 +1,117 @@
+#!/usr/bin/python3 -ISB
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Read Debian's security service state, request a signed update or run a local scan."""
+import json,os,sys,stat,re,subprocess as sp,datetime,time,signal,ctypes
+from pathlib import Path
+ROOT=Path('/usr/lib/nu-os')
+sys.path.insert(0,str(ROOT/'sdk'))
+import nu_language as nu
+PATH='/usr/sbin:/usr/bin:/sbin:/bin'
+ENV=dict(PATH=PATH,LC_ALL='C.UTF-8',HOME='/root' if os.getuid()==0 else str(Path.home()))
+DB=Path('/var/lib/clamav')
+def query(*args):
+    try:
+        p=sp.run(args,env=ENV,stdin=sp.DEVNULL,timeout=4,capture_output=True,text=True,errors='replace')
+    except (OSError,sp.SubprocessError):
+        return ''
+    return p.stdout.strip() if p.returncode==0 else ''
+def when(epoch):
+    if not epoch:return 'Unknown'
+    return datetime.datetime.fromtimestamp(epoch,tz=datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
+def feed(name):
+    for suffix in ('cld','cvd'):
+        f=DB/(name+'.'+suffix)
+        try:
+            if f.is_symlink() or not f.is_file():continue
+            with f.open('rb') as r:header=r.read(512).decode('ascii','strict').strip().strip('\0').split(':')
+            if header[0]!='ClamAV-VDB' or len(header)<9:continue
+            version,epoch=int(header[2]),int(header[8].strip())
+            if 0<version<=2147483647 and 946684800<epoch<4102444800:return version,epoch
+        except (OSError,UnicodeError,ValueError):pass
+    return 0,0
+def service(name):
+    if not os.path.isdir('/run/systemd/system'):return False
+    return query('systemctl','is-active',name)=='active' and query('systemctl','is-enabled',name)=='enabled'
+def status():
+    daily,published=feed('daily')
+    definitions=bool(daily and feed('main')[0] and feed('bytecode')[0])
+    active=service('clamav-freshclam.service')
+    jobs=service('apt-daily-upgrade.timer') and service('apt-daily.timer')
+    config=query('apt-config','dump')
+    updates=bool(jobs and os.path.isfile('/usr/bin/unattended-upgrade') and
+       re.search(r'(?im)^APT::Periodic::Unattended-Upgrade\s+"[1-9]\d*";',config)
+       and re.search(r'(?im)^APT::Periodic::Update-Package-Lists\s+"[1-9]\d*";',config))
+    version=query('dpkg-query','-W','-f=${Version}','clamav')
+    installed=bool(version and os.access('/usr/bin/clamscan',os.X_OK))
+    recent=bool(definitions and -120<=int(time.time())-published<=72*3600)
+    text=(ROOT/'studio/System/GuardStatus.nu').read_text('utf8')
+    args=dict(engine=int(installed),definitions=int(definitions),recent=int(recent),refresh=int(active),updates=int(updates))
+    title,=nu.execute(nu.compile_text(text,args))
+    return dict(ok=all(args.values()),watching=False,running=bool(installed and definitions),
+        current=recent,automatic=active and updates,engine=installed,installed=version or 'unknown',daily=daily,
+        published=when(published),loaded='Local',active_database=daily,
+        last_signatures='FreshClam active' if active else 'Check FreshClam',
+        last_engine='APT scheduled' if updates else 'Review APT timers',info=title)
+def update():
+    if os.geteuid()!=0:
+        print('Run sudo nu-guard --update in Terminal.');return 2
+    os.chdir('/')
+    sp.run(['/usr/bin/apt-get','-o','APT::Update::Error-Mode=any','update'],env=ENV,check=True)
+    sp.run(['/usr/bin/apt-get','--only-upgrade','--no-remove','install','clamav','clamav-freshclam'],env=ENV,check=True)
+    if query('systemctl','is-active','clamav-freshclam.service')=='active':
+        sp.run(['/usr/bin/systemctl','restart','clamav-freshclam.service'],check=True,env=ENV)
+        print('FreshClam restarted. Check the published date in Guard after the service connects.')
+    else:
+        sp.run(['/usr/bin/freshclam','--stdout'],check=True,env=ENV)
+    return 0
+def scan(path):
+    if os.geteuid()==0:
+        print('Run scans as your normal desktop user.');return 2
+    p=Path(path).absolute()
+    if not p.is_absolute() or p.is_symlink() or not(p.is_dir() or p.is_file()):
+        print('Select a regular local file or directory.');return 2
+    if p.is_file() and p.stat().st_size>256*1024**2:
+        print('Incomplete check. This file is larger than 256 MiB.');return 2
+    if not status()['running']:
+        print('The engine or virus definitions are missing. Run the updater, then try again.');return 2
+    # Guard is a child of the GUI. A cancelled scan must stop the scanner too.
+    parent=os.getpid()
+    def cancel_on_exit():
+        libc=ctypes.CDLL(None,use_errno=True)
+        if libc.prctl(1,signal.SIGKILL,0,0,0)!=0 or os.getppid()!=parent:os._exit(2)
+    argv=['/usr/bin/clamscan','--recursive=yes','--infected','--stdout','--follow-dir-symlinks=0','--follow-file-symlinks=0',
+          '--cross-fs=no','--max-filesize=256M','--max-scansize=512M','--max-scantime=110000','--max-files=10000',
+          '--alert-exceeds-max=yes','--alert-encrypted=yes','--',str(p)]
+    proc=sp.Popen(argv,stdin=sp.DEVNULL,stdout=sp.PIPE,stderr=sp.STDOUT,env=ENV,text=True,errors='replace',
+                  preexec_fn=cancel_on_exit,bufsize=1)
+    gaps=hits=checked=0
+    for line in proc.stdout:
+        print(line.rstrip(),flush=True)
+        if line.rstrip().endswith(' FOUND'):
+            if re.search(r': Heuristics\.(Limits\.|Encrypted\.)',line):gaps+=1
+            else:hits+=1
+        if line.rstrip().endswith(' ERROR') or line.startswith(('WARNING:','ERROR:')):gaps+=1
+        if m:=re.match(r'Scanned files:\s*(\d+)',line):checked=int(m.group(1))
+    rc=proc.wait()
+    if hits:return 1
+    if gaps or rc or not checked:
+        print('Coverage incomplete. Check skipped files, limits or read errors.');return 2
+    return 0
+def main(argv):
+    if not argv or argv==['--json']:
+        d=status()
+        if argv:print(json.dumps(d,ensure_ascii=False))
+        else:
+            print(d['info'])
+            print('ClamAV',d['installed'],'   Daily',d['daily'],'   ',d['published'])
+            print(d['last_signatures'],'   ',d['last_engine'])
+            print('On-demand scanning. Use nu-guard -- file or folder.')
+        return 0
+    if argv==['--update']:return update()
+    if len(argv)==2 and argv[0]=='--':return scan(argv[1])
+    if len(argv)==1 and not argv[0].startswith('-'):return scan(argv[0])
+    print('Run nu-guard [--json | -- path | --update]');return 2
+if __name__=='__main__':
+    try:sys.exit(main(sys.argv[1:]))
+    except (OSError,ValueError,sp.SubprocessError) as err:
+        print('Could not complete the request.',str(err)[:160],file=sys.stderr);sys.exit(2)

@@ -1,0 +1,81 @@
+# A rehearsal stays private. A media build gets a separate launch test.
+# @input sources
+ 0
+ input_error
+# @input offline
+ 0
+ guest_error
+# @input policies
+ 0
+ policy_error
+# @input trace
+ 0
+ trace_error
+# @input clock
+ 0
+ installer_error
+# @input guard
+ 0
+ guard_error
+# @input tools
+ 0
+ tools_error
+# @input games
+ 0
+ games_error
+# @input media
+ 0
+ rehearsal
+# @input hybrid
+ 0
+ boot_error
+# @input readback
+ 0
+ transport_error
+ "test-installer"
+
+
+input_error:
+ "verify-sources"
+
+
+guest_error:
+ "isolate-guest"
+
+
+policy_error:
+ "restore-policies"
+
+
+trace_error:
+ "rebuild-verified-trace"
+
+
+installer_error:
+ "repair-clock"
+
+
+guard_error:
+ "review-scanner"
+
+
+tools_error:
+ "preserve-tools"
+
+
+games_error:
+ "inspect-games"
+
+
+rehearsal:
+ "fixture-only"
+
+
+boot_error:
+ "repair-boot"
+
+
+transport_error:
+ "check-image"
+
+

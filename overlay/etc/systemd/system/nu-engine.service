@@ -1,0 +1,35 @@
+[Unit]
+Description=nu_ Guard signed ClamAV LTS engine check
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecCondition=/usr/bin/python3 -I /usr/lib/nu-os/guard/online.py
+ExecStart=/usr/bin/python3 -I /usr/lib/nu-os/guard/engine.py
+TimeoutStartSec=16min
+ProtectHome=yes
+ReadWritePaths=/var/lib/nu-engine
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK
+CapabilityBoundingSet=CAP_SETUID CAP_SETGID CAP_DAC_OVERRIDE CAP_CHOWN
+UMask=0022
+TasksMax=15
+MemoryMax=1800M
+Nice=10
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectControlGroups=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+ProtectClock=yes
+ProtectHostname=yes
+LockPersonality=yes
+RestrictSUIDSGID=yes
+RestrictRealtime=yes
+RestrictNamespaces=yes
+SystemCallArchitectures=native
+RemoveIPC=yes
+LimitCORE=0

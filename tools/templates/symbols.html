@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'none'">
+<title>nu_   /   Symbol library</title>
+<style>
+@MONO_FACE@
+
+@font-face{font-family:NuSymbols;src:url(data:font/ttf;base64,@SYMBOLS@)}
+@font-face{font-family:NuGeometry;src:url(data:font/ttf;base64,@GEOMETRY@)}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--base:#050505;--paper:#101010;--ink:#fafafa;--soft:#b6b6b6;--edge:#303030;--inset:#0a0a0a}
+:root.light{color-scheme:light;--base:#fff;--paper:#f6f6f6;--ink:#111;--soft:#484848;--edge:#cecece;--inset:#fff}
+body{margin:0;background:var(--base);color:var(--ink);font:16px/1.5 "nu_ Mono",monospace}
+main,header{max-width:1640px;margin:auto;padding:0 clamp(20px,4vw,70px)}
+header{display:flex;align-items:center;gap:26px;height:82px}
+.logo{font-size:30px;font-weight:800;letter-spacing:-.05em}
+.version,.meta,small{font:13px/1.5 "nu_ Mono",monospace;color:var(--soft)}
+#tone{margin-left:auto}
+h1,h2,p{margin:0}
+h1{font-size:clamp(38px,5vw,76px);letter-spacing:-.06em;line-height:1.04;font-weight:650;margin-bottom:12px}
+h2{font-size:27px;line-height:1.2;letter-spacing:-.035em;overflow-wrap:anywhere}
+.hero{padding:36px 0 34px;border-top:1px solid var(--edge)}
+p{color:var(--soft);max-width:67ch}
+button,input,select{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--edge);border-radius:11px;padding:10px 15px}
+button,select{cursor:pointer;font-size:15px;font-weight:600}
+button:hover,select:hover{border-color:var(--soft)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+input{width:280px;min-width:0;flex:1}
+input::placeholder{color:var(--soft)}
+#matches{min-width:92px;text-align:right}
+.filters,.flex,.switch{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.filters{margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:10px;align-content:start}
+.grid button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px 5px 13px;min-height:132px;font-size:14px;letter-spacing:-.02em;overflow-wrap:anywhere}
+.grid button[aria-pressed=true]{border:1px solid var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.glyph{display:block;font:74px/1 NuSymbols,sans-serif}
+.glyph.alt{font-family:NuGeometry,sans-serif}
+.inspector .glyph{font-size:96px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(330px,31%);gap:clamp(22px,3vw,54px);align-items:start;padding-bottom:72px}
+.inspector{border-radius:20px;border:1px solid var(--edge);background:var(--paper);padding:24px;position:sticky;top:20px}
+.inspector .flex{margin-bottom:18px}
+.details{display:flex;gap:18px;align-items:center;margin-bottom:22px}
+.details .meta{margin-top:8px}
+#meaning{font-size:14px;line-height:1.5;margin:6px 0 18px;min-height:42px}
+.switch{border-top:1px solid var(--edge);padding-top:17px}
+.switch button{margin-left:auto;font-size:13px;padding:7px 12px}
+pre{border:1px solid var(--edge);background:var(--inset);padding:16px;border-radius:12px;margin:12px 0;
+overflow:auto;max-height:28vh;font:15px/1.5 "nu_ Mono",monospace;white-space:pre}
+pre.shapes{font:24px/1.4 NuSymbols,"nu_ Mono",monospace}
+pre.shapes.alt{font-family:NuGeometry,"nu_ Mono",monospace}
+.output{display:flex;align-items:center;justify-content:space-between;margin:16px 0 20px}
+.output b{font:600 19px/1.4 "nu_ Mono",monospace}
+.primary{background:var(--ink);color:var(--base);width:100%;border-color:var(--ink)}
+#notice{font-size:13px;min-height:22px;margin-top:12px;color:var(--soft)}
+aside{font-size:14px;color:var(--soft);padding:0 0 40px}
+@media(max-width:845px){.cols{grid-template-columns:1fr}.inspector{position:static;grid-row:1}.grid{grid-template-columns:repeat(auto-fill,minmax(132px,1fr))}.filters{display:grid;grid-template-columns:1fr auto}.filters input{width:100%;grid-column:span 2}.version{display:none}.hero{padding:18px 0 26px}.inspector{padding:18px}.inspector .glyph{font-size:70px}pre{max-height:160px}}
+@media(prefers-reduced-motion:no-preference){button{transition:border-color .15s}}
+</style></head>
+<body><header><span class="logo">nu_</span><span class="version">LANGUAGE 1.0.89 &nbsp; / &nbsp; OFFLINE REFERENCE</span><button id="tone" aria-pressed="false">White background</button></header>
+<main><div class="hero"><h1>Symbol library</h1><p>59 commands and 25 alternate shapes. Select a symbol to try its example in Studio.</p></div>
+<div class="cols"><div>
+<div class="filters">
+<input id="search" type="search" placeholder="Search name, ID or Unicode value" aria-label="Search symbols" autocomplete="off">
+<select id="filter" aria-label="Filter symbols"><option value="">All symbols</option><option value="core">Core</option><option value="math">Functions</option><option value="pair">Compounds</option><option value="alt">Geometric</option></select>
+<span id="matches" class="meta" aria-live="polite"></span></div>
+<div class="grid" id="cards"></div><p id="empty" hidden>No matching symbols. Clear the search or choose a different group.</p>
+</div>
+<section class="inspector" aria-label="Selected command" id="detail">
+<div class="details"><span id="icon" class="glyph" aria-hidden="true"></span><div><h2 id="name"></h2><p id="info" class="meta"></p></div></div>
+<p id="meaning"></p>
+<div class="flex"><button id="copyName">Copy name</button><button id="copyChar">Copy glyph</button></div>
+<div class="switch"><small id="kind">NU_ SOURCE</small><button id="toggle">View glyphs</button></div>
+<pre id="example"></pre><div class="output"><small>OUTPUT</small><b id="answer"></b></div>
+<button class="primary" id="copy">Copy example</button><div id="notice" role="status"></div>
+</section>
+</div><aside>Commands and their geometric aliases share a Unicode private-use character. Choose the Nu Geometry font for alternate shapes. Your clipboard receives plain text. This page works offline.</aside></main>
+<script>
+const data=@CATALOG@;
+const by=id=>document.getElementById(id);
+let selected=data[0],shapes=false;
+const nodes=data.map(d=>{
+ const b=document.createElement('button'),g=document.createElement('span'),t=document.createElement('span');
+ g.className='glyph'+(d.group==='alt'?' alt':'');g.textContent=d.char;g.setAttribute('aria-hidden','true');
+ t.textContent=d.name;b.append(g,t);b.title=d.name+'   /   ID '+d.id;b.dataset.name=d.name;
+ b.addEventListener('click',()=>{select(d);if(matchMedia('(max-width:845px)').matches)by('detail').scrollIntoView({block:'start'});});
+ by('cards').append(b);return b;
+});
+function show(){
+ by('kind').textContent=shapes?'GLYPH SOURCE':'NU_ SOURCE';
+ by('toggle').textContent=shapes?'View names':'View glyphs';
+ by('example').textContent=(shapes?selected.glyphs:selected.example).trimEnd();
+ by('example').className=shapes?'shapes'+(selected.group==='alt'?' alt':''):'';
+ by('notice').textContent='';
+}
+function select(d){
+ selected=d;by('name').textContent=d.name;by('icon').textContent=d.char;by('icon').className='glyph'+(d.group==='alt'?' alt':'');
+ by('info').textContent='ID '+d.id+'   /   '+d.codepoint;by('meaning').textContent=d.description;
+ by('answer').textContent=d.result;nodes.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.name===d.name)));
+ show();
+}
+function filter(){
+ const q=by('search').value.toLowerCase().trim(),group=by('filter').value;let n=0,first;
+ data.forEach((d,i)=>{
+   const ok=(!group||group===d.group)&&[d.name,d.codepoint,d.canonical,d.char,String(d.id)].some(t=>t.toLowerCase().includes(q));
+   nodes[i].hidden=!ok;nodes[i].style.display=ok?'flex':'none';if(ok){n++;first??=d;}
+ });
+ by('matches').textContent=n+(n===1?' symbol':' symbols');by('empty').hidden=!!n;
+ if(first&&nodes[data.indexOf(selected)].hidden)select(first);
+}
+async function copy(value,what){
+ let ok=false;
+ try{await navigator.clipboard.writeText(value);ok=true;}catch{
+  const area=document.createElement('textarea');area.value=value;area.style.position='fixed';area.style.left='-9999px';document.body.append(area);
+  area.focus();area.select();try{ok=document.execCommand('copy');}catch{}area.remove();
+ }
+ by('notice').textContent=ok?what+' copied.':'Select the text and copy it manually.';
+}
+by('search').oninput=filter;by('filter').onchange=filter;by('toggle').onclick=()=>{shapes=!shapes;show();};
+by('tone').onclick=()=>{const light=document.documentElement.classList.toggle('light');by('tone').textContent=light?'Black background':'White background';by('tone').setAttribute('aria-pressed',light);};
+by('copy').onclick=()=>copy(by('example').textContent,'Example');by('copyChar').onclick=()=>copy(selected.char,'Character');by('copyName').onclick=()=>copy(selected.name,'Name');
+select(selected);filter();
+</script></body></html>

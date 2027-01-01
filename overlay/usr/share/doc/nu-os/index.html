@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' file:; base-uri 'none'">
+<title>nu_ OS • Desktop guide</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;color-scheme:dark}body{margin:0;color:white;background:#080808;font:16px/1.58 "nu_ Mono",monospace}
+nav{display:flex;align-items:center;gap:22px;border-bottom:1px solid #333;padding:15px max(5vw,25px);overflow:auto;background:#080808;white-space:nowrap}
+a{color:inherit;text-underline-offset:4px}nav a{text-decoration:none;color:#ccc;font-size:14px}nav strong{font-size:23px;margin-right:3vw}
+a:hover,a:focus{color:white;text-decoration:underline}main{max-width:1070px;margin:auto;padding:0 6vw 10vh}
+header{margin:0 -6vw;padding:9vh 6vw 7vh;background:linear-gradient(90deg,black 10%,#000c 42%,#0000),url(../../backgrounds/nu-black.png) center/cover}
+h1{font-size:clamp(3.2rem,7vw,5.5rem);line-height:1.04;letter-spacing:-.06em;margin:.2em 0}
+h2{font-size:32px;letter-spacing:-.035em;margin:0 0 .6em}h3{font-size:20px;margin-top:1.2em}
+section{padding:42px 0 30px;border-top:1px solid #333}p,li,td{color:#ccc}strong,li b,p b{color:#fff}
+p{max-width:72ch}li+li{margin-top:9px}small,code,pre,kbd{font-family:"nu_ Mono",monospace}
+kbd,code{font-size:.92em;color:#fff;background:#1a1a1a;border-radius:4px;padding:.1em .3em}pre{padding:18px;border:1px solid #404040;border-radius:12px;background:#111;overflow:auto;line-height:1.6}
+small{font-size:13px;color:#ccc;letter-spacing:.07em}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px 8px;border-bottom:1px solid #262626}
+td:first-child{width:37%;color:#fff}aside{border-left:3px solid white;padding:9px 20px;background:#181818;margin:22px 0}
+@media(max-width:600px){nav{gap:16px}td{display:block;width:100%!important}td:first-child{padding-bottom:0;border-bottom:0}pre{font-size:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<nav><strong>nu_ OS</strong><a href="#start">Start</a><a href="#install">Install</a><a href="#studio">Studio</a><a href="sdk/Symbols.html">84 symbols ↗</a><a href="#protect">Security</a><a href="#tools">Tools</a><a href="#limits">Limits</a></nav>
+<main><header id="version"><small>LINUX x86_64 &nbsp; / &nbsp; 2.0 RC4</small><h1>Desktop guide</h1><p>Start a program, install the system and make it yours.</p></header>
+<section id="start"><h2>Find your way around</h2>
+<p>The workspace opens on top of Xfce. Use the bottom panel to switch between windows. Minimise the workspace to reach the desktop. To return, choose <b>nu_ Workspace</b> from Applications or run <code>nu_ studio</code>.</p>
+<p>Choose <b>System</b> for apps, settings, storage, updates and shutdown. Choose <b>Appearance</b> for a white or black background, then set workspace text and controls independently. The colour picker and six-digit hex fields both work. The workspace adjusts low contrast to keep text readable. Other apps use their own colour schemes.</p>
+<table>
+<tr><td><kbd>Alt</kbd> + <kbd>F3</kbd></td><td>Search installed applications</td></tr>
+<tr><td><kbd>Alt</kbd> + <kbd>Tab</kbd></td><td>Switch windows</td></tr>
+<tr><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd></td><td>Open a terminal</td></tr>
+<tr><td><kbd>Ctrl</kbd> + <kbd>,</kbd></td><td>Workspace appearance</td></tr>
+<tr><td><kbd>Esc</kbd> / <kbd>F1</kbd></td><td>Workspace home / this guide</td></tr></table>
+<p>To change startup behaviour, open <b>Settings → Session and Startup → Application Autostart</b>. Turn off <b>nu_ Workspace</b> to start at the Xfce desktop.</p></section>
+<section id="install"><h2>Install on a virtual disk</h2>
+<aside><strong>Choosing “Erase disk” destroys data on the selected disk.</strong> Back up important files first. For the safest first run, attach only an empty virtual disk.</aside>
+<ol><li>Create a 64-bit Linux VM with 4 GB of RAM, two or more processors and a blank virtual disk of at least 32 GB. Use 48 GB for development. Attach the nu_ OS ISO as optical media.</li>
+<li>Boot the VM and choose <b>Try or install nu_ OS</b>. The live desktop is temporary. Its local account has administrative access for setup. Do not store secrets in this session.</li>
+<li>Select <b>Install nu_ OS</b> and choose the language, region and keyboard. Confirm the target disk by name and size. For an empty VM disk, select <b>Erase disk</b> and ext4.</li>
+<li>Use the encryption option to protect data at rest when available. Choose a long, unique passphrase and keep a separate recovery copy. Check the keyboard layout before entering a passphrase.</li>
+<li>Create your own account. Use a unique password of at least 12 characters. Leave automatic login off. Review the summary before confirming the installation.</li>
+<li>Shut down, detach the ISO and start from the virtual disk. Sign in, connect to the internet and choose <b>System → Updates</b>. Restart after kernel updates.</li></ol>
+<p>The installer runs offline. Keep the installation medium attached until setup finishes. Files created during the live session are not automatically copied to the installed home folder.</p>
+<p>The Open image uses packages from Debian main. Some graphics, Wi-Fi and storage devices require additional firmware. The Hardware image includes redistributable device firmware and CPU microcode under their respective licences. Check your devices in the live session before installing on a physical computer.</p></section>
+<section id="studio"><h2>Run your first program</h2>
+<p>Choose <b>Open Studio</b>. Press <kbd>Ctrl</kbd> + <kbd>Enter</kbd> to run Signal.nu. It prints 49 and 8. Select <code>arc:relu-square</code>, open <b>Symbols</b>, search for <code>arc</code> and choose <code>arc:square-sqrt</code>. Run again. The first result becomes 7.</p>
+<pre>push 7
+arc:relu-square
+print
+halt</pre>
+<p><b>Library</b> contains five examples. Open <b>Glyphs.nu</b> to run the same instructions as actual characters. The <b>Glyphs</b> menu converts commands between names and symbols. Use the geometric font option for the 25 alternate shapes. Undo conversion with <kbd>Ctrl + Z</kbd>. <kbd>Ctrl + N</kbd> starts a new program. <kbd>Ctrl + S</kbd> saves readable source. <kbd>Ctrl + Shift + S</kbd> builds a compact executable. Store your work under <code>~/nu_</code> or another writable folder.</p>
+<p>The <a href="sdk/Symbols.html">offline symbol reference</a> includes 59 commands and 25 geometric aliases, with an example for every entry.</p>
+<h3>Read the OS source</h3>
+<p>Choose <b>Library → OS source</b> to see the nu_ programs used by the build and desktop. Open <b>Build.nu</b> and press <kbd>Ctrl</kbd> + <kbd>Enter</kbd>. The first two numbers give the builder’s CPU count and RAM in MiB. The following lines show the steps for the selected editions. Change the first value from <code>"All"</code> to <code>"Open"</code> and run again.</p>
+<p><b>Boot.nu</b> generates the boot entries. <b>Workspace.nu</b> chooses the live or installed desktop. <b>Weave.nu</b> calculates the wallpaper. These previews only print values. Save an edited copy in your own folder. The separate build kit runs the steps that create installation media.</p>
+<pre>nu_ system
+nu_ system Edition --arg edition=Hardware
+nu_ system Boot --arg loader=bios
+nu_ system Workspace --arg live=0</pre>
+<h3>Use the terminal</h3>
+<pre>nu_ demo
+mkdir -p ~/nu_
+cd ~/nu_
+cp /usr/lib/nu-os/studio/Programs/Signal.nu .
+nu_ run Signal.nu
+nu_ build Signal.nu Signal.nub
+nu_ run Signal.nub
+nu_ reference Signal.nub</pre>
+<p>The <code>.nub</code> loader accepts the Studio transport formats. The SDK also supports NP2 with a separately trusted schema. Use the <a href="sdk/NU_188.md">schema directory instructions</a> and <a href="sdk/NU_189.md">optimiser notes</a>. <code>nu_ native</code> invokes the raw SDK runtime for trusted inputs. Studio and <code>nu_ run</code> start the native worker with Bubblewrap and resource limits.</p></section>
+<section id="protect"><h2>Check system protections</h2>
+<p><b>System</b> reads local service status. In Terminal, <code>nu-check</code> lists the session, kernel and services. Run <code>sudo nu-check</code> on an installed system to see firewall rules, the AppArmor enforcement count, kernel settings and package state.</p>
+<ul><li>The nftables rules drop unsolicited incoming connections and forwarded traffic by default. Local programs can initiate outbound connections.</li>
+<li>AppArmor restricts applications with loaded profiles. Each application has its own coverage. Use trusted software and data.</li>
+<li>Debian security updates run periodically on an installed system when online. <code>nu-update</code> checks repositories and offers normal package upgrades. Install new nu_ workspace releases separately.</li>
+<li>Use KeePassXC for credentials and separate backups for your files. Timeshift snapshots help with system changes. Keep a second copy of personal data outside the computer.</li>
+<li>Secure Boot status reflects the firmware setting. Verify the ISO checksum separately before use. Protect access to the VM host and the installation medium.</li></ul>
+<h3>Check this session</h3>
+<p>Choose <b>System → Security</b> to see nine observations and the next step selected by <code>Guard.nu</code>. Refresh after changing a setting. A live session is temporary. For a permanent installation, enable Secure Boot, encrypt the system and keep a separate recovery copy of your passphrase. Apply updates from a trusted network.</p>
+<h3>Verify this installation</h3>
+<h3 id="guard">Check nu_ Guard</h3>
+<p>Choose <b>System → Guard</b>. Give the engine a moment to load after boot. Refresh shows the engine and definitions actually in memory. Guard scans locally. Its scanner has a private socket and no network access. The update helpers need a trusted internet connection. The Windows launcher starts offline.</p>
+<p>The file watcher asks ClamAV to block known detections under <code>/home</code> and <code>/media</code> for files up to 100 MiB. A scan error can allow access. Other locations, very large objects, password-protected archives and new threats may escape inspection. Choose <b>Scan file</b> or <b>Scan folder</b> to check readable files up to 256 MiB each. Recursion, expansion and time limits apply. Manual scans leave files alone. Keep a flagged file closed. Review the detection and check its source before removing anything.</p>
+<p>Definitions are checked near boot and every four hours with FreshClam. The LTS engine is checked near boot and daily. A release must have a matching digest and a valid Cisco Talos signature. A failed check means you need to review protection. Use <b>Update now</b> or run <code>sudo nu-guard --update</code>. If it fails, run <code>journalctl -u nu-signatures -u nu-engine</code> and review the clock and connection. The bundled signing key expires on 13 March 2027. Obtain an authenticated project update with a reviewed replacement before that date. Check the <a href="https://docs.clamav.net/faq/faq-eol.html">support schedule</a> before 15 August 2027.</p>
+<pre>nu-guard --status
+nu-guard -- "$HOME/Downloads"
+sudo nu-guard --update</pre>
+<p>Use <code>nu-guard --strict</code> to require both services and current checks. The daily database must be under 72 hours old. The last successful checks must be within 24 hours for signatures and 48 hours for the engine. A live session loses updates on shutdown. Install to keep them.</p>
+<p>Run <code>nu-verify</code> as your ordinary account. It checks the bundled applications, checks the SDK and nu_ OS source against the build records, compares the firewall and kernel settings with their programs and runs Signal.nu in the native sandbox and the reference VM. Use <code>sudo nu-verify</code> for the firewall rules, AppArmor enforcement count, locked root password and failed services. These checks are local diagnostics. A matching local hash cannot authenticate a compromised machine.</p>
+<p>On an installed system, <code>sudo nu-verify --strict</code> also checks Secure Boot and kernel lockdown, encrypted storage, swap, antivirus state, signed update indexes, timers, available upgrades and restart status. This command only reads status. After a successful <code>nu-update</code>, restart and check again. A missing or expired index needs review even when the network is intentionally off. Local results are a snapshot. Check the release from a separate trusted device if you suspect tampering.</p>
+<p>Use Studio or <code>nu_ run</code> to execute programs. The native worker receives a private read-only filesystem, a program and its own runtime libraries. A syscall filter and resource limits apply. The direct SDK tools and <code>nu_ native</code> are intended only for trusted input. The system rules generated by <code>Privacy.nu</code> govern package checks, sudo and core files.</p>
+<h3>nu_ file vault</h3>
+<p>Test with an expendable file first. Save the key and its backup separately. Losing the key or its password can make the data unrecoverable. The original source file remains in place.</p>
+<pre>nu_ key generate example.key
+nu_ key backup example.key backup.key
+nu_ vault seal example.key Signal.nu Signal.hpv
+nu_ vault unlock backup.key Signal.hpv restored.nu
+cmp Signal.nu restored.nu</pre>
+<p>The SDK’s hardware-bound and optical credential tools are advanced development features. Read the corresponding documents in the SDK directory before trying them.</p></section>
+<section id="tools"><h2>Explore the system</h2><table>
+<tr><td>Daily work</td><td>Firefox ESR, LibreOffice, VLC, Thunar and Mousepad</td></tr>
+<tr><td>Development</td><td>GCC, G++, Make, Git, Python, virtual environments, Vim, ShellCheck and the nu_ SDK</td></tr>
+<tr><td>Networking</td><td>NetworkManager, OpenVPN and WireGuard tools</td></tr>
+<tr><td>Storage</td><td>Disks, GParted, cryptsetup, Timeshift and rsync</td></tr>
+<tr><td>Administration</td><td>Synaptic, APT, systemd, nftables, AppArmor, htop and btop</td></tr>
+</table>
+<p>Open <b>System → SDK source</b> to inspect the Python and C implementations. Package licences are in <code>/usr/share/doc/&lt;package&gt;/copyright</code>.</p></section>
+<section id="limits"><h2>Release candidate</h2>
+<p>This is a custom Debian-based distribution. The nu_ changes have not had an independent security audit. For important work, test recovery from a backup and confirm that the target hardware works. A VM boot test cannot establish compatibility with every physical machine.</p>
+<p>If a display stays blank, try <b>Basic graphics</b> from the ISO boot menu. If Studio reports a namespace error, check the installed Bubblewrap package and kernel policy. The native runner stops when it cannot create its sandbox.</p>
+<p><a href="#version">Back to the top ↑</a></p></section></main></html>

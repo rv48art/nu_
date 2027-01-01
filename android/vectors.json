@@ -1,0 +1,1277 @@
+{
+  "format": 1,
+  "language": "nu_ 1.0.89",
+  "origin": "desktop reference",
+  "tested_on_android": false,
+  "fonts": {
+    "NuGeometry.ttf": "34e1953a1aac895aabce69d129855768057bf38aa23a822f7674e5035affea76",
+    "NuSymbols.ttf": "b7f976a7004252a4135d95e135bd85f699642a9a6678f5df885bc3e4be13a35f"
+  },
+  "symbols": [
+    {
+      "name": "halt",
+      "source": "push 7\nprint\nhalt",
+      "glyphs": " 7\n\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AQAOAQALAA==",
+      "nub_sha256": "c897033a5d0f49aa9a6ce7ed8bfa26918fee9ca086473c0e07ec40f9355fe56e",
+      "id": 0,
+      "codepoint": "U+E000",
+      "canonical": "halt",
+      "geometry": false
+    },
+    {
+      "name": "const",
+      "source": "const 7\nprint\nhalt",
+      "glyphs": " 7\n\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AQAOAQALAA==",
+      "nub_sha256": "c897033a5d0f49aa9a6ce7ed8bfa26918fee9ca086473c0e07ec40f9355fe56e",
+      "id": 1,
+      "codepoint": "U+E001",
+      "canonical": "const",
+      "geometry": false
+    },
+    {
+      "name": "load",
+      "source": "push 7\nstore 0\nload 0\nprint\nhalt",
+      "glyphs": " 7\n 0\n 0\n\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AQAOAQADAAIACwA=",
+      "nub_sha256": "0e67966c41aac5d12d6d73b2d38be4c5ad14ad6b867430a0d235d4f27545f546",
+      "id": 2,
+      "codepoint": "U+E002",
+      "canonical": "load",
+      "geometry": false
+    },
+    {
+      "name": "store",
+      "source": "push 7\nstore 0\nload 0\nprint\nhalt",
+      "glyphs": " 7\n 0\n 0\n\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AQAOAQADAAIACwA=",
+      "nub_sha256": "0e67966c41aac5d12d6d73b2d38be4c5ad14ad6b867430a0d235d4f27545f546",
+      "id": 3,
+      "codepoint": "U+E003",
+      "canonical": "store",
+      "geometry": false
+    },
+    {
+      "name": "add",
+      "source": "push 8\npush 3\nadd\nprint\nhalt",
+      "glyphs": " 8\n 3\n\n\n",
+      "expected": [
+        11
+      ],
+      "nub_base64": "Vk02AgAQAAYBAAEBBAsA",
+      "nub_sha256": "c353cebf9ba9dbc9ed96b3cda9b145dd83830a8211b513848e6741c85129a8c0",
+      "id": 4,
+      "codepoint": "U+E004",
+      "canonical": "add",
+      "geometry": false
+    },
+    {
+      "name": "sub",
+      "source": "push 8\npush 3\nsub\nprint\nhalt",
+      "glyphs": " 8\n 3\n\n\n",
+      "expected": [
+        5
+      ],
+      "nub_base64": "Vk02AgAQAAYBAAEBBQsA",
+      "nub_sha256": "219eba6b499147409cb1c471841b96e0be4c6f1488926908a483f1696ad02633",
+      "id": 5,
+      "codepoint": "U+E005",
+      "canonical": "sub",
+      "geometry": false
+    },
+    {
+      "name": "mul",
+      "source": "push 8\npush 3\nmul\nprint\nhalt",
+      "glyphs": " 8\n 3\n\n\n",
+      "expected": [
+        24
+      ],
+      "nub_base64": "Vk02AgAQAAYBAAEBBgsA",
+      "nub_sha256": "88d0716fb4967d799c49c5f89dcc2b9e087e186acea8075f96976ae5d1d17fa3",
+      "id": 6,
+      "codepoint": "U+E006",
+      "canonical": "mul",
+      "geometry": false
+    },
+    {
+      "name": "div",
+      "source": "push 8\npush 3\ndiv\nprint\nhalt",
+      "glyphs": " 8\n 3\n\n\n",
+      "expected": [
+        2
+      ],
+      "nub_base64": "Vk02AgAQAAYBAAEBBwsA",
+      "nub_sha256": "eb4d05f1a9ef2520a13915689bfc300ee8465bd5a322020d8b6b23f826b2624e",
+      "id": 7,
+      "codepoint": "U+E007",
+      "canonical": "div",
+      "geometry": false
+    },
+    {
+      "name": "mod",
+      "source": "push 8\npush 3\nmod\nprint\nhalt",
+      "glyphs": " 8\n 3\n\n\n",
+      "expected": [
+        2
+      ],
+      "nub_base64": "Vk02AgAQAAYBAAEBCAsA",
+      "nub_sha256": "b2ef6d0dd4eecfbfd1818a7bdca6085d8dfd9d5dec82c303b3801b5d7bc6c576",
+      "id": 8,
+      "codepoint": "U+E008",
+      "canonical": "mod",
+      "geometry": false
+    },
+    {
+      "name": "lt",
+      "source": "push 8\npush 3\nlt\nprint\nhalt",
+      "glyphs": " 8\n 3\n\n\n",
+      "expected": [
+        0
+      ],
+      "nub_base64": "Vk02AgAQAAYBAAEBCQsA",
+      "nub_sha256": "b9d4150ca8179d66f6cacdc0a67d4ef30e9fca7cef86851bb2a03d0187ae9c66",
+      "id": 9,
+      "codepoint": "U+E009",
+      "canonical": "lt",
+      "geometry": false
+    },
+    {
+      "name": "eq",
+      "source": "push 8\npush 3\neq\nprint\nhalt",
+      "glyphs": " 8\n 3\n\n\n",
+      "expected": [
+        0
+      ],
+      "nub_base64": "Vk02AgAQAAYBAAEBCgsA",
+      "nub_sha256": "c5f1177babe0853890baee236af22cff3976868644e348a3a2627bf01fe37870",
+      "id": 10,
+      "codepoint": "U+E00A",
+      "canonical": "eq",
+      "geometry": false
+    },
+    {
+      "name": "print",
+      "source": "push 7\nprint\nhalt",
+      "glyphs": " 7\n\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AQAOAQALAA==",
+      "nub_sha256": "c897033a5d0f49aa9a6ce7ed8bfa26918fee9ca086473c0e07ec40f9355fe56e",
+      "id": 11,
+      "codepoint": "U+E00B",
+      "canonical": "print",
+      "geometry": false
+    },
+    {
+      "name": "jump",
+      "source": "jump next\npush 2\nhalt\nnext:\npush 7\nprint\nhalt",
+      "glyphs": " next\n 2\n\nnext:\n 7\n\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AgAEAA4MAwEAAAEBCwA=",
+      "nub_sha256": "f7852e5ef918681fc69fcbf05385aae0ce1b2112472b1d60323944dc8a1de8a4",
+      "id": 12,
+      "codepoint": "U+E00C",
+      "canonical": "jump",
+      "geometry": false
+    },
+    {
+      "name": "jz",
+      "source": "push 0\njz next\npush 2\nhalt\nnext:\npush 7\nprint\nhalt",
+      "glyphs": " 0\n next\n 2\n\nnext:\n 7\n\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AwAAAAQADgEADQQBAQABAgsA",
+      "nub_sha256": "eb2531cb527a69695fb955e5380e60f850900176e05b3b213fcfa9993e9e323b",
+      "id": 13,
+      "codepoint": "U+E00D",
+      "canonical": "jz",
+      "geometry": false
+    },
+    {
+      "name": "call",
+      "source": "call value\nprint\nhalt\nvalue:\npush 7\nret",
+      "glyphs": " value\n\n\nvalue:\n 7\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AQAODgMLAAEADw==",
+      "nub_sha256": "20b12285cc7e08eb94db2c99ce9689dfac4d7c14e1cd27ba418c0907c397e98c",
+      "id": 14,
+      "codepoint": "U+E00E",
+      "canonical": "call",
+      "geometry": false
+    },
+    {
+      "name": "ret",
+      "source": "call value\nprint\nhalt\nvalue:\npush 7\nret",
+      "glyphs": " value\n\n\nvalue:\n 7\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AQAODgMLAAEADw==",
+      "nub_sha256": "20b12285cc7e08eb94db2c99ce9689dfac4d7c14e1cd27ba418c0907c397e98c",
+      "id": 15,
+      "codepoint": "U+E00F",
+      "canonical": "ret",
+      "geometry": false
+    },
+    {
+      "name": "array",
+      "source": "push 7\narray 1\npush 0\nindex\nprint\nhalt",
+      "glyphs": " 7\n 1\n 0\n\n\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AgAOAAABABABAQERCwA=",
+      "nub_sha256": "ee46c718833233b4812b3084fac58c9c4f3f25f933e76d614c98ee9b1488e43f",
+      "id": 16,
+      "codepoint": "U+E010",
+      "canonical": "array",
+      "geometry": false
+    },
+    {
+      "name": "index",
+      "source": "push 3\npush 6\narray 2\npush 1\nindex\nprint\nhalt",
+      "glyphs": " 3\n 6\n 2\n 1\n\n\n",
+      "expected": [
+        6
+      ],
+      "nub_base64": "Vk02AwAGAAwAAgEAAQEQAgECEQsA",
+      "nub_sha256": "e6a273560925a97d37263c063319c08e3979eda176deb1ed99df1a5d3a8a1301",
+      "id": 17,
+      "codepoint": "U+E011",
+      "canonical": "index",
+      "geometry": false
+    },
+    {
+      "name": "len",
+      "source": "push 2\npush 4\npush 8\narray 3\nlen\nprint\nhalt",
+      "glyphs": " 2\n 4\n 8\n 3\n\n\n",
+      "expected": [
+        3
+      ],
+      "nub_base64": "Vk02AwAEAAgAEAEAAQEBAhADEgsA",
+      "nub_sha256": "82d290b99b48887e31a35c52fbcc884a138f8d44d32d7954e9a5827ea2a4f387",
+      "id": 18,
+      "codepoint": "U+E012",
+      "canonical": "len",
+      "geometry": false
+    },
+    {
+      "name": "pop",
+      "source": "push 7\npush 5\npop\nprint\nhalt",
+      "glyphs": " 7\n 5\n\n\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AgAOAAoBAAEBEwsA",
+      "nub_sha256": "02bf1056aea7f9b04b8cbdc8435ae554f4bc0d97f65f65bc32d255e70a20d08c",
+      "id": 19,
+      "codepoint": "U+E013",
+      "canonical": "pop",
+      "geometry": false
+    },
+    {
+      "name": "le",
+      "source": "push 8\npush 3\nle\nprint\nhalt",
+      "glyphs": " 8\n 3\n\n\n",
+      "expected": [
+        0
+      ],
+      "nub_base64": "Vk02AgAQAAYBAAEBFAsA",
+      "nub_sha256": "95dbd2ee009e033525b475808a613a84f3c167eb0362f79288c6e4782aaacf85",
+      "id": 20,
+      "codepoint": "U+E014",
+      "canonical": "le",
+      "geometry": false
+    },
+    {
+      "name": "gt",
+      "source": "push 8\npush 3\ngt\nprint\nhalt",
+      "glyphs": " 8\n 3\n\n\n",
+      "expected": [
+        1
+      ],
+      "nub_base64": "Vk02AgAQAAYBAAEBFQsA",
+      "nub_sha256": "c7960a9390e6c5ff4378ae6a571c0c906b9c669a7f4cfe2f3e463fd323cf0b21",
+      "id": 21,
+      "codepoint": "U+E015",
+      "canonical": "gt",
+      "geometry": false
+    },
+    {
+      "name": "ge",
+      "source": "push 8\npush 3\nge\nprint\nhalt",
+      "glyphs": " 8\n 3\n\n\n",
+      "expected": [
+        1
+      ],
+      "nub_base64": "Vk02AgAQAAYBAAEBFgsA",
+      "nub_sha256": "15732435cccd468212a121f2dbcbd59d10a1a2575a70a2f446ba7dba4d1f2c9a",
+      "id": 22,
+      "codepoint": "U+E016",
+      "canonical": "ge",
+      "geometry": false
+    },
+    {
+      "name": "ne",
+      "source": "push 8\npush 3\nne\nprint\nhalt",
+      "glyphs": " 8\n 3\n\n\n",
+      "expected": [
+        1
+      ],
+      "nub_base64": "Vk02AgAQAAYBAAEBFwsA",
+      "nub_sha256": "d13761a27bb4ae4a63edbcaccbb2e5479978594c87f5a2a41504fd91103623a1",
+      "id": 23,
+      "codepoint": "U+E017",
+      "canonical": "ne",
+      "geometry": false
+    },
+    {
+      "name": "true_div",
+      "source": "push 8\npush 3\ntrue_div\nprint\nhalt",
+      "glyphs": " 8\n 3\n\n\n",
+      "expected": [
+        2.6666666666666665
+      ],
+      "nub_base64": "Vk02AgAQAAYBAAEBGAsA",
+      "nub_sha256": "cb4aca58fccca64b035cb53d5f2b6d9ddfc3e1e241724e64cf31b91f4a04f3fa",
+      "id": 24,
+      "codepoint": "U+E018",
+      "canonical": "true_div",
+      "geometry": false
+    },
+    {
+      "name": "sqrt",
+      "source": "push 9\nsqrt\nprint\nhalt",
+      "glyphs": " 9\n\n\n",
+      "expected": [
+        3.0
+      ],
+      "nub_base64": "Vk02AQASAQAZCwA=",
+      "nub_sha256": "a1eee8d78d49748e31b8ff375c23419e102da924cd64c5a0e69ebd121ff9d2bd",
+      "id": 25,
+      "codepoint": "U+E019",
+      "canonical": "sqrt",
+      "geometry": false
+    },
+    {
+      "name": "sin",
+      "source": "push 0\nsin\nprint\nhalt",
+      "glyphs": " 0\n\n\n",
+      "expected": [
+        0.0
+      ],
+      "nub_base64": "Vk02AQAAAQAaCwA=",
+      "nub_sha256": "8499490f1f4c2220ec77f941755770055cb3236885fbb95d92c80c86e4d6e81f",
+      "id": 26,
+      "codepoint": "U+E01A",
+      "canonical": "sin",
+      "geometry": false
+    },
+    {
+      "name": "cos",
+      "source": "push 0\ncos\nprint\nhalt",
+      "glyphs": " 0\n\n\n",
+      "expected": [
+        1.0
+      ],
+      "nub_base64": "Vk02AQAAAQAbCwA=",
+      "nub_sha256": "4c642e021b31f3e7d7bc867d24176cd1db633f0b2cbc7d6f944b8b36ce7a82d9",
+      "id": 27,
+      "codepoint": "U+E01B",
+      "canonical": "cos",
+      "geometry": false
+    },
+    {
+      "name": "setindex",
+      "source": "push 1\narray 1\nstore 0\nload 0\npush 0\npush 7\nsetindex\nload 0\npush 0\nindex\nprint\nhalt",
+      "glyphs": " 1\n 1\n 0\n 0\n 0\n 7\n\n 0\n 0\n\n\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AwACAAAADgEAEAEDAAIAAQEBAhwCAAEBEQsA",
+      "nub_sha256": "d632a2b76ef9e781464e92a5d2889f71ea40da4fe0dc96d4f4cae63c3f9b60d8",
+      "id": 28,
+      "codepoint": "U+E01C",
+      "canonical": "setindex",
+      "geometry": false
+    },
+    {
+      "name": "square",
+      "source": "push -5\nsquare\nprint\nhalt",
+      "glyphs": " -5\n\n\n",
+      "expected": [
+        25
+      ],
+      "nub_base64": "Vk02AQAJAQCACwA=",
+      "nub_sha256": "7101b3bd1dac0f443c4bd1b10fe421da9407bd515f999dac04085198e4796ac1",
+      "id": 256,
+      "codepoint": "U+E100",
+      "canonical": "square",
+      "geometry": false
+    },
+    {
+      "name": "hypot",
+      "source": "push 3\npush 4\nhypot\nprint\nhalt",
+      "glyphs": " 3\n 4\n\n\n",
+      "expected": [
+        5.0
+      ],
+      "nub_base64": "Vk02AgAGAAgBAAEBgQsA",
+      "nub_sha256": "a7c44093f3e8911d74495c058fb8ace7848435b9590f132228f7f5cd1fa9ebf4",
+      "id": 257,
+      "codepoint": "U+E101",
+      "canonical": "hypot",
+      "geometry": false
+    },
+    {
+      "name": "sum3",
+      "source": "push 2\npush 3\npush 4\nsum3\nprint\nhalt",
+      "glyphs": " 2\n 3\n 4\n\n\n",
+      "expected": [
+        9
+      ],
+      "nub_base64": "Vk02AwAEAAYACAEAAQEBAoILAA==",
+      "nub_sha256": "25ee061c5114647e142c118cc6004887d6b4ab7db0da4081efde7f454d570a7d",
+      "id": 258,
+      "codepoint": "U+E102",
+      "canonical": "sum3",
+      "geometry": false
+    },
+    {
+      "name": "mean2",
+      "source": "push 4\npush 8\nmean2\nprint\nhalt",
+      "glyphs": " 4\n 8\n\n\n",
+      "expected": [
+        6.0
+      ],
+      "nub_base64": "Vk02AgAIABABAAEBgwsA",
+      "nub_sha256": "205ecb2a32ec64d50c13cd53044aa85f1ba50370f0f9770f34f5841fcf02dde5",
+      "id": 259,
+      "codepoint": "U+E103",
+      "canonical": "mean2",
+      "geometry": false
+    },
+    {
+      "name": "abs",
+      "source": "push -9\nabs\nprint\nhalt",
+      "glyphs": " -9\n\n\n",
+      "expected": [
+        9
+      ],
+      "nub_base64": "Vk02AQARAQCECwA=",
+      "nub_sha256": "bda2ce5b149911f83fb70f39b573247f3b219ea171b07a46140f142460ae5406",
+      "id": 260,
+      "codepoint": "U+E104",
+      "canonical": "abs",
+      "geometry": false
+    },
+    {
+      "name": "min2",
+      "source": "push 3\npush 5\nmin2\nprint\nhalt",
+      "glyphs": " 3\n 5\n\n\n",
+      "expected": [
+        3
+      ],
+      "nub_base64": "Vk02AgAGAAoBAAEBhQsA",
+      "nub_sha256": "c009b30443a10d66fd59f79e9d43f536d88385441550a63e959e26f7062a5b17",
+      "id": 261,
+      "codepoint": "U+E105",
+      "canonical": "min2",
+      "geometry": false
+    },
+    {
+      "name": "max2",
+      "source": "push 3\npush 5\nmax2\nprint\nhalt",
+      "glyphs": " 3\n 5\n\n\n",
+      "expected": [
+        5
+      ],
+      "nub_base64": "Vk02AgAGAAoBAAEBhgsA",
+      "nub_sha256": "f72e88060cb1594d2429e36870ec666667a19bae12bc542e9d7bd4f2290f708a",
+      "id": 262,
+      "codepoint": "U+E106",
+      "canonical": "max2",
+      "geometry": false
+    },
+    {
+      "name": "clamp",
+      "source": "push 10\npush 1\npush 7\nclamp\nprint\nhalt",
+      "glyphs": " 10\n 1\n 7\n\n\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AwAUAAIADgEAAQEBAocLAA==",
+      "nub_sha256": "1ed29e6c8f2ff866b71ffca2b645887d20a7e4ea68cb67801da56e63ce059b2d",
+      "id": 263,
+      "codepoint": "U+E107",
+      "canonical": "clamp",
+      "geometry": false
+    },
+    {
+      "name": "distance2",
+      "source": "push 0\npush 0\npush 3\npush 4\ndistance2\nprint\nhalt",
+      "glyphs": " 0\n 0\n 3\n 4\n\n\n",
+      "expected": [
+        5.0
+      ],
+      "nub_base64": "Vk02AwAAAAYACAEAAQABAQECiAsA",
+      "nub_sha256": "a491dc56c201db9535abc5d21c661709863f2f564c36dbf5a0f1c33329bc38b7",
+      "id": 264,
+      "codepoint": "U+E108",
+      "canonical": "distance2",
+      "geometry": false
+    },
+    {
+      "name": "text_equal",
+      "source": "push \"hi\"\npush \"hi\"\ntext_equal\nprint\nhalt",
+      "glyphs": " \"hi\"\n \"hi\"\n\n\n",
+      "expected": [
+        1
+      ],
+      "nub_base64": "Vk01AQECaGkBAAEAiQsA",
+      "nub_sha256": "e74edcb448647b615fac2f89d2ab909be9f14138c3d59f18c259fc6e73f31149",
+      "id": 265,
+      "codepoint": "U+E109",
+      "canonical": "text_equal",
+      "geometry": false
+    },
+    {
+      "name": "array_sum",
+      "source": "push 2\npush 4\npush 6\narray 3\narray_sum\nprint\nhalt",
+      "glyphs": " 2\n 4\n 6\n 3\n\n\n",
+      "expected": [
+        12.0
+      ],
+      "nub_base64": "Vk02AwAEAAgADAEAAQEBAhADigsA",
+      "nub_sha256": "82acb691e058043554b1a625a8273ae61e1d0246028b2ca3ad9d21ec58e61f52",
+      "id": 266,
+      "codepoint": "U+E10A",
+      "canonical": "array_sum",
+      "geometry": false
+    },
+    {
+      "name": "dot2",
+      "source": "push 1\npush 2\npush 3\npush 4\ndot2\nprint\nhalt",
+      "glyphs": " 1\n 2\n 3\n 4\n\n\n",
+      "expected": [
+        11.0
+      ],
+      "nub_base64": "Vk02BAACAAQABgAIAQABAQECAQOLCwA=",
+      "nub_sha256": "5eb72485ac440a5c22c0fc6f180e4f1669d385abe571b49a33753973c287b8bb",
+      "id": 267,
+      "codepoint": "U+E10B",
+      "canonical": "dot2",
+      "geometry": false
+    },
+    {
+      "name": "distance3",
+      "source": "push 1\npush 1\npush 1\npush 3\npush 4\npush 7\ndistance3\nprint\nhalt",
+      "glyphs": " 1\n 1\n 1\n 3\n 4\n 7\n\n\n",
+      "expected": [
+        7.0
+      ],
+      "nub_base64": "Vk02BAACAAYACAAOAQABAAEAAQEBAgEDjAsA",
+      "nub_sha256": "797e19e7fda8aee3d08452ff8080add75d24901eead12259e6e1f9d58406d939",
+      "id": 268,
+      "codepoint": "U+E10C",
+      "canonical": "distance3",
+      "geometry": false
+    },
+    {
+      "name": "array_mean",
+      "source": "push 1\npush 2\npush 3\narray 3\narray_mean\nprint\nhalt",
+      "glyphs": " 1\n 2\n 3\n 3\n\n\n",
+      "expected": [
+        2.0
+      ],
+      "nub_base64": "Vk02AwACAAQABgEAAQEBAhADjQsA",
+      "nub_sha256": "087b9363ce39736fd30ed738a53b2a2843be48b98e3f6a9432b7078af5b1a392",
+      "id": 269,
+      "codepoint": "U+E10D",
+      "canonical": "array_mean",
+      "geometry": false
+    },
+    {
+      "name": "array_min",
+      "source": "push 1\npush 2\npush 3\narray 3\narray_min\nprint\nhalt",
+      "glyphs": " 1\n 2\n 3\n 3\n\n\n",
+      "expected": [
+        1.0
+      ],
+      "nub_base64": "Vk02AwACAAQABgEAAQEBAhADjgsA",
+      "nub_sha256": "06525bd27a99c66c5ab8c665f29166eb021479fab57ef1da769cc99d207e00e1",
+      "id": 270,
+      "codepoint": "U+E10E",
+      "canonical": "array_min",
+      "geometry": false
+    },
+    {
+      "name": "array_max",
+      "source": "push 1\npush 2\npush 3\narray 3\narray_max\nprint\nhalt",
+      "glyphs": " 1\n 2\n 3\n 3\n\n\n",
+      "expected": [
+        3.0
+      ],
+      "nub_base64": "Vk02AwACAAQABgEAAQEBAhADjwsA",
+      "nub_sha256": "9c1348ccfa0c1ed3573bb3dfabd077d593d4bf52655370ea7efd714c91334fbd",
+      "id": 271,
+      "codepoint": "U+E10F",
+      "canonical": "array_max",
+      "geometry": false
+    },
+    {
+      "name": "array_variance",
+      "source": "push 1\npush 3\narray 2\narray_variance\nprint\nhalt",
+      "glyphs": " 1\n 3\n 2\n\n\n",
+      "expected": [
+        1.0
+      ],
+      "nub_base64": "Vk02AgACAAYBAAEBEAKQCwA=",
+      "nub_sha256": "511f5391c5028cf2707de5469430781923c3a0b5070484835acf37ba5e01c5cb",
+      "id": 272,
+      "codepoint": "U+E110",
+      "canonical": "array_variance",
+      "geometry": false
+    },
+    {
+      "name": "dot3",
+      "source": "push 1\npush 2\npush 3\npush 4\npush 5\npush 6\ndot3\nprint\nhalt",
+      "glyphs": " 1\n 2\n 3\n 4\n 5\n 6\n\n\n",
+      "expected": [
+        32.0
+      ],
+      "nub_base64": "Vk02BgACAAQABgAIAAoADAEAAQEBAgEDAQQBBZELAA==",
+      "nub_sha256": "5049562113a9da9f55b44f4b4967b0e40f5a75e793c4ce0ad0782c217470ec74",
+      "id": 273,
+      "codepoint": "U+E111",
+      "canonical": "dot3",
+      "geometry": false
+    },
+    {
+      "name": "relu",
+      "source": "push -3\nrelu\nprint\nhalt",
+      "glyphs": " -3\n\n\n",
+      "expected": [
+        0.0
+      ],
+      "nub_base64": "Vk02AQAFAQCSCwA=",
+      "nub_sha256": "cf87ee8e0f39060047b5c6aebbf69699e6ce50d531dca6715919371096522602",
+      "id": 274,
+      "codepoint": "U+E112",
+      "canonical": "relu",
+      "geometry": false
+    },
+    {
+      "name": "sigmoid",
+      "source": "push 0\nsigmoid\nprint\nhalt",
+      "glyphs": " 0\n\n\n",
+      "expected": [
+        0.5
+      ],
+      "nub_base64": "Vk02AQAAAQCTCwA=",
+      "nub_sha256": "53dfc54f137de53eb0eae719a443eb352667c5c2c30af05b497c5a0a8a70143d",
+      "id": 275,
+      "codepoint": "U+E113",
+      "canonical": "sigmoid",
+      "geometry": false
+    },
+    {
+      "name": "cross3",
+      "source": "push 1\npush 0\npush 0\narray 3\npush 0\npush 1\npush 0\narray 3\ncross3\npush 2\nindex\nprint\nhalt",
+      "glyphs": " 1\n 0\n 0\n 3\n 0\n 1\n 0\n 3\n\n 2\n\n\n",
+      "expected": [
+        1.0
+      ],
+      "nub_base64": "Vk02AwACAAAABAEAAQEBARADAQEBAAEBEAOUAQIRCwA=",
+      "nub_sha256": "0587b741b9f011d9f9f40a61c434af4aac9a4b48cab06895288bd7d243827471",
+      "id": 276,
+      "codepoint": "U+E114",
+      "canonical": "cross3",
+      "geometry": false
+    },
+    {
+      "name": "normalize3",
+      "source": "push 3\npush 4\npush 0\narray 3\nnormalize3\npush 0\nindex\nprint\nhalt",
+      "glyphs": " 3\n 4\n 0\n 3\n\n 0\n\n\n",
+      "expected": [
+        0.6
+      ],
+      "nub_base64": "Vk02AwAGAAgAAAEAAQEBAhADlQECEQsA",
+      "nub_sha256": "81ce8de8efcd1eb890ccad5c36f9da55a0ab8f7b75a633cbd665534118accad8",
+      "id": 277,
+      "codepoint": "U+E115",
+      "canonical": "normalize3",
+      "geometry": false
+    },
+    {
+      "name": "matmul",
+      "source": "push 2\npush 3\narray 2\narray 1\npush 4\narray 1\npush 5\narray 1\narray 2\nmatmul\npush 0\nindex\npush 0\nindex\nprint\nhalt",
+      "glyphs": " 2\n 3\n 2\n 1\n 4\n 1\n 5\n 1\n 2\n\n 0\n\n 0\n\n\n",
+      "expected": [
+        23.0
+      ],
+      "nub_base64": "Vk02BQAEAAYACAAKAAABAAEBEAIQAQECEAEBAxABEAKWAQQRAQQRCwA=",
+      "nub_sha256": "bed35735541d2df3fa3551d2642f62a127c8243fc565668ee0473749754c5d1c",
+      "id": 278,
+      "codepoint": "U+E116",
+      "canonical": "matmul",
+      "geometry": false
+    },
+    {
+      "name": "transpose",
+      "source": "push 1\npush 2\narray 2\npush 3\npush 4\narray 2\narray 2\ntranspose\npush 0\nindex\npush 1\nindex\nprint\nhalt",
+      "glyphs": " 1\n 2\n 2\n 3\n 4\n 2\n 2\n\n 0\n\n 1\n\n\n",
+      "expected": [
+        3.0
+      ],
+      "nub_base64": "Vk02BQACAAQABgAIAAABAAEBEAIBAgEDEAIQApcBBBEBABELAA==",
+      "nub_sha256": "52694808fd504d5c7f863c7afd2f45bc0bb30397fce11b04738adaedd31ec4f4",
+      "id": 279,
+      "codepoint": "U+E117",
+      "canonical": "transpose",
+      "geometry": false
+    },
+    {
+      "name": "softmax",
+      "source": "push 2\npush 2\narray 2\nsoftmax\npush 1\nindex\nprint\nhalt",
+      "glyphs": " 2\n 2\n 2\n\n 1\n\n\n",
+      "expected": [
+        0.5
+      ],
+      "nub_base64": "Vk02AgAEAAIBAAEAEAKYAQERCwA=",
+      "nub_sha256": "eb6b2cefedc3d49ea768dbc9beecea3d669fde817e44da0bdd4b8ee852d4c18b",
+      "id": 280,
+      "codepoint": "U+E118",
+      "canonical": "softmax",
+      "geometry": false
+    },
+    {
+      "name": "arc:relu-square",
+      "source": "push 4\narc:relu-square\nprint\nhalt",
+      "glyphs": " 4\n\n\n",
+      "expected": [
+        16.0
+      ],
+      "nub_base64": "Vk02AQAIAQCZCwA=",
+      "nub_sha256": "e38bc8d6a9bff5ee302229f43963f099aa95160dd99112397fc9de9872070c20",
+      "id": 281,
+      "codepoint": "U+E119",
+      "canonical": "arc:relu-square",
+      "geometry": false
+    },
+    {
+      "name": "arc:square-sqrt",
+      "source": "push -3\narc:square-sqrt\nprint\nhalt",
+      "glyphs": " -3\n\n\n",
+      "expected": [
+        3.0
+      ],
+      "nub_base64": "Vk02AQAFAQCaCwA=",
+      "nub_sha256": "b93aff0d477461a004af3b7adffe39310349abfde634adfd4c09e7b6e5db000c",
+      "id": 282,
+      "codepoint": "U+E11A",
+      "canonical": "arc:square-sqrt",
+      "geometry": false
+    },
+    {
+      "name": "wave:sum3-relu",
+      "source": "push 2\npush -5\npush 1\nwave:sum3-relu\nprint\nhalt",
+      "glyphs": " 2\n -5\n 1\n\n\n",
+      "expected": [
+        0.0
+      ],
+      "nub_base64": "Vk02AwAEAAkAAgEAAQEBApsLAA==",
+      "nub_sha256": "06900c140460ab68d209f7613fb442185a1e8edc785e3f66ab12d12ab5e95c22",
+      "id": 283,
+      "codepoint": "U+E11B",
+      "canonical": "wave:sum3-relu",
+      "geometry": false
+    },
+    {
+      "name": "wave:dot3-relu",
+      "source": "push 1\npush 2\npush 3\npush 4\npush 5\npush 6\nwave:dot3-relu\nprint\nhalt",
+      "glyphs": " 1\n 2\n 3\n 4\n 5\n 6\n\n\n",
+      "expected": [
+        32.0
+      ],
+      "nub_base64": "Vk02BgACAAQABgAIAAoADAEAAQEBAgEDAQQBBZwLAA==",
+      "nub_sha256": "c55465a697f6457aee636c05d13ee4287449a69195558461aacbbcba859a71e2",
+      "id": 284,
+      "codepoint": "U+E11C",
+      "canonical": "wave:dot3-relu",
+      "geometry": false
+    },
+    {
+      "name": "ring:mean-relu",
+      "source": "push 2\npush 4\npush 6\narray 3\nring:mean-relu\nprint\nhalt",
+      "glyphs": " 2\n 4\n 6\n 3\n\n\n",
+      "expected": [
+        4.0
+      ],
+      "nub_base64": "Vk02AwAEAAgADAEAAQEBAhADnQsA",
+      "nub_sha256": "9cc080e7b736c8efbaeff5b760b3acf41be1fc7cd09d589e3a80f36902d607c6",
+      "id": 285,
+      "codepoint": "U+E11D",
+      "canonical": "ring:mean-relu",
+      "geometry": false
+    },
+    {
+      "name": "triangle:horizontal",
+      "source": "push -5\ntriangle:horizontal\nprint\nhalt",
+      "glyphs": " -5\n\n\n",
+      "expected": [
+        25
+      ],
+      "nub_base64": "Vk02AQAJAQCACwA=",
+      "nub_sha256": "7101b3bd1dac0f443c4bd1b10fe421da9407bd515f999dac04085198e4796ac1",
+      "id": 256,
+      "codepoint": "U+E100",
+      "canonical": "square",
+      "geometry": true
+    },
+    {
+      "name": "triangle:vertical",
+      "source": "push 3\npush 4\ntriangle:vertical\nprint\nhalt",
+      "glyphs": " 3\n 4\n\n\n",
+      "expected": [
+        5.0
+      ],
+      "nub_base64": "Vk02AgAGAAgBAAEBgQsA",
+      "nub_sha256": "a7c44093f3e8911d74495c058fb8ace7848435b9590f132228f7f5cd1fa9ebf4",
+      "id": 257,
+      "codepoint": "U+E101",
+      "canonical": "hypot",
+      "geometry": true
+    },
+    {
+      "name": "triangle:diagonal",
+      "source": "push 2\npush 3\npush 4\ntriangle:diagonal\nprint\nhalt",
+      "glyphs": " 2\n 3\n 4\n\n\n",
+      "expected": [
+        9
+      ],
+      "nub_base64": "Vk02AwAEAAYACAEAAQEBAoILAA==",
+      "nub_sha256": "25ee061c5114647e142c118cc6004887d6b4ab7db0da4081efde7f454d570a7d",
+      "id": 258,
+      "codepoint": "U+E102",
+      "canonical": "sum3",
+      "geometry": true
+    },
+    {
+      "name": "triangle:cross",
+      "source": "push 4\npush 8\ntriangle:cross\nprint\nhalt",
+      "glyphs": " 4\n 8\n\n\n",
+      "expected": [
+        6.0
+      ],
+      "nub_base64": "Vk02AgAIABABAAEBgwsA",
+      "nub_sha256": "205ecb2a32ec64d50c13cd53044aa85f1ba50370f0f9770f34f5841fcf02dde5",
+      "id": 259,
+      "codepoint": "U+E103",
+      "canonical": "mean2",
+      "geometry": true
+    },
+    {
+      "name": "triangle:ring",
+      "source": "push -9\ntriangle:ring\nprint\nhalt",
+      "glyphs": " -9\n\n\n",
+      "expected": [
+        9
+      ],
+      "nub_base64": "Vk02AQARAQCECwA=",
+      "nub_sha256": "bda2ce5b149911f83fb70f39b573247f3b219ea171b07a46140f142460ae5406",
+      "id": 260,
+      "codepoint": "U+E104",
+      "canonical": "abs",
+      "geometry": true
+    },
+    {
+      "name": "square:horizontal",
+      "source": "push 3\npush 5\nsquare:horizontal\nprint\nhalt",
+      "glyphs": " 3\n 5\n\n\n",
+      "expected": [
+        3
+      ],
+      "nub_base64": "Vk02AgAGAAoBAAEBhQsA",
+      "nub_sha256": "c009b30443a10d66fd59f79e9d43f536d88385441550a63e959e26f7062a5b17",
+      "id": 261,
+      "codepoint": "U+E105",
+      "canonical": "min2",
+      "geometry": true
+    },
+    {
+      "name": "square:vertical",
+      "source": "push 3\npush 5\nsquare:vertical\nprint\nhalt",
+      "glyphs": " 3\n 5\n\n\n",
+      "expected": [
+        5
+      ],
+      "nub_base64": "Vk02AgAGAAoBAAEBhgsA",
+      "nub_sha256": "f72e88060cb1594d2429e36870ec666667a19bae12bc542e9d7bd4f2290f708a",
+      "id": 262,
+      "codepoint": "U+E106",
+      "canonical": "max2",
+      "geometry": true
+    },
+    {
+      "name": "square:diagonal",
+      "source": "push 10\npush 1\npush 7\nsquare:diagonal\nprint\nhalt",
+      "glyphs": " 10\n 1\n 7\n\n\n",
+      "expected": [
+        7
+      ],
+      "nub_base64": "Vk02AwAUAAIADgEAAQEBAocLAA==",
+      "nub_sha256": "1ed29e6c8f2ff866b71ffca2b645887d20a7e4ea68cb67801da56e63ce059b2d",
+      "id": 263,
+      "codepoint": "U+E107",
+      "canonical": "clamp",
+      "geometry": true
+    },
+    {
+      "name": "square:cross",
+      "source": "push 0\npush 0\npush 3\npush 4\nsquare:cross\nprint\nhalt",
+      "glyphs": " 0\n 0\n 3\n 4\n\n\n",
+      "expected": [
+        5.0
+      ],
+      "nub_base64": "Vk02AwAAAAYACAEAAQABAQECiAsA",
+      "nub_sha256": "a491dc56c201db9535abc5d21c661709863f2f564c36dbf5a0f1c33329bc38b7",
+      "id": 264,
+      "codepoint": "U+E108",
+      "canonical": "distance2",
+      "geometry": true
+    },
+    {
+      "name": "square:ring",
+      "source": "push \"hi\"\npush \"hi\"\nsquare:ring\nprint\nhalt",
+      "glyphs": " \"hi\"\n \"hi\"\n\n\n",
+      "expected": [
+        1
+      ],
+      "nub_base64": "Vk01AQECaGkBAAEAiQsA",
+      "nub_sha256": "e74edcb448647b615fac2f89d2ab909be9f14138c3d59f18c259fc6e73f31149",
+      "id": 265,
+      "codepoint": "U+E109",
+      "canonical": "text_equal",
+      "geometry": true
+    },
+    {
+      "name": "pentagon:horizontal",
+      "source": "push 2\npush 4\npush 6\narray 3\npentagon:horizontal\nprint\nhalt",
+      "glyphs": " 2\n 4\n 6\n 3\n\n\n",
+      "expected": [
+        12.0
+      ],
+      "nub_base64": "Vk02AwAEAAgADAEAAQEBAhADigsA",
+      "nub_sha256": "82acb691e058043554b1a625a8273ae61e1d0246028b2ca3ad9d21ec58e61f52",
+      "id": 266,
+      "codepoint": "U+E10A",
+      "canonical": "array_sum",
+      "geometry": true
+    },
+    {
+      "name": "pentagon:vertical",
+      "source": "push 1\npush 2\npush 3\npush 4\npentagon:vertical\nprint\nhalt",
+      "glyphs": " 1\n 2\n 3\n 4\n\n\n",
+      "expected": [
+        11.0
+      ],
+      "nub_base64": "Vk02BAACAAQABgAIAQABAQECAQOLCwA=",
+      "nub_sha256": "5eb72485ac440a5c22c0fc6f180e4f1669d385abe571b49a33753973c287b8bb",
+      "id": 267,
+      "codepoint": "U+E10B",
+      "canonical": "dot2",
+      "geometry": true
+    },
+    {
+      "name": "pentagon:diagonal",
+      "source": "push 1\npush 1\npush 1\npush 3\npush 4\npush 7\npentagon:diagonal\nprint\nhalt",
+      "glyphs": " 1\n 1\n 1\n 3\n 4\n 7\n\n\n",
+      "expected": [
+        7.0
+      ],
+      "nub_base64": "Vk02BAACAAYACAAOAQABAAEAAQEBAgEDjAsA",
+      "nub_sha256": "797e19e7fda8aee3d08452ff8080add75d24901eead12259e6e1f9d58406d939",
+      "id": 268,
+      "codepoint": "U+E10C",
+      "canonical": "distance3",
+      "geometry": true
+    },
+    {
+      "name": "pentagon:cross",
+      "source": "push 1\npush 2\npush 3\narray 3\npentagon:cross\nprint\nhalt",
+      "glyphs": " 1\n 2\n 3\n 3\n\n\n",
+      "expected": [
+        2.0
+      ],
+      "nub_base64": "Vk02AwACAAQABgEAAQEBAhADjQsA",
+      "nub_sha256": "087b9363ce39736fd30ed738a53b2a2843be48b98e3f6a9432b7078af5b1a392",
+      "id": 269,
+      "codepoint": "U+E10D",
+      "canonical": "array_mean",
+      "geometry": true
+    },
+    {
+      "name": "pentagon:ring",
+      "source": "push 1\npush 2\npush 3\narray 3\npentagon:ring\nprint\nhalt",
+      "glyphs": " 1\n 2\n 3\n 3\n\n\n",
+      "expected": [
+        1.0
+      ],
+      "nub_base64": "Vk02AwACAAQABgEAAQEBAhADjgsA",
+      "nub_sha256": "06525bd27a99c66c5ab8c665f29166eb021479fab57ef1da769cc99d207e00e1",
+      "id": 270,
+      "codepoint": "U+E10E",
+      "canonical": "array_min",
+      "geometry": true
+    },
+    {
+      "name": "hexagon:horizontal",
+      "source": "push 1\npush 2\npush 3\narray 3\nhexagon:horizontal\nprint\nhalt",
+      "glyphs": " 1\n 2\n 3\n 3\n\n\n",
+      "expected": [
+        3.0
+      ],
+      "nub_base64": "Vk02AwACAAQABgEAAQEBAhADjwsA",
+      "nub_sha256": "9c1348ccfa0c1ed3573bb3dfabd077d593d4bf52655370ea7efd714c91334fbd",
+      "id": 271,
+      "codepoint": "U+E10F",
+      "canonical": "array_max",
+      "geometry": true
+    },
+    {
+      "name": "hexagon:vertical",
+      "source": "push 1\npush 3\narray 2\nhexagon:vertical\nprint\nhalt",
+      "glyphs": " 1\n 3\n 2\n\n\n",
+      "expected": [
+        1.0
+      ],
+      "nub_base64": "Vk02AgACAAYBAAEBEAKQCwA=",
+      "nub_sha256": "511f5391c5028cf2707de5469430781923c3a0b5070484835acf37ba5e01c5cb",
+      "id": 272,
+      "codepoint": "U+E110",
+      "canonical": "array_variance",
+      "geometry": true
+    },
+    {
+      "name": "hexagon:diagonal",
+      "source": "push 1\npush 2\npush 3\npush 4\npush 5\npush 6\nhexagon:diagonal\nprint\nhalt",
+      "glyphs": " 1\n 2\n 3\n 4\n 5\n 6\n\n\n",
+      "expected": [
+        32.0
+      ],
+      "nub_base64": "Vk02BgACAAQABgAIAAoADAEAAQEBAgEDAQQBBZELAA==",
+      "nub_sha256": "5049562113a9da9f55b44f4b4967b0e40f5a75e793c4ce0ad0782c217470ec74",
+      "id": 273,
+      "codepoint": "U+E111",
+      "canonical": "dot3",
+      "geometry": true
+    },
+    {
+      "name": "hexagon:cross",
+      "source": "push -3\nhexagon:cross\nprint\nhalt",
+      "glyphs": " -3\n\n\n",
+      "expected": [
+        0.0
+      ],
+      "nub_base64": "Vk02AQAFAQCSCwA=",
+      "nub_sha256": "cf87ee8e0f39060047b5c6aebbf69699e6ce50d531dca6715919371096522602",
+      "id": 274,
+      "codepoint": "U+E112",
+      "canonical": "relu",
+      "geometry": true
+    },
+    {
+      "name": "hexagon:ring",
+      "source": "push 0\nhexagon:ring\nprint\nhalt",
+      "glyphs": " 0\n\n\n",
+      "expected": [
+        0.5
+      ],
+      "nub_base64": "Vk02AQAAAQCTCwA=",
+      "nub_sha256": "53dfc54f137de53eb0eae719a443eb352667c5c2c30af05b497c5a0a8a70143d",
+      "id": 275,
+      "codepoint": "U+E113",
+      "canonical": "sigmoid",
+      "geometry": true
+    },
+    {
+      "name": "octagon:horizontal",
+      "source": "push 1\npush 0\npush 0\narray 3\npush 0\npush 1\npush 0\narray 3\noctagon:horizontal\npush 2\nindex\nprint\nhalt",
+      "glyphs": " 1\n 0\n 0\n 3\n 0\n 1\n 0\n 3\n\n 2\n\n\n",
+      "expected": [
+        1.0
+      ],
+      "nub_base64": "Vk02AwACAAAABAEAAQEBARADAQEBAAEBEAOUAQIRCwA=",
+      "nub_sha256": "0587b741b9f011d9f9f40a61c434af4aac9a4b48cab06895288bd7d243827471",
+      "id": 276,
+      "codepoint": "U+E114",
+      "canonical": "cross3",
+      "geometry": true
+    },
+    {
+      "name": "octagon:vertical",
+      "source": "push 3\npush 4\npush 0\narray 3\noctagon:vertical\npush 0\nindex\nprint\nhalt",
+      "glyphs": " 3\n 4\n 0\n 3\n\n 0\n\n\n",
+      "expected": [
+        0.6
+      ],
+      "nub_base64": "Vk02AwAGAAgAAAEAAQEBAhADlQECEQsA",
+      "nub_sha256": "81ce8de8efcd1eb890ccad5c36f9da55a0ab8f7b75a633cbd665534118accad8",
+      "id": 277,
+      "codepoint": "U+E115",
+      "canonical": "normalize3",
+      "geometry": true
+    },
+    {
+      "name": "octagon:diagonal",
+      "source": "push 2\npush 3\narray 2\narray 1\npush 4\narray 1\npush 5\narray 1\narray 2\noctagon:diagonal\npush 0\nindex\npush 0\nindex\nprint\nhalt",
+      "glyphs": " 2\n 3\n 2\n 1\n 4\n 1\n 5\n 1\n 2\n\n 0\n\n 0\n\n\n",
+      "expected": [
+        23.0
+      ],
+      "nub_base64": "Vk02BQAEAAYACAAKAAABAAEBEAIQAQECEAEBAxABEAKWAQQRAQQRCwA=",
+      "nub_sha256": "bed35735541d2df3fa3551d2642f62a127c8243fc565668ee0473749754c5d1c",
+      "id": 278,
+      "codepoint": "U+E116",
+      "canonical": "matmul",
+      "geometry": true
+    },
+    {
+      "name": "octagon:cross",
+      "source": "push 1\npush 2\narray 2\npush 3\npush 4\narray 2\narray 2\noctagon:cross\npush 0\nindex\npush 1\nindex\nprint\nhalt",
+      "glyphs": " 1\n 2\n 2\n 3\n 4\n 2\n 2\n\n 0\n\n 1\n\n\n",
+      "expected": [
+        3.0
+      ],
+      "nub_base64": "Vk02BQACAAQABgAIAAABAAEBEAIBAgEDEAIQApcBBBEBABELAA==",
+      "nub_sha256": "52694808fd504d5c7f863c7afd2f45bc0bb30397fce11b04738adaedd31ec4f4",
+      "id": 279,
+      "codepoint": "U+E117",
+      "canonical": "transpose",
+      "geometry": true
+    },
+    {
+      "name": "octagon:ring",
+      "source": "push 2\npush 2\narray 2\noctagon:ring\npush 1\nindex\nprint\nhalt",
+      "glyphs": " 2\n 2\n 2\n\n 1\n\n\n",
+      "expected": [
+        0.5
+      ],
+      "nub_base64": "Vk02AgAEAAIBAAEAEAKYAQERCwA=",
+      "nub_sha256": "eb6b2cefedc3d49ea768dbc9beecea3d669fde817e44da0bdd4b8ee852d4c18b",
+      "id": 280,
+      "codepoint": "U+E118",
+      "canonical": "softmax",
+      "geometry": true
+    }
+  ],
+  "programs": [
+    {
+      "name": "Signal.nu",
+      "source": "# Shape a signal\npush 7\narc:relu-square\nprint\n\n# Measure three samples\npush 4\npush 8\npush 12\narray 3\nring:mean-relu\nprint\nhalt\n",
+      "glyphs": "# Shape a signal\n 7\n\n\n\n# Measure three samples\n 4\n 8\n 12\n 3\n\n\n\n",
+      "expected": [
+        49.0,
+        8.0
+      ],
+      "nub_base64": "Vk02BAAOAAgAEAAYAQCZCwEBAQIBAxADnQsA",
+      "nub_sha256": "566b6c03ae84b96975dbc6925f8898d1ef09a002fd96c5e1976a1ebd00a8a74c"
+    },
+    {
+      "name": "Glyphs.nu",
+      "source": "# Choose Glyphs to read the command names.\n# Square 9 and take the square root of 64.\n 9\n\n\n 64\n\n\n\n",
+      "glyphs": "# Choose Glyphs to read the command names.\n# Square 9 and take the square root of 64.\n 9\n\n\n 64\n\n\n\n",
+      "expected": [
+        81,
+        8.0
+      ],
+      "nub_base64": "Vk02AgASAIABAQCACwEBGQsA",
+      "nub_sha256": "330126a4edce5c295c8c2eed32412dcfd99ad79edb28d9dd0f497b46d4466751"
+    },
+    {
+      "name": "Vector.nu",
+      "source": "# Two 3D vectors\npush 1\npush 2\npush 3\npush 4\npush 5\npush 6\nwave:dot3-relu\nprint\nhalt\n",
+      "glyphs": "# Two 3D vectors\n 1\n 2\n 3\n 4\n 5\n 6\n\n\n\n",
+      "expected": [
+        32.0
+      ],
+      "nub_base64": "Vk02BgACAAQABgAIAAoADAEAAQEBAgEDAQQBBZwLAA==",
+      "nub_sha256": "c55465a697f6457aee636c05d13ee4287449a69195558461aacbbcba859a71e2"
+    },
+    {
+      "name": "Orbit.nu",
+      "source": "# Count down from five\npush 5\nstore 0\norbit:\nload 0\nprint\nload 0\npush 1\nsub\nstore 0\nload 0\njz done\njump orbit\ndone:\nhalt\n",
+      "glyphs": "# Count down from five\n 5\n 0\norbit:\n 0\n\n 0\n 1\n\n 0\n 0\n done\n orbit\ndone:\n\n",
+      "expected": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "nub_base64": "Vk02AgAKAAIBAAMAAgALAgABAQUDAAIADQsMAgA=",
+      "nub_sha256": "c60c257b685029a581723b965229a9af347cef7c795bcfc9f67b3cd4b8cb9666"
+    },
+    {
+      "name": "Pulse.nu",
+      "source": "# Repeat a pulse 32 times\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\nhalt\n",
+      "glyphs": "# Repeat a pulse 32 times\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n\n",
+      "expected": [
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0
+      ],
+      "nub_base64": "TloxeNoL8zVjZGBjZJjJPZCYAQCxmBWB",
+      "nub_sha256": "0c1313c30fbdef5278f4635845420181e672173a52b763051230da9ac398d8dd"
+    }
+  ]
+}

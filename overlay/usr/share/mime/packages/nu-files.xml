@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="image/x-nu-image">
+    <comment>nu_ Picture</comment>
+    <glob pattern="*.nuimg"/>
+    <generic-icon name="image-x-generic"/>
+  </mime-type>
+  <mime-type type="audio/x-nu-audio">
+    <comment>nu_ Audio</comment>
+    <glob pattern="*.nuaud"/>
+    <generic-icon name="audio-x-generic"/>
+  </mime-type>
+  <mime-type type="video/x-nu-video">
+    <comment>nu_ Video</comment>
+    <glob pattern="*.nuvid"/>
+    <generic-icon name="video-x-generic"/>
+  </mime-type>
+  <mime-type type="application/x-nu-program">
+    <comment>nu_ Program</comment>
+    <glob pattern="*.nuapp"/>
+    <generic-icon name="text-x-script"/>
+  </mime-type>
+  <mime-type type="application/x-nu-file">
+    <comment>nu_ Document</comment>
+    <glob pattern="*.nufile"/>
+    <generic-icon name="text-x-generic"/>
+  </mime-type>
+</mime-info>

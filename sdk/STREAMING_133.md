@@ -1,0 +1,2 @@
+# 1.0.33 — Streaming folder encryption preview
+Folder sealing now computes PAX TAR size from metadata and streams directly into HPV1 authenticated chunks. No intermediate plaintext TAR is created during sealing. Unlock still uses the previous plaintext TAR staging mechanism. Source trees must remain stable and trusted during traversal; parent-directory races remain possible. Physical device tests and full regression remain pending. Existing archive format retained.

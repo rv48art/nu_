@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="art.nu.files.tests" android:versionCode="100" android:versionName="0.1.0">
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="35"/>
+    <instrumentation android:name="art.nu.files.Checks" android:targetPackage="art.nu.files" android:label="nu_ Files local tests"/>
+    <application android:label="Files checks" android:allowBackup="false" android:usesCleartextTraffic="false"/>
+</manifest>

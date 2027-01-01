@@ -1,0 +1,34 @@
+# Only signed, matching updates on the selected Android emulator are eligible.
+# @input virtual
+ 0
+ refuse
+# @input approved
+ 0
+ refuse
+# @input verified
+ 0
+ refuse
+# @input patched
+ 0
+ update
+ "current"
+
+
+update:
+# @input original
+ 0
+ refuse
+# @input apply
+ 0
+ ready
+ "update"
+
+
+ready:
+ "available"
+
+
+refuse:
+ "stop"
+
+

@@ -1,0 +1,16 @@
+#!/bin/sh
+set -eu
+if [ "$1" = configure ]; then
+    unit=nu-guard-engine.timer
+    if deb-systemd-helper was-enabled "$unit"; then
+        deb-systemd-helper enable "$unit" >/dev/null
+    else
+        deb-systemd-helper update-state "$unit" >/dev/null
+    fi
+    if [ -d /run/systemd/system ]; then
+        systemctl --system daemon-reload || true
+        if systemctl --quiet is-enabled "$unit"; then
+            deb-systemd-invoke start "$unit" >/dev/null || echo 'Review nu-guard-engine.timer.'
+        fi
+    fi
+fi

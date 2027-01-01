@@ -1,0 +1,7 @@
+[Configuration]
+FontName=nu_ Mono 11
+ColorForeground=#f5f5f5
+ColorBackground=#080808
+ColorCursor=#ffffff
+MiscMenubarDefault=FALSE
+ScrollingLines=10000

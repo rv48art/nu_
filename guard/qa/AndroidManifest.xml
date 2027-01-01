@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="art.nu.guard.tests" android:versionCode="305" android:versionName="0.3.5">
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="35"/>
+    <instrumentation android:name="art.nu.guard.Checks" android:targetPackage="art.nu.guard" android:label="nu_ Guard checks"/>
+    <application android:allowBackup="false" android:debuggable="false" android:label="nu_ Guard checks"/>
+</manifest>

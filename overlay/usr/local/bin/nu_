@@ -1,0 +1,66 @@
+#!/bin/bash
+set -euo pipefail
+export PATH=/usr/local/bin:/usr/bin:/bin
+export PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1
+unset PYTHONPATH PYTHONHOME
+umask 077
+root=/usr/lib/nu-os
+sdk=$root/sdk
+action=${1:-help}
+if (( $# )); then shift; fi
+case "$action" in
+    studio) exec /usr/bin/python3 -IB "$root/studio/desktop.py" "$@" ;;
+    files) exec /usr/bin/python3 -IB "$root/studio/file_panel.py" "$@" ;;
+    events|check|file|project|read|app) exec /usr/bin/python3 -ISB "$root/tools/nu.py" "$action" "$@" ;;
+    games|create|yolk|globe) exec /usr/bin/python3 -IB "$root/studio/desktop.py" "--$action" ;;
+    system) exec /usr/bin/python3 -IB "$root/studio/recipes.py" "$@" ;;
+    symbols) exec exo-open "$sdk/Symbols.html" ;;
+    guide) exec exo-open /usr/share/doc/nu-os/index.html ;;
+    run) exec /usr/bin/python3 -ISB "$root/tools/nu.py" run --native "$@" ;;
+    reference) exec python3 -Bs "$sdk/nu_language.py" "$@" ;;
+    build) exec /usr/bin/python3 -ISB "$root/tools/nu.py" build "$@" ;;
+    demo) exec python3 -Bs "$sdk/nu_os.py" demo ;;
+    native) exec "$sdk/native" "$@" ;;
+    json) exec python3 -Bs "$sdk/nu_os.py" "$@" ;;
+    key) exec python3 -Bs "$sdk/patternkey.py" "$@" ;;
+    vault) exec python3 -Bs "$sdk/vault.py" "$@" ;;
+    optical) exec python3 -Bs "$sdk/optical.py" "$@" ;;
+    status) exec /usr/local/bin/nu-check "$@" ;;
+    guard) exec /usr/local/bin/nu-guard "$@" ;;
+    verify) exec /usr/local/bin/nu-verify "$@" ;;
+    --version|version) echo 'nu_ OS 2.0 RC4  /  nu_ SDK 1.0.90  /  Linux x86_64' ;;
+    help|-h|--help)
+        cat <<'EOF'
+nu_ OS   /   Language tools 1.0.90
+  nu_ studio [file.nu]             Open the workspace
+  nu_ files [file]                 Open the local reader and encoder
+  nu_ file --help                  Convert a file at the command line
+  nu_ app --help                   Build an Android package using the Android SDK
+  nu_ games                        Open the game library
+  nu_ create                       Open the creative tools
+  nu_ project --help               Build engine projects and verify source
+  nu_ check source.nu              Check source without running it
+  nu_ events source.nu input.json  Run a series of nu_ events
+  nu_ system [program] [--arg X=Y] Inspect and run OS source in preview mode
+  nu_ symbols                      Browse the 84 symbols offline
+  nu_ demo                         Compare the five compound commands
+  nu_ run file.nu|file.nub         Run in an isolated native process
+  nu_ build source.nu output.nub   Build VM bytecode or an engine source file
+  nu_ read program.nu file         Read one file in a nu_ session
+  nu_ read --help                  Choose info, lines or bytes
+  nu_ reference file.nu|file.nub   Run the Python reference VM
+  nu_ json --help                  Inspect registry-bound JSON tools
+  nu_ native [options] program     Direct SDK tool for trusted VM/NP files
+  nu_ key --help                   Create or back up a PatternKey
+  nu_ vault --help                 Seal or unlock a file
+  nu_ optical --help               Optical credential tools
+  nu_ status [--json]              Inspect this system
+  nu_ guard [path]                 Check protection or scan a file or folder
+  sudo nu-guard --update           Verify LTS engine and signature updates
+  nu_ verify [--json]              Run local self-checks
+  sudo nu-verify --strict          Require encrypted storage, boot verification and updates
+  nu_ guide                        Open the offline manual
+EOF
+        ;;
+    *) echo "Unknown command. Run nu_ help." >&2;exit 2 ;;
+esac

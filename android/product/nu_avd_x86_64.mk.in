@@ -1,0 +1,10 @@
+# Proposed location: device/nu/avd/nu_avd_x86_64.mk
+# Confirm each inherited variable with the pinned branch before building.
+$(call inherit-product, device/generic/goldfish/64bitonly/product/sdk_phone64_x86_64.mk)
+PRODUCT_NAME := nu_avd_x86_64
+PRODUCT_BRAND := nu_
+PRODUCT_MODEL := nu_ OS Emulator
+PRODUCT_MANUFACTURER := nu_
+# Retain the emu64x board. Keep the existing launcher, System UI and permissions.
+# Phase 2, only after implementing and testing these Soong modules:
+# PRODUCT_PACKAGES += NuHome NuStudio NuSymbols

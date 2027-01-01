@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Yolk Volt
+Icon=nu-yolk
+Exec=/usr/local/bin/nu_ yolk
+Terminal=false
+StartupNotify=true
+Categories=Game;ArcadeGame;

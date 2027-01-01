@@ -1,0 +1,8 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+if [ "$#" = 2 ]; then
+    /usr/lib/nu/quick "$@"
+    status=$?
+    if [ "$status" != 75 ]; then exit "$status"; fi
+fi
+exec /usr/bin/python3.13 -ISB /usr/lib/nu/cli.py "$@"

@@ -1,0 +1,72 @@
+{
+  "registry": {
+    "version": 3,
+    "commands": [
+      {
+        "id": 256,
+        "opcode": 128,
+        "name": "square",
+        "inputs": 1,
+        "outputs": 1
+      },
+      {
+        "id": 257,
+        "opcode": 129,
+        "name": "hypot",
+        "inputs": 2,
+        "outputs": 1
+      },
+      {
+        "id": 258,
+        "opcode": 130,
+        "name": "sum3",
+        "inputs": 3,
+        "outputs": 1
+      },
+      {
+        "id": 259,
+        "opcode": 131,
+        "name": "mean2",
+        "inputs": 2,
+        "outputs": 1
+      },
+      {
+        "id": 260,
+        "opcode": 132,
+        "name": "abs",
+        "inputs": 1,
+        "outputs": 1
+      },
+      {
+        "id": 261,
+        "opcode": 133,
+        "name": "min2",
+        "inputs": 2,
+        "outputs": 1
+      },
+      {
+        "id": 262,
+        "opcode": 134,
+        "name": "max2",
+        "inputs": 2,
+        "outputs": 1
+      },
+      {
+        "id": 263,
+        "opcode": 135,
+        "name": "clamp",
+        "inputs": 3,
+        "outputs": 1
+      },
+      {
+        "id": 264,
+        "opcode": 136,
+        "name": "distance2",
+        "inputs": 4,
+        "outputs": 1
+      }
+    ],
+    "semantics": "numeric only; hypot and mean use overflow-resistant floating point; sum3 right associative"
+  },
+  "sha256": "4bd13c492b1b6bec0feff8331e5222b154ad869291d2a5859296154399aaa68c"
+}

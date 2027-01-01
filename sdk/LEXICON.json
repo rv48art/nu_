@@ -1,0 +1,467 @@
+{
+  "version": 1,
+  "commands": [
+    {
+      "id": 0,
+      "name": "halt",
+      "symbol": "",
+      "xy": [
+        0,
+        0
+      ],
+      "xyz": [
+        0,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 1,
+      "name": "const",
+      "symbol": "",
+      "xy": [
+        1,
+        0
+      ],
+      "xyz": [
+        1,
+        0,
+        0
+      ],
+      "operand": "constant_index"
+    },
+    {
+      "id": 2,
+      "name": "load",
+      "symbol": "",
+      "xy": [
+        2,
+        0
+      ],
+      "xyz": [
+        2,
+        0,
+        0
+      ],
+      "operand": "slot"
+    },
+    {
+      "id": 3,
+      "name": "store",
+      "symbol": "",
+      "xy": [
+        3,
+        0
+      ],
+      "xyz": [
+        3,
+        0,
+        0
+      ],
+      "operand": "slot"
+    },
+    {
+      "id": 4,
+      "name": "add",
+      "symbol": "",
+      "xy": [
+        4,
+        0
+      ],
+      "xyz": [
+        4,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 5,
+      "name": "sub",
+      "symbol": "",
+      "xy": [
+        5,
+        0
+      ],
+      "xyz": [
+        5,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 6,
+      "name": "mul",
+      "symbol": "",
+      "xy": [
+        6,
+        0
+      ],
+      "xyz": [
+        6,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 7,
+      "name": "div",
+      "symbol": "",
+      "xy": [
+        7,
+        0
+      ],
+      "xyz": [
+        7,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 8,
+      "name": "mod",
+      "symbol": "",
+      "xy": [
+        8,
+        0
+      ],
+      "xyz": [
+        8,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 9,
+      "name": "lt",
+      "symbol": "",
+      "xy": [
+        9,
+        0
+      ],
+      "xyz": [
+        9,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 10,
+      "name": "eq",
+      "symbol": "",
+      "xy": [
+        10,
+        0
+      ],
+      "xyz": [
+        10,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 11,
+      "name": "print",
+      "symbol": "",
+      "xy": [
+        11,
+        0
+      ],
+      "xyz": [
+        11,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 12,
+      "name": "jump",
+      "symbol": "",
+      "xy": [
+        12,
+        0
+      ],
+      "xyz": [
+        12,
+        0,
+        0
+      ],
+      "operand": "instruction_index"
+    },
+    {
+      "id": 13,
+      "name": "jz",
+      "symbol": "",
+      "xy": [
+        13,
+        0
+      ],
+      "xyz": [
+        13,
+        0,
+        0
+      ],
+      "operand": "instruction_index"
+    },
+    {
+      "id": 14,
+      "name": "call",
+      "symbol": "",
+      "xy": [
+        14,
+        0
+      ],
+      "xyz": [
+        14,
+        0,
+        0
+      ],
+      "operand": "instruction_index"
+    },
+    {
+      "id": 15,
+      "name": "ret",
+      "symbol": "",
+      "xy": [
+        15,
+        0
+      ],
+      "xyz": [
+        15,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 16,
+      "name": "array",
+      "symbol": "",
+      "xy": [
+        0,
+        1
+      ],
+      "xyz": [
+        16,
+        0,
+        0
+      ],
+      "operand": "count"
+    },
+    {
+      "id": 17,
+      "name": "index",
+      "symbol": "",
+      "xy": [
+        1,
+        1
+      ],
+      "xyz": [
+        17,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 18,
+      "name": "len",
+      "symbol": "",
+      "xy": [
+        2,
+        1
+      ],
+      "xyz": [
+        18,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 19,
+      "name": "pop",
+      "symbol": "",
+      "xy": [
+        3,
+        1
+      ],
+      "xyz": [
+        19,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 20,
+      "name": "le",
+      "symbol": "",
+      "xy": [
+        4,
+        1
+      ],
+      "xyz": [
+        20,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 21,
+      "name": "gt",
+      "symbol": "",
+      "xy": [
+        5,
+        1
+      ],
+      "xyz": [
+        21,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 22,
+      "name": "ge",
+      "symbol": "",
+      "xy": [
+        6,
+        1
+      ],
+      "xyz": [
+        22,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 23,
+      "name": "ne",
+      "symbol": "",
+      "xy": [
+        7,
+        1
+      ],
+      "xyz": [
+        23,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 24,
+      "name": "true_div",
+      "symbol": "",
+      "xy": [
+        8,
+        1
+      ],
+      "xyz": [
+        24,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 25,
+      "name": "sqrt",
+      "symbol": "",
+      "xy": [
+        9,
+        1
+      ],
+      "xyz": [
+        25,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 26,
+      "name": "sin",
+      "symbol": "",
+      "xy": [
+        10,
+        1
+      ],
+      "xyz": [
+        26,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 27,
+      "name": "cos",
+      "symbol": "",
+      "xy": [
+        11,
+        1
+      ],
+      "xyz": [
+        27,
+        0,
+        0
+      ],
+      "operand": null
+    },
+    {
+      "id": 28,
+      "name": "setindex",
+      "symbol": "",
+      "xy": [
+        12,
+        1
+      ],
+      "xyz": [
+        28,
+        0,
+        0
+      ],
+      "operand": null
+    }
+  ],
+  "aliases": {
+    "core": {},
+    "python": {
+      "print()": "print",
+      "return": "ret",
+      "+": "add",
+      "-": "sub",
+      "*": "mul",
+      "//": "div",
+      "/": "true_div",
+      "len()": "len"
+    },
+    "javascript": {
+      "console.log()": "print",
+      "return": "ret",
+      "+": "add",
+      "-": "sub",
+      "*": "mul"
+    },
+    "c": {
+      "return": "ret",
+      "+": "add",
+      "-": "sub",
+      "*": "mul"
+    }
+  },
+  "semantics": "Haru VM semantics; aliases are mnemonic conveniences, not full language translation"
+}

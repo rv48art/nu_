@@ -1,0 +1,18 @@
+#!/bin/sh
+set -eu
+export PATH=/usr/local/sbin:/usr/sbin:/usr/local/bin:/usr/bin:/bin
+if [ "$#" = 0 ] && [ "$(id -u)" = 0 ]; then
+    /usr/bin/python3 -IB /usr/lib/nu-os/studio/system_info.py
+    echo
+    echo 'Active firewall rules'
+    nft list table inet nu_filter
+    echo 'AppArmor profiles in enforce mode'
+    aa-status --enforced || echo "AppArmor profile count unavailable"
+    echo 'Account and kernel settings'
+    passwd -S root
+    sysctl kernel.kptr_restrict kernel.dmesg_restrict kernel.yama.ptrace_scope kernel.randomize_va_space kernel.unprivileged_bpf_disabled
+    echo 'Packages pending configuration'
+    dpkg --audit
+    exit
+fi
+exec /usr/bin/python3 -IB /usr/lib/nu-os/studio/system_info.py "$@"

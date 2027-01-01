@@ -1,0 +1,15 @@
+#!/bin/bash
+set -eu
+case "${1:-}" in
+  white) theme=Adwaita; icons=Papirus-Light;;
+  black) theme=Adwaita-dark; icons=Papirus-Dark;;
+  *) exit 2;;
+esac
+xfconf-query -c xsettings -p /Net/ThemeName -n -t string -s "$theme" >/dev/null
+xfconf-query -c xsettings -p /Net/IconThemeName -n -t string -s "$icons" >/dev/null
+xfconf-query -c xfce4-panel -p /panels/dark-mode -n -t bool -s "$([ "$1" = black ] && echo true || echo false)" >/dev/null
+while read -r property; do
+    case "$property" in
+      /backdrop/*/last-image) xfconf-query -c xfce4-desktop -p "$property" -s "/usr/share/backgrounds/nu-$1.png";;
+    esac
+done < <(xfconf-query -c xfce4-desktop -l)

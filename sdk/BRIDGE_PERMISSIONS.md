@@ -1,0 +1,2 @@
+# HaruDots 1.0.64
+Bridge dispatch accepts only exact approved absolute source/destination pairs and boolean operation flags. Trusted host constructs grants and supplies the protected vault callable. Results contain no raw credential or callable return value. This is an in-process policy layer, not IPC, filesystem confinement or protection from malicious Python code. Path aliases, symlinks and races are not resolved by this layer. Do not expose directly to untrusted agents. Grants are reusable until the dispatcher is discarded; underlying session checks remain mandatory.

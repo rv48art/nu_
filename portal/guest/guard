@@ -1,0 +1,13 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+set -eu
+cd /
+grep -q ' / squashfs ro' /proc/mounts || { echo "System volume is not read-only."; exit 1; }
+test "$(id -u)" = 1000 && test ! -w /init && test ! -w /dev/ttyS0 && test ! -w /dev/fb0 || { echo "Check guest permissions."; exit 1; }
+test ! -e /sdcard && test ! -e /data || { echo "Unexpected Android path."; exit 1; }
+if ! sha256sum -c /etc/guard.sha256 >/dev/null; then
+    echo "System integrity check failed."
+    exit 1
+fi
+echo "Verified $(wc -l </etc/guard.sha256) Linux system files."
+echo "Read-only system and guest permissions checked."

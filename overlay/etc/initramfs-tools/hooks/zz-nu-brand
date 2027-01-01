@@ -1,0 +1,13 @@
+#!/bin/sh
+# The Debian two-step initramfs hook stamps its artwork on the watermark.
+# This local hook runs at the end of the packaged hooks.
+set -eu
+if [ "${1:-}" = prereqs ]; then echo plymouth; exit 0; fi
+dir=/usr/share/plymouth/themes/nu
+if [ -d "$DESTDIR$dir" ] && [ -f "$dir/watermark.png" ]; then
+    install -m644 "$dir/watermark.png" "$DESTDIR$dir/watermark.png"
+    font=/usr/share/fonts/truetype/nu-os/NuMono-Regular.ttf
+    install -Dm644 "$font" "$DESTDIR$font"
+    license=/usr/share/doc/nu-os/OFL-NuMono.txt
+    install -Dm644 "$license" "$DESTDIR$license"
+fi

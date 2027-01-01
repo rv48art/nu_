@@ -1,0 +1,46 @@
+# Read-only diagnostics for the isolated Linux installer and installed guest.
+ "eventfiles|sudo ls -la /var/lib/nu-events"
+
+ "events|sudo journalctl -u nu-watch -u nu-scanner --no-pager -n 16"
+
+ "scanlogs|sudo journalctl -u nu-scanner --no-pager -g FOUND -n 12"
+
+ "limits|sudo journalctl -b --no-pager -g Heuristics -n 12"
+
+ "recent|sudo journalctl -b --no-pager -p err -n 10"
+
+ "filter|sudo nft list tables"
+
+ "modules|cat /sys/kernel/security/lockdown"
+
+ "protection|sudo aa-status --enabled"
+
+ "discs|findmnt /boot/efi"
+
+ "sigs|sudo ls -l /var/lib/nu-definitions"
+
+ "defversion|sigtool --info /var/lib/nu-definitions/daily.cvd"
+
+ "guardunits|systemctl is-active nu-scanner nu-watch"
+
+ "schedule|systemctl list-timers --all --no-pager"
+
+ "hwtime|sudo hwclock --show"
+
+ "pkg|dpkg-query -W nu-os-release nu-os-workspace util-linux-extra"
+
+ "systemid|grep PRETTY_NAME /etc/os-release"
+
+ "stamp|ls -la /etc/apt/sources.list.d"
+
+ "clocklog|sudo journalctl -b --no-pager -g hwclock -n 8"
+
+ "uefifiles|sudo ls -l /boot/efi/EFI/debian"
+
+ "passwordstate|sudo passwd -S root"
+
+ "sockets|ss -lnt"
+
+ "firmwarestate|sudo efibootmgr"
+
+

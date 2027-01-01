@@ -1,0 +1,12 @@
+{
+  "dictionary": {
+    "name": "javascript",
+    "version": 1,
+    "base": "f657c7c03a06127837557e16bd0fc16dc1fd4b282e707213726f75692fe05e5f",
+    "aliases": {
+      "console.log": 11,
+      "add": 4
+    }
+  },
+  "sha256": "06c9495f0e82238f0b9addb2e57d161f10c5f0ae466921588b1b5df2ac4dcc6a"
+}

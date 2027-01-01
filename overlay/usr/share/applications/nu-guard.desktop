@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=nu_ Guard
+GenericName=Antivirus
+Comment=Check updates and scan files with ClamAV
+Exec=/usr/local/bin/nu_ studio --guard
+Icon=nu-os
+Terminal=false
+StartupNotify=true
+Categories=System;Security;
+Keywords=Antivirus;ClamAV;Security;Scan;

@@ -1,0 +1,13 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The Raspberry Pi first-boot session must finish before the workspace can open.
+set -eu
+export PATH=/usr/bin:/bin
+case "$(id -un)" in rpi-first-boot-wizard|piwiz|root|nobody) exit 0;; esac
+uid=$(id -u)
+test "$uid" -ge 1000 && test "$uid" -lt 60000 || exit 0
+test -n "$HOME" && test -d "$HOME" || exit 0
+test -n "${XDG_RUNTIME_DIR:-}" && test "$(stat -c %u "$XDG_RUNTIME_DIR")" = "$uid" || exit 0
+test -n "${WAYLAND_DISPLAY:-}${DISPLAY:-}" || exit 0
+test ! -e "$HOME/.config/nu-os/skip-start" || exit 0
+exec /usr/bin/nu-start

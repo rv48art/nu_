@@ -1,0 +1,2 @@
+# 1.0.21 camera input validation
+Rejects non-array, non-uint8, empty and unsupported channel frames before decoding. Checks frame budget before requesting the next frame and validates finite timeout and integer frame count. Timeouts remain cooperative: a blocking driver or decoder cannot be interrupted. No credential format change. Three new tests plus eight existing tests passed. Physical cameras and full historical suite not tested in this release. General projective correction remains pending.

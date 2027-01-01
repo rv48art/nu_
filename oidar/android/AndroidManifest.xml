@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="art.nu.oidar" android:versionCode="102" android:versionName="0.1.2">
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="35"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <queries><package android:name="com.rv48.radio"/><package android:name="art.nu.home"/></queries>
+    <application android:allowBackup="false" android:appCategory="audio" android:label="Oidar" android:icon="@drawable/oidar"
+        android:theme="@style/OidarTheme" android:usesCleartextTraffic="false" android:enableOnBackInvokedCallback="false" android:resizeableActivity="true">
+        <activity android:name="art.nu.home.Oidar" android:exported="true" android:launchMode="singleTop"
+            android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden|uiMode"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+        <activity android:name="art.nu.home.OidarRequest" android:permission="art.nu.home.permission.OIDAR"
+            android:exported="true" android:excludeFromRecents="true" android:configChanges="orientation|screenSize|keyboardHidden|uiMode"/>
+        <service android:name="art.nu.home.PlayerService" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
+    </application>
+</manifest>

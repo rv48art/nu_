@@ -1,0 +1,13 @@
+[Unit]
+Description=HaruDots Guardian foreground monitor
+[Service]
+Type=simple
+ExecStart=%h/.local/share/harudots/.venv/bin/python %h/.local/share/harudots/guardian_daemon.py %h/.config/harudots/guardian.json
+LoadCredentialEncrypted=vault-password:%h/.config/harudots/vault-password.cred
+LoadCredentialEncrypted=administrator-secret:%h/.config/harudots/administrator-secret.cred
+NoNewPrivileges=yes
+UMask=0077
+Restart=no
+TimeoutStopSec=45
+[Install]
+WantedBy=default.target

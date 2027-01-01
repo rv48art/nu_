@@ -1,0 +1,56 @@
+# Release decisions for the desktop package supplied on Debian and Raspberry Pi.
+# @input trusted
+ 0
+ review
+# @input architecture
+ 0
+ wrong
+# @input archive
+ 0
+ invalid
+# @input files
+ 0
+ changed
+# @input engine
+ 0
+ services
+# @input scripts
+ 0
+ services
+# @input native
+ 0
+ test
+# @input desktop
+ 0
+ apps
+ "lab-checked"
+
+
+review:
+ "check-source"
+
+
+wrong:
+ "check-architecture"
+
+
+invalid:
+ "check-archive"
+
+
+changed:
+ "review-files"
+
+
+services:
+ "review-guard"
+
+
+test:
+ "needs-install-test"
+
+
+apps:
+ "check-apps"
+
+

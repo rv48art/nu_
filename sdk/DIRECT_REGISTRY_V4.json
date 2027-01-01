@@ -1,0 +1,100 @@
+{
+  "registry": {
+    "version": 4,
+    "commands": [
+      {
+        "id": 256,
+        "opcode": 128,
+        "name": "square",
+        "inputs": 1,
+        "outputs": 1
+      },
+      {
+        "id": 257,
+        "opcode": 129,
+        "name": "hypot",
+        "inputs": 2,
+        "outputs": 1
+      },
+      {
+        "id": 258,
+        "opcode": 130,
+        "name": "sum3",
+        "inputs": 3,
+        "outputs": 1
+      },
+      {
+        "id": 259,
+        "opcode": 131,
+        "name": "mean2",
+        "inputs": 2,
+        "outputs": 1
+      },
+      {
+        "id": 260,
+        "opcode": 132,
+        "name": "abs",
+        "inputs": 1,
+        "outputs": 1
+      },
+      {
+        "id": 261,
+        "opcode": 133,
+        "name": "min2",
+        "inputs": 2,
+        "outputs": 1
+      },
+      {
+        "id": 262,
+        "opcode": 134,
+        "name": "max2",
+        "inputs": 2,
+        "outputs": 1
+      },
+      {
+        "id": 263,
+        "opcode": 135,
+        "name": "clamp",
+        "inputs": 3,
+        "outputs": 1
+      },
+      {
+        "id": 264,
+        "opcode": 136,
+        "name": "distance2",
+        "inputs": 4,
+        "outputs": 1
+      },
+      {
+        "id": 265,
+        "opcode": 137,
+        "name": "text_equal",
+        "inputs": 2,
+        "outputs": 1
+      },
+      {
+        "id": 266,
+        "opcode": 138,
+        "name": "array_sum",
+        "inputs": 1,
+        "outputs": 1
+      },
+      {
+        "id": 267,
+        "opcode": 139,
+        "name": "dot2",
+        "inputs": 4,
+        "outputs": 1
+      },
+      {
+        "id": 268,
+        "opcode": 140,
+        "name": "distance3",
+        "inputs": 6,
+        "outputs": 1
+      }
+    ],
+    "semantics": "numeric only; hypot and mean use overflow-resistant floating point; sum3 right associative"
+  },
+  "sha256": "2c61182b266d3ff567ffc13cc5646c7d01f1bbb7d8d59e2a7fa1773d3dfdbcf5"
+}

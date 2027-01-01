@@ -1,0 +1,16 @@
+#!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+set -u
+export PATH=/usr/sbin:/usr/bin:/sbin:/bin
+ret=0
+case "${1:-review}" in
+    guard) sudo -- /usr/bin/nu-guard --update || ret=$? ;;
+    review)
+        echo 'Installed software with available updates in the local package index'
+        apt list --upgradable || ret=$?
+        echo 'Refresh in your system updater or run sudo apt update, then review sudo apt upgrade.' ;;
+    *) echo 'Use nu-update guard or nu-update review.';exit 2 ;;
+esac
+test "$ret" -eq 0 || echo 'Update incomplete. Review the messages above.'
+if test -t 0;then read -r -p 'Press Enter to close.' reply; fi
+exit "$ret"

@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+if [ "$1" = purge ] && command -v deb-systemd-helper >/dev/null; then
+    deb-systemd-helper purge nu-guard-engine.timer >/dev/null
+fi
+if [ "$1" = remove ] && [ -d /run/systemd/system ]; then systemctl --system daemon-reload || true; fi

@@ -1,0 +1,2 @@
+# 1.0.50 Targeted storage events
+StorageEvents(gate, devices={b'sdb', b'sdb1', b'dm-0'}) optionally filters kernel block removal events by exact DEVNAME. Default remains lock on any block removal. Missing or duplicate DEVNAME locks conservatively. Caller must supply all relevant kernel device names (not aliases), including backing devices, from a trusted current topology; names can be reused. No automatic topology discovery or hardware identity proof. Keep periodic volume verification enabled. Tests use synthetic packets, not physical hardware. No full regression rerun.

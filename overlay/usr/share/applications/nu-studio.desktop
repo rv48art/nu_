@@ -1,0 +1,26 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=nu_ Workspace
+GenericName=nu_ OS Desktop
+Comment=Open Studio, symbols, library and system tools
+Exec=/usr/local/bin/nu_ studio %f
+Icon=nu-os
+Terminal=false
+StartupNotify=true
+Categories=Development;IDE;
+MimeType=text/x-nu-source;
+Actions=Studio;Symbols;Appearance;System;
+
+[Desktop Action Studio]
+Name=Studio
+Exec=/usr/local/bin/nu_ studio --studio
+[Desktop Action Symbols]
+Name=Symbols
+Exec=/usr/local/bin/nu_ studio --symbols
+[Desktop Action Appearance]
+Name=Appearance
+Exec=/usr/local/bin/nu_ studio --appearance
+[Desktop Action System]
+Name=System
+Exec=/usr/local/bin/nu_ studio --system

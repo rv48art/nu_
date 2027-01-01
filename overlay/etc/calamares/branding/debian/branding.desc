@@ -1,0 +1,32 @@
+---
+componentName: debian
+welcomeStyleCalamares: true
+welcomeExpandingLogo: true
+windowExpanding: normal
+windowSize: 900px,610px
+windowPlacement: center
+strings:
+    productName:         "nu_ OS"
+    shortProductName:    "nu_ OS"
+    version:             "2.0 RC4"
+    shortVersion:        "2.0"
+    versionedName:       "nu_ OS 2.0 RC4"
+    shortVersionedName:  "nu_ OS 2.0"
+    bootloaderEntryName: "debian"
+    productUrl:          "file:///usr/share/doc/nu-os/index.html"
+    supportUrl:          "file:///usr/share/doc/nu-os/index.html"
+    knownIssuesUrl:      "file:///usr/share/doc/nu-os/index.html#limits"
+    releaseNotesUrl:     "file:///usr/share/doc/nu-os/index.html#version"
+sidebar: widget
+navigation: widget
+images:
+    productLogo:         "debian-logo.png"
+    productIcon:         "debian-logo.png"
+    productWelcome:      "welcome.png"
+slideshow: "show.qml"
+style:
+    SidebarBackground: "#080808"
+    SidebarText: "#BBBBBB"
+    SidebarTextCurrent: "#FFFFFF"
+    SidebarBackgroundCurrent: "#303030"
+slideshowAPI: 2

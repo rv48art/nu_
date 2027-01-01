@@ -1,0 +1,5 @@
+1	nuimg	Picture	png jpg jpeg webp bmp gif tif tiff heif heic avif ico jxl
+2	nuaud	Audio	wav wave mp3 flac aac m4a ogg oga opus mid midi aif aiff amr caf wma
+3	nuvid	Video	mp4 m4v mov webm mkv avi mpg mpeg 3gp 3gpp ogv wmv
+4	nuapp	Program	nu nub nus exe msi msix apk aab apks jar py js mjs cjs html htm css c h cpp hpp java kt kts cs gd gdshader ts tsx jsx rs swift lua ps1 sh bat cmd wasm godot tscn rb php sql dart go scala tsql gradle csproj gdshaderinc bash zsh fish vb vbs smali class dex so dll dylib deb rpm appimage run
+5	nufile	File	bin txt md csv tsv toml yaml yml json xml pdf rtf svg glb gltf obj fbx stl blend ttf otf woff woff2 zip 7z tar gz rar docx xlsx pptx odt ods odp dat psd kra aseprite res tres sfz sham vtt srt webmanifest epub xhtml tex ini cfg conf log rst ndjson jsonl diff patch properties ipynb plist mdx markdown xls doc ppt mobi pages numbers tga cur icns bz2 xz tgz zst ps ai hevc dng cr2 cr3 nef arw 3mf

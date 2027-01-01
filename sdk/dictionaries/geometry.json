@@ -1,0 +1,13 @@
+{
+  "dictionary": {
+    "name": "geometry",
+    "version": 1,
+    "base": "f657c7c03a06127837557e16bd0fc16dc1fd4b282e707213726f75692fe05e5f",
+    "aliases": {
+      "cross": 276,
+      "normalize": 277,
+      "distance": 268
+    }
+  },
+  "sha256": "865b5f5b20f505cfc5a115aceffd10faf2a13f29d2f61a96fd1d0546bae475f1"
+}

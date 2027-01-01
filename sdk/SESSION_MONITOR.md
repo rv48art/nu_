@@ -1,0 +1,2 @@
+# 1.0.47 Background session monitor
+Use `with SessionMonitor(gate, interval=1.0) as monitor:` around the lifetime of an authenticated SessionGate. The thread checks storage and inactivity without refreshing activity. `monitor.locked` signals detected failure or closure. Closing locks the gate permanently; create a fresh authenticated gate to resume. This is a trusted-process prototype, not an OS service. Blocking verification can delay detection and shutdown. Physical removal was simulated; no TPM or full regression validation.

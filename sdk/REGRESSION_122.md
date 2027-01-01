@@ -1,0 +1,2 @@
+# 1.0.22 validation checkpoint
+The source-only 1.0.21 archive was extracted unchanged. Initial discovery ran 194 tests with 67 errors; native executable was absent for many tests. Built it with `gcc -O2 native.c -o native -lcrypto -lz -lm`. Then 25 native tests (RC3–RC9) and 11 camera/optical tests passed. Full suite after building is not yet verified. No new optical feature is claimed. The initial log is retained, including errors. Run `python -m unittest discover -p 'test*.py'` from the SDK root after building. Physical hardware and security audit remain outstanding.

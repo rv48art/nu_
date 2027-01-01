@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'">
+<title>nu_ Create</title>
+<link rel="stylesheet" href="theme.css">
+<script defer src="face.js"></script>
+<script defer src="programs.js"></script>
+<script defer src="machine.js"></script>
+<script defer src="container.js"></script>
+<script defer src="experience.js"></script>
+<script defer src="drawing.js"></script>
+<script defer src="editor.js"></script>
+</head>
+<body>
+<header id="top">
+  <strong class="logo">nu_<span> Create</span></strong>
+  <div class="grow"></div>
+  <button id="open" class="flat" data-glyph="open">Open</button>
+  <button id="save" data-glyph="save">Save</button>
+  <button id="export" class="solid" data-glyph="export">Export</button>
+</header>
+<div id="space">
+  <nav aria-label="Workspaces" id="nav"></nav>
+  <main>
+    <div id="bar">
+      <input id="title" maxlength="40" aria-label="Project name" autocomplete="off" spellcheck="false">
+      <span class="quiet" id="state" aria-live="polite"></span>
+      <span class="grow"></span>
+      <button id="undo" class="flat" title="Undo" aria-label="Undo" data-glyph="undo"></button>
+      <button id="redo" class="flat" title="Redo" aria-label="Redo" data-glyph="redo"></button>
+      <button id="new" title="New project" aria-label="New project" data-glyph="new"></button>
+      <button id="test" class="solid" data-glyph="play">Play</button>
+    </div>
+    <div id="desk">
+      <div id="stage">
+        <div id="tools" role="toolbar" aria-label="Drawing tools"></div>
+        <div id="sheet"></div>
+        <div id="hint"></div>
+      </div>
+      <aside id="inspector" aria-label="Project settings"></aside>
+    </div>
+  </main>
+</div>
+<dialog id="modal"><div id="panel"></div></dialog>
+<input id="import" type="file" hidden>
+<input id="photo" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+<div id="toast" role="status" hidden></div>
+<noscript>Open nu_ Create with scripting enabled to use the offline editor.</noscript>
+</body>
+</html>

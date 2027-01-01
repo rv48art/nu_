@@ -1,0 +1,32 @@
+# Windows entry points in the existing nu_ desktop. Only fixed switches are exposed.
+ "auku|assistant|Ask auku_"
+
+ "assistant|assistant|"
+
+ "studio|studio|nu_ Studio"
+
+ "symbols|symbols|"
+
+ "library|library|"
+
+ "appearance|appearance|"
+
+ "system|system|"
+
+ "files|files|"
+
+ "create|create|"
+
+ "guard|guard|"
+
+ "oidar|oidar|"
+
+ "games|games|"
+
+ "yolk|yolk|Yolk Volt"
+
+ "yolk-bit|yolk-bit|Yolk Volt 1-bit"
+
+ "globe|globe|Paradise Globe"
+
+

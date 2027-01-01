@@ -1,0 +1,14 @@
+{
+  "dictionary": {
+    "name": "math",
+    "version": 1,
+    "base": "f657c7c03a06127837557e16bd0fc16dc1fd4b282e707213726f75692fe05e5f",
+    "aliases": {
+      "square": 256,
+      "hypot": 257,
+      "mean": 269,
+      "variance": 272
+    }
+  },
+  "sha256": "7eec67f27ffec0da476c988bf6bf6fe02af9dca43752da87bdd587c6381fb4ab"
+}

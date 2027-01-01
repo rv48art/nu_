@@ -1,0 +1,65 @@
+# Command names for the private Linux test machine. Only the single online
+# maintenance phase can use the five operations at the end of the list.
+ "netroute|ip -brief address"
+
+ "routes|ip route show"
+
+ "netview|nmcli -t general status"
+
+ "timecheck|timedatectl timesync-status"
+
+ "timeservice|systemctl is-active systemd-timesyncd"
+
+ "timejournal|sudo journalctl -b -u systemd-timesyncd --no-pager -n 8"
+
+ "mediaunits|systemctl --user is-active pipewire pulseaudio"
+
+ "mediainfo|pw-cli info 0"
+
+ "appversion|nu_ --version"
+
+ "fullcheck|sudo nu-guard --strict"
+
+ "inspectguard|nu-guard --status"
+
+ "servicestate|systemctl is-active nu-engine.timer nu-signatures.timer"
+
+ "enjournal|sudo journalctl -b -u nu-engine --no-pager -n 12"
+
+ "avjournal|sudo journalctl -b -u nu-signatures --no-pager -n 12"
+
+ "updateslist|apt list --upgradable"
+
+ "upgradeplan|apt-get -s upgrade"
+
+ "aptaudit|sudo dpkg --audit"
+
+ "aptlog|sudo tail -n 12 /var/log/apt/history.log"
+
+ "updatelog|sudo journalctl -b -u apt-daily-upgrade --no-pager -n 8"
+
+ "sourceslist|cat /etc/apt/sources.list"
+
+ "scanhome|nu-guard /home/nucheck"
+
+ "hotspot|sudo aa-status --enabled"
+
+ "needrestart|ls -l /run/reboot-required"
+
+ "label|cat /etc/issue"
+
+ "timerscheck|systemctl list-timers nu-engine.timer nu-signatures.timer --no-pager"
+
+ "firmware|mokutil --sb-state"
+
+ "doneonline|systemctl reboot"
+
+ "aptrefresh|sudo apt-get -o APT::Update::Error-Mode=any update"
+
+ "applypatches|sudo apt-get upgrade"
+
+ "avrefresh|sudo nu-guard --update"
+
+ "acceptupdate|y"
+
+

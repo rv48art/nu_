@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Terminal
+OnlyShowIn=XFCE;
+Icon=nu-terminal
+Exec=xfce4-terminal
+StartupNotify=true
+Categories=System;TerminalEmulator;

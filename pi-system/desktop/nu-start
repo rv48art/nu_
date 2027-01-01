@@ -1,0 +1,10 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+set -eu
+export PATH=/usr/bin:/bin
+test "$(id -u)" -ge 1000 || exit 0
+test "$(id -un)" != piwiz || exit 0
+test -n "$HOME" && test -d "$HOME" || exit 0
+test -n "${XDG_RUNTIME_DIR:-}" && test -d "$XDG_RUNTIME_DIR" || exit 0
+test ! -e "$HOME/.config/nu-os/skip-start" || exit 0
+exec flock -n --no-fork "$XDG_RUNTIME_DIR/nu-os-start.lock" /usr/bin/nu_ studio

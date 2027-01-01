@@ -1,0 +1,53 @@
+#!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# No privilege is requested until APT receives an explicit installation request.
+set -Eeuo pipefail
+export PATH=/usr/sbin:/usr/bin:/sbin:/bin LC_ALL=C
+unset APT_CONFIG DPKG_ROOT DPKG_ADMINDIR DPKG_DATADIR
+base=$(cd -P -- "$(dirname -- "$0")" && pwd -P)
+cd -- "$base/Packages"
+mode=${1:---check}
+case "$mode" in
+    --check|--plan|--install) ;;
+    *) echo 'Use bash ./install.sh --check, --plan or --install.' >&2; exit 2 ;;
+esac
+test "$#" -le 1
+command -v dpkg-deb >/dev/null
+arch=$(dpkg --print-architecture)
+case "$arch" in
+    amd64|arm64) ;;
+    *) echo "This build supports amd64 and arm64. Detected $arch." >&2; exit 2 ;;
+esac
+ver=2.1~rc1-1
+data=nu-auku-data_${ver}_all.deb
+desktop=nu-os-desktop_${ver}_${arch}.deb
+check(){
+    local f=$1 expected=$2 machine=$3 digest=$4
+    if ! test -f "$f" || test -L "$f";then echo "Missing file or link  $f" >&2;exit 3;fi
+    printf '%s  %s\n' "$digest" "$f" | sha256sum --strict -c -
+    test "$(dpkg-deb --field "$f" Package)" = "$expected"
+    test "$(dpkg-deb --field "$f" Architecture)" = "$machine"
+    test "$(dpkg-deb --field "$f" Version)" = "$ver"
+}
+check "$data" nu-auku-data all '@MODEL@'
+if test "$arch" = amd64;then
+    check "$desktop" nu-os-desktop amd64 '@AMD64@'
+else
+    check "$desktop" nu-os-desktop arm64 '@ARM64@'
+fi
+echo "nu_ desktop for $arch  /  $ver"
+if test "$mode" = --check;then echo 'No system changes made.';exit 0;fi
+if ! grep -Eq '^VERSION_ID="?13"?$' /etc/os-release;then echo 'Use Debian 13 or Raspberry Pi OS based on Debian 13.' >&2;exit 4;fi
+if dpkg-query -W -f='${db:Status-Abbrev}' nu-os-workspace 2>/dev/null | grep -q '^ii';then
+    echo 'nu-os-workspace is installed. This installer leaves it in place. Use a separate Debian 13 system.' >&2;exit 4
+fi
+if test -n "$(dpkg --audit)";then echo 'Review pending package operations with dpkg --audit first.' >&2;exit 4;fi
+apt-get -s --no-remove install "./$data" "./$desktop"
+if test "$mode" = --plan;then echo 'Simulation complete. No system changes made.';exit 0;fi
+if test "$(id -u)" -eq 0;then
+    apt-get --no-remove install "./$data" "./$desktop"
+else
+    sudo apt-get --no-remove install "./$data" "./$desktop"
+fi
+/usr/bin/nu_ verify
+echo 'Open nu_ Studio as your normal desktop user using nu_ studio.'

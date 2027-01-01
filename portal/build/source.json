@@ -1,0 +1,626 @@
+[
+  {
+    "package": "brotli",
+    "version": "1.1.0-2+deb13u1",
+    "name": "brotli_1.1.0-2+deb13u1.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/b/brotli/brotli_1.1.0-2+deb13u1.dsc",
+    "sha256": "64a1cd7422150e5c639d9892d6ffa837438b341f521e68ac4e75f6ef4eca49a2",
+    "size": 2469
+  },
+  {
+    "package": "brotli",
+    "version": "1.1.0-2+deb13u1",
+    "name": "brotli_1.1.0.orig.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/b/brotli/brotli_1.1.0.orig.tar.gz",
+    "sha256": "10973f4b4199eafa1d5735ef661ddb2ec2f97319ee9fd1824d4aabe08cff5265",
+    "size": 512036
+  },
+  {
+    "package": "brotli",
+    "version": "1.1.0-2+deb13u1",
+    "name": "brotli_1.1.0-2+deb13u1.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/b/brotli/brotli_1.1.0-2+deb13u1.debian.tar.xz",
+    "sha256": "848994612c6eb5e413d7df0e307ec7661855f5383c8cd10507e890fb7ee809ff",
+    "size": 7764
+  },
+  {
+    "package": "busybox",
+    "version": "1:1.37.0-6",
+    "name": "busybox_1.37.0-6.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/b/busybox/busybox_1.37.0-6.dsc",
+    "sha256": "3ba2c096eef0c391f744f093edbe0df7b21ab118652487cc076818e92cb57e8e",
+    "size": 2279
+  },
+  {
+    "package": "busybox",
+    "version": "1:1.37.0-6",
+    "name": "busybox_1.37.0.orig.tar.bz2",
+    "url": "https://deb.debian.org/debian/pool/main/b/busybox/busybox_1.37.0.orig.tar.bz2",
+    "sha256": "3311dff32e746499f4df0d5df04d7eb396382d7e108bb9250e7b519b837043a4",
+    "size": 2565764
+  },
+  {
+    "package": "busybox",
+    "version": "1:1.37.0-6",
+    "name": "busybox_1.37.0-6.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/b/busybox/busybox_1.37.0-6.debian.tar.xz",
+    "sha256": "10b2cd64b41c26ae134e1cd6135b68575bbe79356c20985f35e32f32a1746c34",
+    "size": 65032
+  },
+  {
+    "package": "bzip2",
+    "version": "1.0.8-6",
+    "name": "bzip2_1.0.8-6.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/b/bzip2/bzip2_1.0.8-6.dsc",
+    "sha256": "cd3bfd77254a6b5ef1be144bdc90a0dd374bc8206afd98ba4abf828741b79820",
+    "size": 1604
+  },
+  {
+    "package": "bzip2",
+    "version": "1.0.8-6",
+    "name": "bzip2_1.0.8.orig.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/b/bzip2/bzip2_1.0.8.orig.tar.gz",
+    "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+    "size": 810029
+  },
+  {
+    "package": "bzip2",
+    "version": "1.0.8-6",
+    "name": "bzip2_1.0.8-6.debian.tar.bz2",
+    "url": "https://deb.debian.org/debian/pool/main/b/bzip2/bzip2_1.0.8-6.debian.tar.bz2",
+    "sha256": "648ed0dac9a041ba6951e0cca521628aa39947cefee78139f7b934a5dc502095",
+    "size": 26991
+  },
+  {
+    "package": "db5.3",
+    "version": "5.3.28+dfsg2-9",
+    "name": "db5.3_5.3.28+dfsg2-9.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/d/db5.3/db5.3_5.3.28+dfsg2-9.dsc",
+    "sha256": "045f392c75dffc9d4f3bd44978b90ca8d45b935cf0ae4202bf79a760f2ce07b1",
+    "size": 2373
+  },
+  {
+    "package": "db5.3",
+    "version": "5.3.28+dfsg2-9",
+    "name": "db5.3_5.3.28+dfsg2.orig.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/d/db5.3/db5.3_5.3.28+dfsg2.orig.tar.xz",
+    "sha256": "ad41b507415dec8316e828b2230242af2251d2c86eefa3c7aa9ef47c5239ef33",
+    "size": 21287688
+  },
+  {
+    "package": "db5.3",
+    "version": "5.3.28+dfsg2-9",
+    "name": "db5.3_5.3.28+dfsg2-9.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/d/db5.3/db5.3_5.3.28+dfsg2-9.debian.tar.xz",
+    "sha256": "21fe6ee0491c83d0c34fe52e0e0e423946172eff68262584a0cc8ef880c36b74",
+    "size": 36412
+  },
+  {
+    "package": "expat",
+    "version": "2.9.0-1~deb13u1",
+    "name": "expat_2.9.0-1~deb13u1.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/e/expat/expat_2.9.0-1~deb13u1.dsc",
+    "sha256": "09fe168e2186a2672e077d9fda02287b51fa08f73914fcc425b3307b503df8ff",
+    "size": 2157
+  },
+  {
+    "package": "expat",
+    "version": "2.9.0-1~deb13u1",
+    "name": "expat_2.9.0.orig.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/e/expat/expat_2.9.0.orig.tar.gz",
+    "sha256": "6e8ce7b52ebbaa423c59becc7cf1e6875c42e49228c062ac8123c10e700cec27",
+    "size": 8488503
+  },
+  {
+    "package": "expat",
+    "version": "2.9.0-1~deb13u1",
+    "name": "expat_2.9.0-1~deb13u1.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/e/expat/expat_2.9.0-1~deb13u1.debian.tar.xz",
+    "sha256": "0c1575a3dc3d039f9e6751821efcdfd5246e04c6af4939defa01226d94541fba",
+    "size": 14348
+  },
+  {
+    "package": "fonts-inter",
+    "version": "4.1+ds-1",
+    "name": "fonts-inter_4.1+ds-1.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/f/fonts-inter/fonts-inter_4.1+ds-1.dsc",
+    "sha256": "2305ce97147a28cb525a38826c3ee7356350b3982c4c720846b49778609c6b82",
+    "size": 2005
+  },
+  {
+    "package": "fonts-inter",
+    "version": "4.1+ds-1",
+    "name": "fonts-inter_4.1+ds.orig.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/f/fonts-inter/fonts-inter_4.1+ds.orig.tar.xz",
+    "sha256": "f9a1f166ff34cc85419eb8945121823c8e7a78adebe717ce3b2027dbecfba6a6",
+    "size": 7977848
+  },
+  {
+    "package": "fonts-inter",
+    "version": "4.1+ds-1",
+    "name": "fonts-inter_4.1+ds-1.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/f/fonts-inter/fonts-inter_4.1+ds-1.debian.tar.xz",
+    "sha256": "8325981122b3c003ef9b8878ac89c9f64eda56dcc2fe98be6877b3f5ad58572e",
+    "size": 5368
+  },
+  {
+    "package": "fonts-jetbrains-mono",
+    "version": "2.304+ds-5",
+    "name": "fonts-jetbrains-mono_2.304+ds-5.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/f/fonts-jetbrains-mono/fonts-jetbrains-mono_2.304+ds-5.dsc",
+    "sha256": "36eecc8bf4b030a045d23312adb19509c54c817a136e108ab2d75f3c8cc1ca6b",
+    "size": 2204
+  },
+  {
+    "package": "fonts-jetbrains-mono",
+    "version": "2.304+ds-5",
+    "name": "fonts-jetbrains-mono_2.304+ds.orig.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/f/fonts-jetbrains-mono/fonts-jetbrains-mono_2.304+ds.orig.tar.xz",
+    "sha256": "0f77af56ae93f8866cb800bb65690c3ce3807555a061848391711e2b9fa78173",
+    "size": 1231200
+  },
+  {
+    "package": "fonts-jetbrains-mono",
+    "version": "2.304+ds-5",
+    "name": "fonts-jetbrains-mono_2.304+ds-5.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/f/fonts-jetbrains-mono/fonts-jetbrains-mono_2.304+ds-5.debian.tar.xz",
+    "sha256": "fc0217c521949d3da5aab5c67f7e4b5d301c7d39d40bdf2d0c2dbe6572479507",
+    "size": 4808
+  },
+  {
+    "package": "freetype",
+    "version": "2.13.3+dfsg-1+deb13u2",
+    "name": "freetype_2.13.3+dfsg-1+deb13u2.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/f/freetype/freetype_2.13.3+dfsg-1+deb13u2.dsc",
+    "sha256": "919a8775c6546c8660f41c276df5bd13c884478ae3adf13379264dfb1b18c5e4",
+    "size": 3764
+  },
+  {
+    "package": "freetype",
+    "version": "2.13.3+dfsg-1+deb13u2",
+    "name": "freetype_2.13.3+dfsg.orig-ft2demos.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/f/freetype/freetype_2.13.3+dfsg.orig-ft2demos.tar.xz",
+    "sha256": "8775e5ffded1a885ba2ccb3ea0e82c73306a03b764080c3e4c79da15b5c9a28a",
+    "size": 342404
+  },
+  {
+    "package": "freetype",
+    "version": "2.13.3+dfsg-1+deb13u2",
+    "name": "freetype_2.13.3+dfsg.orig-ft2demos.tar.xz.asc",
+    "url": "https://deb.debian.org/debian/pool/main/f/freetype/freetype_2.13.3+dfsg.orig-ft2demos.tar.xz.asc",
+    "sha256": "931bfa17e59c0ec7db391160f43977e0907f36ea3c39d7e6063731cd4612dd51",
+    "size": 833
+  },
+  {
+    "package": "freetype",
+    "version": "2.13.3+dfsg-1+deb13u2",
+    "name": "freetype_2.13.3+dfsg.orig-ft2docs.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/f/freetype/freetype_2.13.3+dfsg.orig-ft2docs.tar.xz",
+    "sha256": "b7b66149bea769e226fd3d6d1eee6160e5b6beb4249b088071434fbe85fd1070",
+    "size": 2173852
+  },
+  {
+    "package": "freetype",
+    "version": "2.13.3+dfsg-1+deb13u2",
+    "name": "freetype_2.13.3+dfsg.orig-ft2docs.tar.xz.asc",
+    "url": "https://deb.debian.org/debian/pool/main/f/freetype/freetype_2.13.3+dfsg.orig-ft2docs.tar.xz.asc",
+    "sha256": "65c66aec6244d247540430b21d3e80b677f1361906347a5be7fad371d46655da",
+    "size": 833
+  },
+  {
+    "package": "freetype",
+    "version": "2.13.3+dfsg-1+deb13u2",
+    "name": "freetype_2.13.3+dfsg.orig.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/f/freetype/freetype_2.13.3+dfsg.orig.tar.xz",
+    "sha256": "686ec73cbf6783b245dd068a09ce807b729ac0f8a46dd70f7867923c32fdf4de",
+    "size": 2201416
+  },
+  {
+    "package": "freetype",
+    "version": "2.13.3+dfsg-1+deb13u2",
+    "name": "freetype_2.13.3+dfsg-1+deb13u2.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/f/freetype/freetype_2.13.3+dfsg-1+deb13u2.debian.tar.xz",
+    "sha256": "846873ce93625cb3d21ce7d7714e95dbb10dbac3f5ef3b3173994a10f751f642",
+    "size": 45044
+  },
+  {
+    "package": "gcc-14",
+    "version": "14.2.0-19",
+    "name": "gcc-14_14.2.0-19.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14/gcc-14_14.2.0-19.dsc",
+    "sha256": "7db1e202cce66617e9134a662c877a3a773de5b612fd52179815877e0ecfb847",
+    "size": 47347
+  },
+  {
+    "package": "gcc-14",
+    "version": "14.2.0-19",
+    "name": "gcc-14_14.2.0.orig.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14/gcc-14_14.2.0.orig.tar.gz",
+    "sha256": "e162a5ef3f0077ecae598c6556908d2ab80841532df3398072a96a6df6e6aa29",
+    "size": 94299633
+  },
+  {
+    "package": "gcc-14",
+    "version": "14.2.0-19",
+    "name": "gcc-14_14.2.0-19.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/g/gcc-14/gcc-14_14.2.0-19.debian.tar.xz",
+    "sha256": "31cbab4bafa48aa1c540497bd8098cbcf98e673778f927651ed944709f687781",
+    "size": 2577016
+  },
+  {
+    "package": "glibc",
+    "version": "2.41-12+deb13u5",
+    "name": "glibc_2.41-12+deb13u5.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/g/glibc/glibc_2.41-12+deb13u5.dsc",
+    "sha256": "eba607a62d96947f8b7dbef8606d2e0c87f115393105bcf0f5bc1cee882a1e63",
+    "size": 7576
+  },
+  {
+    "package": "glibc",
+    "version": "2.41-12+deb13u5",
+    "name": "glibc_2.41.orig.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/g/glibc/glibc_2.41.orig.tar.xz",
+    "sha256": "f24aa441021121a79266f0d75242706cab8843a47901fefe74527491807f1998",
+    "size": 20323540
+  },
+  {
+    "package": "glibc",
+    "version": "2.41-12+deb13u5",
+    "name": "glibc_2.41-12+deb13u5.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/g/glibc/glibc_2.41-12+deb13u5.debian.tar.xz",
+    "sha256": "9f2cc9eaafec40954c7120e593376d6c964f531d596005529409dbaffdba16a6",
+    "size": 522972
+  },
+  {
+    "package": "libffi",
+    "version": "3.4.8-2",
+    "name": "libffi_3.4.8-2.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/libf/libffi/libffi_3.4.8-2.dsc",
+    "sha256": "4424defe3f37c0084f062e03330b2ba3d3f927367c33be455cfacf7f85a78161",
+    "size": 1948
+  },
+  {
+    "package": "libffi",
+    "version": "3.4.8-2",
+    "name": "libffi_3.4.8.orig.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/libf/libffi/libffi_3.4.8.orig.tar.gz",
+    "sha256": "cbb7f0b3b095dc506387ec1e35b891bfb4891d05b90a495bc69a10f2293f80ff",
+    "size": 595051
+  },
+  {
+    "package": "libffi",
+    "version": "3.4.8-2",
+    "name": "libffi_3.4.8-2.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/libf/libffi/libffi_3.4.8-2.debian.tar.xz",
+    "sha256": "f23ac79a19895ebb6bbb539263d0d945ebc2d3e91217a597f5819777f08b401c",
+    "size": 11220
+  },
+  {
+    "package": "libpng1.6",
+    "version": "1.6.48-1+deb13u6",
+    "name": "libpng1.6_1.6.48-1+deb13u6.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/libp/libpng1.6/libpng1.6_1.6.48-1+deb13u6.dsc",
+    "sha256": "6eb8e2cb5d3fdaf0b2381058906d0003c1667295eb4b965c9c653336e61872ae",
+    "size": 2286
+  },
+  {
+    "package": "libpng1.6",
+    "version": "1.6.48-1+deb13u6",
+    "name": "libpng1.6_1.6.48.orig.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/libp/libpng1.6/libpng1.6_1.6.48.orig.tar.gz",
+    "sha256": "b17e99026055727e8cba99160c3a9a7f9af788e9f786daeadded5a42243f1dd0",
+    "size": 1572923
+  },
+  {
+    "package": "libpng1.6",
+    "version": "1.6.48-1+deb13u6",
+    "name": "libpng1.6_1.6.48-1+deb13u6.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/libp/libpng1.6/libpng1.6_1.6.48-1+deb13u6.debian.tar.xz",
+    "sha256": "26a8f1c2bed971ad68d3549b7cd9b517e8f2ed2f23f75a7ac348452e25c87133",
+    "size": 53284
+  },
+  {
+    "package": "libzstd",
+    "version": "1.5.7+dfsg-1",
+    "name": "libzstd_1.5.7+dfsg-1.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/libz/libzstd/libzstd_1.5.7+dfsg-1.dsc",
+    "sha256": "8f6ab97fa772d921334e50fa5756a0951e23c718dc913e43a228f28c1a23adf9",
+    "size": 2371
+  },
+  {
+    "package": "libzstd",
+    "version": "1.5.7+dfsg-1",
+    "name": "libzstd_1.5.7+dfsg.orig.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/libz/libzstd/libzstd_1.5.7+dfsg.orig.tar.xz",
+    "sha256": "0c092ef267edce57ba7f3f2645c861f72eaf5e76273c6c3632869423464b90a5",
+    "size": 1834780
+  },
+  {
+    "package": "libzstd",
+    "version": "1.5.7+dfsg-1",
+    "name": "libzstd_1.5.7+dfsg-1.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/libz/libzstd/libzstd_1.5.7+dfsg-1.debian.tar.xz",
+    "sha256": "5e88424d919941291f79e1bfada6cb1a6f748671d9de7d4b7d931f361f183a15",
+    "size": 23036
+  },
+  {
+    "package": "mpdecimal",
+    "version": "4.0.1-5",
+    "name": "mpdecimal_4.0.1-5.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/m/mpdecimal/mpdecimal_4.0.1-5.dsc",
+    "sha256": "c9a381b980ac0a886d573e860736fb7f9bd8a89fb7cc590f6a5edf3db73ce7c9",
+    "size": 2109
+  },
+  {
+    "package": "mpdecimal",
+    "version": "4.0.1-5",
+    "name": "mpdecimal_4.0.1.orig.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/m/mpdecimal/mpdecimal_4.0.1.orig.tar.gz",
+    "sha256": "96d33abb4bb0070c7be0fed4246cd38416188325f820468214471938545b1ac8",
+    "size": 316268
+  },
+  {
+    "package": "mpdecimal",
+    "version": "4.0.1-5",
+    "name": "mpdecimal_4.0.1-5.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/m/mpdecimal/mpdecimal_4.0.1-5.debian.tar.xz",
+    "sha256": "23ce761b340b1dad73d1abba88a27c690f41cc1af4a7b798cc982a7a46b72bfe",
+    "size": 6140
+  },
+  {
+    "package": "ncurses",
+    "version": "6.5+20250216-2",
+    "name": "ncurses_6.5+20250216-2.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/n/ncurses/ncurses_6.5+20250216-2.dsc",
+    "sha256": "00539cc2bc6bb84be1b8a8a5decf606682e14b6f39b76b9aa090e65d2c2d4580",
+    "size": 3890
+  },
+  {
+    "package": "ncurses",
+    "version": "6.5+20250216-2",
+    "name": "ncurses_6.5+20250216.orig.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/n/ncurses/ncurses_6.5+20250216.orig.tar.gz",
+    "sha256": "b37baafa436e7133bb12a185cb8f60e1599b1947e9f0181c76f3190acf28b6eb",
+    "size": 3774714
+  },
+  {
+    "package": "ncurses",
+    "version": "6.5+20250216-2",
+    "name": "ncurses_6.5+20250216.orig.tar.gz.asc",
+    "url": "https://deb.debian.org/debian/pool/main/n/ncurses/ncurses_6.5+20250216.orig.tar.gz.asc",
+    "sha256": "64f4d17923322176c44079f18f170e2164a59d551d7e4e9c1a6e4eebedc5dd6f",
+    "size": 729
+  },
+  {
+    "package": "ncurses",
+    "version": "6.5+20250216-2",
+    "name": "ncurses_6.5+20250216-2.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/n/ncurses/ncurses_6.5+20250216-2.debian.tar.xz",
+    "sha256": "546930a8992ae3325d8c38378f290265d969cf6333cfae9648ac6d69e1e8a8a6",
+    "size": 50420
+  },
+  {
+    "package": "opensbi",
+    "version": "1.6-1",
+    "name": "opensbi_1.6-1.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/o/opensbi/opensbi_1.6-1.dsc",
+    "sha256": "4cbeff2c1db649998e55278406a7dc3b7bf030c4431e348e484825ff3b66c5f4",
+    "size": 1325
+  },
+  {
+    "package": "opensbi",
+    "version": "1.6-1",
+    "name": "opensbi_1.6.orig.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/o/opensbi/opensbi_1.6.orig.tar.gz",
+    "sha256": "d11702103f177a2914e94eec57ce5ed820296d874f6b6525c4482e55d71a3667",
+    "size": 476631
+  },
+  {
+    "package": "opensbi",
+    "version": "1.6-1",
+    "name": "opensbi_1.6-1.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/o/opensbi/opensbi_1.6-1.debian.tar.xz",
+    "sha256": "0afb3efa89fa086d2a7469e8a35f3bd7168ba3f28b8943f24271408407edd77c",
+    "size": 6048
+  },
+  {
+    "package": "openssl",
+    "version": "3.5.9-1~deb13u1",
+    "name": "openssl_3.5.9-1~deb13u1.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/o/openssl/openssl_3.5.9-1~deb13u1.dsc",
+    "sha256": "b038dfab5ee111242b7439e07c820d228519273e7fd1f514014b039e929aad9f",
+    "size": 2707
+  },
+  {
+    "package": "openssl",
+    "version": "3.5.9-1~deb13u1",
+    "name": "openssl_3.5.9.orig.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/o/openssl/openssl_3.5.9.orig.tar.gz",
+    "sha256": "603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a",
+    "size": 53279637
+  },
+  {
+    "package": "openssl",
+    "version": "3.5.9-1~deb13u1",
+    "name": "openssl_3.5.9.orig.tar.gz.asc",
+    "url": "https://deb.debian.org/debian/pool/main/o/openssl/openssl_3.5.9.orig.tar.gz.asc",
+    "sha256": "bdccf2057a7c4ae377b40e832cb8c632ae8b532d4fb64cc7b843066eee748f89",
+    "size": 931
+  },
+  {
+    "package": "openssl",
+    "version": "3.5.9-1~deb13u1",
+    "name": "openssl_3.5.9-1~deb13u1.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/o/openssl/openssl_3.5.9-1~deb13u1.debian.tar.xz",
+    "sha256": "7d5158a87cd24641316b050de419be4ebddb1f180afd7ebaa3bc990036c38ec6",
+    "size": 54612
+  },
+  {
+    "package": "python3.13",
+    "version": "3.13.5-2+deb13u5",
+    "name": "python3.13_3.13.5-2+deb13u5.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/p/python3.13/python3.13_3.13.5-2+deb13u5.dsc",
+    "sha256": "4be84e20fb902354fa86955e2fbea6e8bdbd158f54833423488308a9b3532662",
+    "size": 4298
+  },
+  {
+    "package": "python3.13",
+    "version": "3.13.5-2+deb13u5",
+    "name": "python3.13_3.13.5.orig.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/p/python3.13/python3.13_3.13.5.orig.tar.xz",
+    "sha256": "93e583f243454e6e9e4588ca2c2662206ad961659863277afcdb96801647d640",
+    "size": 22856016
+  },
+  {
+    "package": "python3.13",
+    "version": "3.13.5-2+deb13u5",
+    "name": "python3.13_3.13.5.orig.tar.xz.asc",
+    "url": "https://deb.debian.org/debian/pool/main/p/python3.13/python3.13_3.13.5.orig.tar.xz.asc",
+    "sha256": "da6e013d98dcf8fc6696cdb2872b0051fc8fdeb632f73ef9f54d7b5a68647401",
+    "size": 963
+  },
+  {
+    "package": "python3.13",
+    "version": "3.13.5-2+deb13u5",
+    "name": "python3.13_3.13.5-2+deb13u5.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/p/python3.13/python3.13_3.13.5-2+deb13u5.debian.tar.xz",
+    "sha256": "a51f456e654ce2c9b40cc1db8005e5041cdb0b2c3aa96ab0871c49fe95280366",
+    "size": 299640
+  },
+  {
+    "package": "readline",
+    "version": "8.2-6",
+    "name": "readline_8.2-6.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/r/readline/readline_8.2-6.dsc",
+    "sha256": "6f94c7144d6b6b1ff88aaebd81480e87f8773b7638031782aac12ef93ffd2e71",
+    "size": 2810
+  },
+  {
+    "package": "readline",
+    "version": "8.2-6",
+    "name": "readline_8.2.orig.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/r/readline/readline_8.2.orig.tar.gz",
+    "sha256": "3feb7171f16a84ee82ca18a36d7b9be109a52c04f492a053331d7d1095007c35",
+    "size": 3043952
+  },
+  {
+    "package": "readline",
+    "version": "8.2-6",
+    "name": "readline_8.2-6.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/r/readline/readline_8.2-6.debian.tar.xz",
+    "sha256": "d1cf806644dbce298cf929f1cc9b3af5a50cd7db97b6f69db280c1eb2f544376",
+    "size": 38396
+  },
+  {
+    "package": "sqlite3",
+    "version": "3.46.1-7+deb13u2",
+    "name": "sqlite3_3.46.1-7+deb13u2.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/s/sqlite3/sqlite3_3.46.1-7+deb13u2.dsc",
+    "sha256": "46e1eec171e11108fc436e45309b635b601029726b6ffd3bf435bb474e511638",
+    "size": 2673
+  },
+  {
+    "package": "sqlite3",
+    "version": "3.46.1-7+deb13u2",
+    "name": "sqlite3_3.46.1.orig-www.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/s/sqlite3/sqlite3_3.46.1.orig-www.tar.xz",
+    "sha256": "648df41a8e532882b1905df45919aae4bafaf74c455f66bc86f1f52f45c8b8f0",
+    "size": 5861820
+  },
+  {
+    "package": "sqlite3",
+    "version": "3.46.1-7+deb13u2",
+    "name": "sqlite3_3.46.1.orig.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/s/sqlite3/sqlite3_3.46.1.orig.tar.xz",
+    "sha256": "d0cdd2ece271b29e7ce18095745d892517ee26d0f270065b3a25c2e9eb11639c",
+    "size": 8456776
+  },
+  {
+    "package": "sqlite3",
+    "version": "3.46.1-7+deb13u2",
+    "name": "sqlite3_3.46.1-7+deb13u2.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/s/sqlite3/sqlite3_3.46.1-7+deb13u2.debian.tar.xz",
+    "sha256": "59d33bc436258603702bb051d645743ab03612b82f79e7c7d638c65127c21261",
+    "size": 37084
+  },
+  {
+    "package": "util-linux",
+    "version": "2.41.5-0+deb13u1",
+    "name": "util-linux_2.41.5-0+deb13u1.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/u/util-linux/util-linux_2.41.5-0+deb13u1.dsc",
+    "sha256": "43e9b2cbebd10fdc598c4ad10217c8202c28de53af6eafc892c8e9b5cbf3a3a5",
+    "size": 4988
+  },
+  {
+    "package": "util-linux",
+    "version": "2.41.5-0+deb13u1",
+    "name": "util-linux_2.41.5.orig.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/u/util-linux/util-linux_2.41.5.orig.tar.xz",
+    "sha256": "f586e35d320ff537aab3ffeca37e9ecd482ccbe013590db4429a414d8aa6a728",
+    "size": 9474992
+  },
+  {
+    "package": "util-linux",
+    "version": "2.41.5-0+deb13u1",
+    "name": "util-linux_2.41.5-0+deb13u1.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/u/util-linux/util-linux_2.41.5-0+deb13u1.debian.tar.xz",
+    "sha256": "5b327ccd22f0f4ed28a389870aa51d04ecedb8693e52a1d122850f2b3188cbf6",
+    "size": 107604
+  },
+  {
+    "package": "xz-utils",
+    "version": "5.8.1-1+deb13u2",
+    "name": "xz-utils_5.8.1-1+deb13u2.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/x/xz-utils/xz-utils_5.8.1-1+deb13u2.dsc",
+    "sha256": "f02574465dcb7da3d5b7bdfc20ea350248c3371b0df36bb005152af80d61cdfc",
+    "size": 2562
+  },
+  {
+    "package": "xz-utils",
+    "version": "5.8.1-1+deb13u2",
+    "name": "xz-utils_5.8.1.orig.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/x/xz-utils/xz-utils_5.8.1.orig.tar.xz",
+    "sha256": "0b54f79df85912504de0b14aec7971e3f964491af1812d83447005807513cd9e",
+    "size": 1461872
+  },
+  {
+    "package": "xz-utils",
+    "version": "5.8.1-1+deb13u2",
+    "name": "xz-utils_5.8.1.orig.tar.xz.asc",
+    "url": "https://deb.debian.org/debian/pool/main/x/xz-utils/xz-utils_5.8.1.orig.tar.xz.asc",
+    "sha256": "4138f4ceca1aa7fd2085fb15a23f6d495d27bca6d3c49c429a8520ea622c27ae",
+    "size": 833
+  },
+  {
+    "package": "xz-utils",
+    "version": "5.8.1-1+deb13u2",
+    "name": "xz-utils_5.8.1-1+deb13u2.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/x/xz-utils/xz-utils_5.8.1-1+deb13u2.debian.tar.xz",
+    "sha256": "7dfcff43a8035561c4860a4893f7cf9de5e977e79a90aee4d101053e21912cb0",
+    "size": 28044
+  },
+  {
+    "package": "zlib",
+    "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+    "name": "zlib_1.3.dfsg+really1.3.1-1+deb13u1.dsc",
+    "url": "https://deb.debian.org/debian/pool/main/z/zlib/zlib_1.3.dfsg+really1.3.1-1+deb13u1.dsc",
+    "sha256": "7954224611bd043d62c094abf81cefcf9d97276479fc495767fcbc92cc6552f2",
+    "size": 3271
+  },
+  {
+    "package": "zlib",
+    "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+    "name": "zlib_1.3.dfsg+really1.3.1.orig.tar.gz",
+    "url": "https://deb.debian.org/debian/pool/main/z/zlib/zlib_1.3.dfsg+really1.3.1.orig.tar.gz",
+    "sha256": "60dd315c07f616887caa029408308a018ace66e3d142726a97db164b3b8f69fb",
+    "size": 1325737
+  },
+  {
+    "package": "zlib",
+    "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+    "name": "zlib_1.3.dfsg+really1.3.1-1+deb13u1.debian.tar.xz",
+    "url": "https://deb.debian.org/debian/pool/main/z/zlib/zlib_1.3.dfsg+really1.3.1-1+deb13u1.debian.tar.xz",
+    "sha256": "4e99de80447700cf16ecf8ed3e77fabb39f085a5fffc66713466ccf07397cc04",
+    "size": 17836
+  }
+]

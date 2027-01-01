@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=nu_ OS Guide
+Exec=/usr/local/bin/nu_ guide
+Icon=help-browser
+Categories=Utility;Documentation;
+Terminal=false

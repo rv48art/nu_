@@ -1,0 +1,11 @@
+{
+  "bytecode.cvd": "6d4aa01f219e988060fc419f495d07f27e0cdf1a2cccc065971da922c76f7ffb",
+  "cisco-talos.asc": "5bfca75f112f04b89cd992f5f925018e8dfc28e0e7f6e33f6a4c33ed9e29d911",
+  "cisco-talos.gpg": "8caffabffbc85f12e145c9bb69b704369d7731c98d751ac123edc130c00d81b5",
+  "clamav-1.4.7.linux.x86_64.deb": "3bbb8ac72e9f9238d51ec6d52d8c34ab78967061ce6d15908fcbe4c4fb2bea3a",
+  "clamav-1.4.7.linux.x86_64.deb.sig": "b3c2d0c48bc9561cfef144c89f756cf80fdcf824a1f1f630f4c94e934de627bc",
+  "clamav-1.4.7.tar.gz": "3f93bf28b193677d09427a19602bf07af30629edbce93fd7f92b92a64e75c027",
+  "clamav-1.4.7.tar.gz.sig": "645f3cd9974fcba889f8593dfc34ef52ec44790e4e69eea29ed985dad6a3e3fe",
+  "daily.cvd": "75718babef3ebdd2f7f31c4ac03a59a0e412147a4f6da26fd566d9fe1d72564a",
+  "main.cvd": "0b2182d229f46981ec8f535382222f7c9dfdd656b250ad47988b910a8d302365"
+}

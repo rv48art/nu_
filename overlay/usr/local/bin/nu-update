@@ -1,0 +1,10 @@
+#!/bin/bash
+set -euo pipefail
+export PATH=/usr/local/sbin:/usr/sbin:/usr/local/bin:/usr/bin:/bin
+if [ -e /run/live/medium/live/filesystem.squashfs ]; then
+    echo 'This is a live session. Install nu_ OS to keep your updates.'
+    exit 0
+fi
+sudo /usr/bin/apt-get -o APT::Update::Error-Mode=any update
+sudo /usr/bin/apt-get upgrade
+if test -f /run/reboot-required; then echo 'Restart when ready to finish updating.'; fi

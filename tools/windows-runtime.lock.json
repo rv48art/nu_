@@ -1,0 +1,2618 @@
+{
+  "files": {
+    "SDL2.dll": "7fa24ddb2eb8a5a456456b503e0615618074a5f644baff489590e8a9e48eec38",
+    "SDL2_image.dll": "8ac32fcc1115aa897ff8200c30bf5f9bbca518e498fa6b06af78b50008f71c51",
+    "SDL3.dll": "14999b0289da085915de5f3932cee1970d239440a9bf76b665feea75d8772258",
+    "libLLVM-23.dll": "eddb2e816b6084342cb564dcd7364b96ea8728ce7fba781a6db87690a6a9dd92",
+    "libLerc.dll": "38c23821711894afa4fa25e83b5000dbac0c486a41c1fe1e22da3d314b16a1d4",
+    "libSPIRV-Tools.dll": "812f5deedb6255fa275b87ceef1da2a9c2ccbae0e7a02a4db46a8c93f7b8a69a",
+    "libSvtAv1Enc-4.dll": "47cce3ebe92893cd5ea12f478d1aff6d250119b26a7a7c13648c25714544b4a0",
+    "libaom.dll": "9b2bf9122f924b9ad7f9c2be31133758331fd7a7fd33261a63a6d620b31f1883",
+    "libatk-1.0-0.dll": "c6eabaa9b926a5cf0ff6ebba68546cff6689d2385ead86545bf0cf72704f8d56",
+    "libavif-16.dll": "73275b8df832b25a9fc8e12ff3b6a57e86f0f971d3090098a3762ec396d102cd",
+    "libbrotlicommon.dll": "6b8455686657435bdc1f254f90fe3b9bb49b89063cb91948e06482f989ed17a7",
+    "libbrotlidec.dll": "ae012261a83bb52fc12fc661ac40f5daf87929e28267fe906228ce8bec1b9174",
+    "libbrotlienc.dll": "254144311d3ce702d5341d9c21211fd9ed156fb39028be856e48ebbaeab015fc",
+    "libbz2-1.dll": "1790bf6473c9d48db14c1f0ee8124142327556d281299ea2a72ee361118ee01a",
+    "libcacard-0.dll": "8242cd2f9956442ef67e07dc6f505ec4721cff8ecef25a1ae9568589ce4536f8",
+    "libcairo-2.dll": "be391428fd305983f888becae10ebab9d8009637e7805383e822740043e95849",
+    "libcairo-gobject-2.dll": "060e586a23bc07d81cf9c9c2a3927dc2d61168fcc89b13601e98afdffffbfeb6",
+    "libcapstone.dll": "0d99d83bc8e163f3c3e523529c5fc8e7b557d1fe96ee31ae93061b94b8c7acaf",
+    "libcrypto-4-x64.dll": "650a87d86fd91240dcb6582837a7c3751ee1500fd101e38fa722547364071f6c",
+    "libcurl-4.dll": "84d346645dbef6da46857bacbafe2ebe0bf1c45f1711cf0712e40593e3692280",
+    "libdatrie-1.dll": "40aee3ae9a62a77454dfe8419fe21b54c54d969e0471c9e817b65d4502a9949f",
+    "libdav1d-7.dll": "4f58c005ecc51dd689fca1670ed7fbcc090abc6c424babc30ca3a186e699b960",
+    "libdb-6.2.dll": "1d718f2e454bf4b051bd4a3c378b13742f2b5a0e596b50d835ff13539e823c17",
+    "libdeflate.dll": "b6b66b02993dcf887fdfaed71e04281247f6fea9664d7bbe646e79f3c784b1ac",
+    "libepoxy-0.dll": "dc4055b53d0d6507740e9f3be18c9f2b1318faa531b9b2913eef3c5332fffedc",
+    "libexpat-1.dll": "97819cb50d47da017db6eae9b91587ad0a8faedb261d0aaa6863bf7dceee1db5",
+    "libfdt-1.dll": "eeba742c398648f4d4813126d0a1c46ec32c43e3872533671ea4eb9515aa6f1c",
+    "libffi-8.dll": "cc8050cde71033bfd04709ed58721da296dfbfd8986ae1f9a0d8af3aa315c661",
+    "libfontconfig-1.dll": "d3c21c68a989e738e23516c3460f73db7c21e03c9a3a022457a0c49db1b2ea7d",
+    "libfreetype-6.dll": "19604dde573cbb8a13053fc231eee99b91cd972e0e9a3e1465f44ad6985e83ee",
+    "libfribidi-0.dll": "4c775e98b38991c93affaf71f088306b37fd2c0d94ff8a90c4906db4669746c9",
+    "libgallium_wgl.dll": "cde501cb2bd3de347951ea160a9cd352b28b6b01aa7e3fe4c48b7bb2ef032b89",
+    "libgcc_s_seh-1.dll": "44f6318f96eb2aaf6e90400bb1178ab6d55b01ae2cf24846d6b30d96e87e89dd",
+    "libgdk-3-0.dll": "867de3778673beed6aa5ecaed274c8dbb31eda2cc3f72c814d42e994ac655100",
+    "libgdk_pixbuf-2.0-0.dll": "0f51ba434b2080ab14ce5d6b0b890620be3716fa15460d519bf641ca8441dcd0",
+    "libgio-2.0-0.dll": "b173be12043c92a6df002b5471113ca33f7aa6bc3e3f0df89b469b7b5e39d1bc",
+    "libglib-2.0-0.dll": "9a085f591e979e1bf4d033db434d8b182a3bd392c519f1daa0971f8928e051cd",
+    "libgmodule-2.0-0.dll": "ca41ce0bd2dd2aa5fa3004ecd072bfb070f17cf399156bbec4e2aa53656c6660",
+    "libgmp-10.dll": "657e6dabb425b8a745a4b820c8408c7bc1ef0fc0251b3271d6927c9c36e27897",
+    "libgnutls-30.dll": "907512c0bca3870ad696a9c55524f7bb9aeee38046a922fd782d3ef5cd2fd243",
+    "libgobject-2.0-0.dll": "17fc35eff28918a41e69d1fa7387595e2a29fe9a25ad971785c0a960ddfbdb27",
+    "libgraphite2.dll": "93953e4744bcfce9a7bc439b956544bc213095cb1349c3602a58370f32b25c18",
+    "libgstapp-1.0-0.dll": "1eca5ebb6f9641c56f98d048897146748e62ac66a1c476076b34bd2e05a22289",
+    "libgstbase-1.0-0.dll": "da2825dd2877c2b31867158590a7a4cac3a352be84778216d84f0aa46889d50f",
+    "libgstreamer-1.0-0.dll": "b1bb1330f754bbd59d071929bf004055e76d2d21f7636f9f1aed44157cca55b8",
+    "libgtk-3-0.dll": "c5df1e6dcb722602938510a03a6a13af3be46c651ca4c52ff97c92c777593844",
+    "libharfbuzz-0.dll": "b0957f7ea5054bfe026b4b6fea7127c77c6d6222abee6fd2f7d51cfee6bfeb9c",
+    "libhogweed-7.dll": "b48e33181b78d715ba310581f4c72376c959854638bf635e1703e5fc1b783498",
+    "libhwy.dll": "9ba0ac7bad82c4c88e9bb8d6ca8c6a83877adc1f71cc48590c65b8d26108a41c",
+    "libiconv-2.dll": "9824e9f78e76ad513e5ba0d697c60de2fb24a21c20922bc2f918c86998a08cab",
+    "libidn2-0.dll": "1103631c9f063083407d05d6baeacd564c774f6803ba54421ee53dfb3e25c1b9",
+    "libintl-8.dll": "0e5a178731e6be6d115442a6ade3df7f03265cd1fc4338f8b6f86a8001cbf582",
+    "libjack64.dll": "3dd3d4030cd1f7fb5fb075a4afe1a59db54eda1961bf5eefc5e08abbf99b73f0",
+    "libjbig-0.dll": "d0702c79ed9339846de2020e5923d761f37df91bdc6b927c33601463ab13f930",
+    "libjpeg-8.dll": "145477b54db87abb511ab0c6793c607c3e1671e012efd4f4257b8f451f7817cd",
+    "libjxl.dll": "660b185250366602e4fec1cdff06255f531024828ee9f803d54f5fac9398ff47",
+    "libjxl_cms.dll": "e9f89bef2a785ff168acb3ecc851fc177b08d8902a22bb5ce7eff293729e1e07",
+    "liblcms2-2.dll": "54ce5a43219a39a52eafd10f40180f75b659dda59c40204795d9be13350055a2",
+    "liblz4.dll": "442ffdf3924a0b0cd1f61531879d6ae22d13aa117db3fb836c8a3f585b48e553",
+    "liblzma-5.dll": "90c5bf14d5d4effd1539807758553e0cf6cb843ef496f067dba05a216fc9980d",
+    "liblzo2-2.dll": "9262476001bb015edb6eacaabfd84592ac5b1080a83acbb4c8e626445b37d136",
+    "libncursesw6.dll": "e7d6942ebb3f2ca60050ee6bcaf361b2ef2516de308589ee2c49d81df9b83a47",
+    "libnettle-9.dll": "9b9f8bffca94d3cca7d1afb77d9deb0fa34427eaa05f1832037f46bc9e3dc134",
+    "libnfs-16.dll": "fbecc4edfe6ae9631022ddbd6794363c594f06e9774885111b9596f8de2b790a",
+    "libnghttp2-14.dll": "5e5460b1f9dd489566a747f7fb72bcc7862608213e1cc401e02a9ee0f1866da1",
+    "libnghttp3-9.dll": "30ed479b0ae35b56bd79c816e2b9010f2d0a9f84c96b0a210d44e188e9222f1e",
+    "libngtcp2-16.dll": "099bdd982e4c6ec0fc04dd00ebaa9fb8bc090cc5521175cceb7c66ea5b5b4aea",
+    "libngtcp2_crypto_ossl-0.dll": "9ce610fc3d42e4d82e8242a71feace273f5e305fb551d2f6d6b09861362ebec9",
+    "libnspr4.dll": "6ed9004869b84ab0aa77fc59dba43dae9cde4ddcf343bec38e19f082e04d1ccb",
+    "libopus-0.dll": "e747edad6bf02cf5cdcce417b95be3b7ba108f93df1b024778be5d73fa6dae39",
+    "liborc-0.4-0.dll": "c61ef2525f47cdddd0c4191cabe08287afaf3f32b1275587aed6c65783561a5d",
+    "libp11-kit-0.dll": "55b2acce88372d68d00e95bde8c6155ec7aac55b4e4a401de38100902666f5c6",
+    "libpango-1.0-0.dll": "4923540155c3dd85b32f8f635a2f30d02474e6f73ab6b761ae5ee5f8cc741ea5",
+    "libpangocairo-1.0-0.dll": "0742e894085c2a5861ce04ab21bd55d9ba5d52deab0a400400f243bfc2a7fb04",
+    "libpangoft2-1.0-0.dll": "6caf2551982be2899a1884529c1bc7215f1c6232096f282fe362fbb4c08e8266",
+    "libpangowin32-1.0-0.dll": "95d797946a33f847649499627d17a4fe728a1300b4ab8714571ed5be573500e5",
+    "libpcre2-8-0.dll": "941418215175856c45d835207d5b87615a0b6ba1c356b521b4a25eb7b92c67a4",
+    "libpixman-1-0.dll": "12e693d94829f013e0bd7c042b30998b20e91ece7b6f4d5f075ddbb58b373c92",
+    "libplc4.dll": "add28ee2a31d9496e1c675daf10215733e3328a199d53e11dce2ff34967001fe",
+    "libplds4.dll": "467ac5bca5ac5970b2fe647944dd94f5e7171bd888f1136d4f8811bc0046e895",
+    "libpng16-16.dll": "28db7a8c6fcc579ce621729d27f1952324cd3a2b4e24da121611bb586346e732",
+    "libpsl-5.dll": "a0297f1b40ea42cf3601e1132592f170ef55a4c810378b7289b9e51d22ce8de6",
+    "librav1e.dll": "bc549e2178589f371469d1bd23544859ff118e48218eae2bfca7126654988779",
+    "libsasl2-3.dll": "5105faedb7826ecbfe61d0857d8626039dd7216723b2690bb2ae57f502b191ab",
+    "libsharpyuv-0.dll": "d29380c7056383f3e7a80bf9e150f0b8c425c1cf2568d1336e88979ddc2307af",
+    "libslirp-0.dll": "09f488402da19e1a08f1adb7c5d7743bf60e61d0ba96e2cec93c1d0312e33b19",
+    "libsnappy.dll": "9de2700ed48900c9f7a26fd35d5be6162aaea28d29391972dd1bcc0dc8e0512c",
+    "libspice-server-1.dll": "c45e20a417b6387098e36d189071ee8bcbb04653f782f9f3a9debf63e854d222",
+    "libssh.dll": "d3c50d4779bdb4d9aafce8f72ee4d15797a9fcd43ab35523513ab87c2720966b",
+    "libssh2-1.dll": "8830effd69f3e758ab992e7139495454e44a70720144578acc7f0e16020bec5b",
+    "libssl-4-x64.dll": "1af1aa851e3cce8a2358b7aee5254992025deb76ae3f2f935241e3903878d65d",
+    "libstdc++-6.dll": "098e4964e3c8179847f7a1c313d2e8020ca12df3f1d18878a417a8f54d41505a",
+    "libsystre-0.dll": "f933efd15c898dd2040e21f15801e3c7dc186f5b2cee353c9747afc9e5b54000",
+    "libtasn1-6.dll": "d32d726c2a2068f5f9a9111da399163b288b1e50b5e3cf1a1b26bb02070d97b5",
+    "libthai-0.dll": "d8d8b87e9089a811e088f6a01da57c19ed54d2b6613bb85697f1958473f63666",
+    "libtiff-6.dll": "d047260c3d456f84a2f9cd801d3b57bee0357cade32724caf16006c64c5fe8ff",
+    "libtre-5.dll": "1014afb8649e6eba839748cc0ad5dc542249df831ee483f7a93e465e223f7bae",
+    "libunistring-5.dll": "dfa746de2174d9471be54dd64c8ac478f981abf434d3c95c0e6b500ef78e63e7",
+    "libusb-1.0.dll": "bc18f430b2639c2f63961a51724adb910ac8ed4a045ad2dcfd504e67ea52c460",
+    "libusbredirparser-1.dll": "9f5239f5e32a735f1b3ba9cc3307cd827cb29534a27e8a54c6c3b958f6f7aca3",
+    "libvirglrenderer-1.dll": "92d4266b479b4eaf91b518d01533d49efe1bee8c00bc515d16b7e34e406c7322",
+    "libwebp-7.dll": "8dfe40c4e0abc90ddf18f080898987e01253d099b2b2d6daf7db521e55c00446",
+    "libwebpdemux-2.dll": "d9ac8b88387cea7ac943c38c7610314d7a41e7d6d86a8a22582ff8b8a6b99c72",
+    "libwinpthread-1.dll": "8aea76a1541fa76faf73b2c44eeb718dacd988d05c5c6970761a5c4ef94b776c",
+    "libxml2-16.dll": "2c971559c9bedb5459b35043de25886c9b36fc07536b6d84dfb84d938c46d5a4",
+    "libyuv.dll": "ecba917cb08e6208bb9c28156f0f5106d5cb2aa91801c5bd868c242c41625ebd",
+    "libz-1.dll": "95cff90b9096e42749ba2b3394aa33d7d8ad49e02f467b8c4e741c6406bb291d",
+    "libzstd.dll": "c9385b280b42360556b7f343be97615f02ab247a13131fbc5010940da1ed5f42",
+    "nss3.dll": "f6bb6b57b01c352769b9a5b7503f7f69d0c01f12851cd4671a5cbaea7facf6c4",
+    "nssutil3.dll": "d6edaded4339b07864d2fc663d0ff31d4fa9c4a2e7db9f1e5947d6b9fd5751e6",
+    "opengl32.dll": "7651689d1d853f4961f8340d821230a5a6dd9db02217cae6847d18b2809bde10",
+    "qemu-img.exe": "b103d2168160bb9acedb681d8ff958628f28d4f803b2a9a133c1228ae41f6774",
+    "qemu-system-x86_64.exe": "35b741d707d4b2ab7a1d8323491d2980fec3eef36addb693f7000f6edc50463c",
+    "share/bios-256k.bin": "ae6f6aa973aaccc143f57aa960fb035fd9de4daee4ad0cd713322f8c259e7650",
+    "share/bios-microvm.bin": "d226177d125aaf1b91e507738f4e9a0ade9474169b211751f78be08008cb394c",
+    "share/bios.bin": "3dfd946d0c03ab0e022f84f10c3eb5f1dd507761f73e7d8067511ba35a10f776",
+    "share/efi-e1000.rom": "f37222fcdf0481bfbaf7a16d9aaf740aeb41d3d24c187801eb6e9a628cec0fc8",
+    "share/efi-e1000e.rom": "102c20348be2d0ebe45a77b076b31848182c2f7b4364775b6bc2ece6e97b4024",
+    "share/efi-eepro100.rom": "2b5b55ba8afae7b5ef7116606babf60e6ceaa531c345d54542857cc3fbe3912e",
+    "share/efi-ne2k_pci.rom": "9925e0a34547118110479d8fc4e01092a0a73e0a236416e9ff862655b46751f7",
+    "share/efi-pcnet.rom": "71c494fde94efa9871cf43868d7e3c8f4190e406d47a5102a2a21b36ded8a162",
+    "share/efi-rtl8139.rom": "4cdd69a7f5c6ce7aec3a3f20a034dc80e1d22aa37a739c364378952d997a32c7",
+    "share/efi-virtio.rom": "26be36901db7f8181c306cc62bd74891d8646528965a78e40cceadba5dd7c8e7",
+    "share/efi-vmxnet3.rom": "33e833123ad9831df94b2d623a17f91e4c779e3cb799baa97058f5972676a32a",
+    "share/keymaps/ar": "059ab719df4296edb800d399501e3823e1e6f470cc06a3a4564f4bb2dbd5c1fc",
+    "share/keymaps/bepo": "01ccdb7e2d0b20f517e03d39cc70802ad83dfc1ed2e5d50ff9b4a4f77e37a9f8",
+    "share/keymaps/cz": "3664b3f13e6cfff0e6d05f12000aa6610eff04f570707261ec35ca830ded6c36",
+    "share/keymaps/da": "95ef0c168f0b25e936a7ff944da820a43af8028b515cc6709724f457e105c187",
+    "share/keymaps/de": "cda7dc9656f007ca3e88e5bac50f20c7f61f934bcec2e87c6d61859e632ddb98",
+    "share/keymaps/de-ch": "3260cb64fdcdf48e2b53c5d0573dc2a9410d7d3aae227ed42dda945f9ab74e06",
+    "share/keymaps/en-gb": "e14229b7f9165bf226bf4de968fd5f6a504014a2179de08c2b2184cefe68174e",
+    "share/keymaps/en-us": "52cf4c523e686078699ed58761c7e1443080305237a5f67a3716832570c5c8e5",
+    "share/keymaps/es": "d9b1da8193232882705bd4a312c0923b6d91268f1e1a8eed2afbd7fc37681c06",
+    "share/keymaps/et": "95af1e25132185e3cb271d491086ccf09cb667033afb718f1a11e974e80a838f",
+    "share/keymaps/fi": "4c5cd5359c18635187d7af9570088a7bbd21f96d961aedbc4c9fb1e5df099281",
+    "share/keymaps/fo": "3750b8090caea3cf6c827b97f5ecc2d1172c33d960141c50f96e61c53f682ccf",
+    "share/keymaps/fr": "60d9baa3565b7727b4178704100bffb02cbd5b527a9dcc9f9ca76d76767b166e",
+    "share/keymaps/fr-be": "522b5e758375e3d796fba096a46077766bd44548c8c61a4abe946e3116c1ad97",
+    "share/keymaps/fr-ca": "9ee3fc13beec6e74f40fb6d150d7fe3b0afe4557fdf0769601e662a122a88cc0",
+    "share/keymaps/fr-ch": "7b2ad2929f3b7b4f5d60176bd7e1852f91efbcfe2700e8df9bc9b891609a7170",
+    "share/keymaps/hr": "e8391ed09015ce8459a98e3470daddd3a6d95c4c7e93b750098f5a321fd57482",
+    "share/keymaps/hu": "763a938ed2fdd224b9cb8ad606d02aabc93a0e3fb7a5e5e9caafa0ec8c05d422",
+    "share/keymaps/is": "6eb4e5bd93ca2f7a2059a31fd014444108eb684ecd97902da2492b0a0f6e3cdc",
+    "share/keymaps/it": "12d090cdcb6af0e95a0c0330b8b7f0ac0446ab8cf7140b4f8c6c797c08e9c219",
+    "share/keymaps/ja": "a4561aefcc2fd2f4ba01604001c9c0dc67469514ea0a665063b72e79d5d9c687",
+    "share/keymaps/lt": "0bfc98e913451c0b9082d0317deffa03c6f0c53a1422cb4f4c1ef64dc3939d2f",
+    "share/keymaps/lv": "be4f1e28325ae2ea927bd51e31863a327e64c0a938725fd02c2a7260660bdf77",
+    "share/keymaps/mk": "71068ffe163ce6684b35f423e897e00c97debe0c3df555c43d26b46a79ca68e7",
+    "share/keymaps/nl": "70cb1b41f184d61520867e639e6b69cddea4b0e2458c5502c7c40512301876c7",
+    "share/keymaps/no": "95b3fe5258264b827ba01acc7a774bd9edbaec52c54e582a0737c33087a92514",
+    "share/keymaps/pl": "5f3da802f81f385c58179272e48c4f8680dfdfe55383c504a6d84b3b7a8aadfb",
+    "share/keymaps/pt": "29161e1b8b61b761c3f3bff237ca73ce4ee3316a99090890b32469824b5eed8a",
+    "share/keymaps/pt-br": "fbb9491c0bfc4253cced9d8a20965aca98d0249c4626fe6e7d31358b24e34e8d",
+    "share/keymaps/ru": "afa015a736cd935fc38a0df62fd6ab2f3c64b44c48b3e6d95969cbbfcdc43e91",
+    "share/keymaps/sl": "bea8fe8ac0ca281038ac0e1788c39f090507ff0646bd4f57cc18f6873b030147",
+    "share/keymaps/sv": "97731fbe91f254d81c005ffc232180a8dd7baeb6d699f0f0fc15e341672f96b3",
+    "share/keymaps/th": "6dd9562a2b10c81f658ad96075fd87832777e87357620e89c7d070e4097fbbb9",
+    "share/keymaps/tr": "f59f8cc154f0dc8b45166b524b9c1e649ba027e39381aac286663ad2227ddce8",
+    "share/kvmvapic.bin": "cdf057a71b07e3b52b19cbe210bdefa59250d01a9810b960f7fe1f98eed95a27",
+    "share/licenses/SDL2_image/LICENSE.txt": "7826eca0a0f7e591f38dd844e207a200aac81a59b20d8a30c3af8c6282af13e6",
+    "share/licenses/SDL3/LICENSE.txt": "1c040b8271b37e5076359f8fd54240e371114112924d2df81ef87c7d6a1dfdfd",
+    "share/licenses/aom/LICENSE": "4764a286d8b2faeaf42f4418e7d7a28d58fc8fd4d00a3d0a7f44b0a4099de7f2",
+    "share/licenses/aom/PATENTS": "661fb8e504744e95587b556b94a58343448300606a41bea8c7a9b97125696e61",
+    "share/licenses/at-spi2-core/COPYING": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+    "share/licenses/brotli/LICENSE": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94",
+    "share/licenses/bzip2/LICENSE": "c6dbbf828498be844a89eaa3b84adbab3199e342eb5cb2ed2f0d4ba7ec0f38a3",
+    "share/licenses/cairo/COPYING": "67228a9f7c5f9b67c58f556f1be178f62da4d9e2e6285318d8c74d567255abdf",
+    "share/licenses/cairo/COPYING-LGPL-2.1": "9e9e8608c4cdda51a78cc3a385f4ec9a2e4c96d5ecad74ac8bca5fca3e563b7d",
+    "share/licenses/cairo/COPYING-MPL-1.1": "53692a2ed6c6a2c6ec9b32dd0b820dfae91e0a1fcdf625ca9ed0bdf8705fcc4f",
+    "share/licenses/capstone/LICENSE.TXT": "65e9ed46a59976eda8f5bd1ea79a680dea38dd299c760bc9a8d87a764ef5029b",
+    "share/licenses/curl/COPYING": "82f2f4427d6545ee5aaac4f0b80428da6cc8ba41c2cf5da3a03680ec327b9681",
+    "share/licenses/cyrus-sasl/COPYING": "9d6e5d1632140a6c135b251260953650d17d87cd1124f87aaf72192aa4580d4b",
+    "share/licenses/dav1d/COPYING": "dd92c3c2247c5651606fc23a5e2d6a1ebc5ace9a3e49cbde0e12f05ad1cb1ee5",
+    "share/licenses/dav1d/PATENTS": "335eca574598bf4ca181b12f708d6669e5a5e78c8e1513e5b35fa1f03901484b",
+    "share/licenses/db/LICENSE": "733de00e355f9a86635c663543fd4091cf30dda3d9b8960edebdc5f5431486ad",
+    "share/licenses/dtc/GPL": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "share/licenses/expat/COPYING": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87",
+    "share/licenses/fontconfig/COPYING": "51a51aa9823704fd90bccc616cdd17ebabb5b2b3e9cbde886ca02c7002288067",
+    "share/licenses/freetype/FTL.TXT": "5a5ee54c5001bbad1cdc1a57cc3dd4c42199b2da09d39c7ee41fab002d02967f",
+    "share/licenses/freetype/GPLv2.TXT": "c4120c6752c910c299e3bd9cb3a46ff262c268303ca2069b61f92f10a5656c18",
+    "share/licenses/fribidi/COPYING": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+    "share/licenses/gdk-pixbuf2/COPYING": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+    "share/licenses/gettext-runtime/COPYING": "7ef2cdfe58e0c0460657b6598b49af29d4e03c1e41cbaf0e1da1eb8ad74b95d0",
+    "share/licenses/gettext-runtime/intl/COPYING.LIB": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+    "share/licenses/gettext-runtime/libasprintf/COPYING": "03133addae5b99a6148c538300e6d97074453089be1423b741bd081f18e2b298",
+    "share/licenses/gettext-runtime/libasprintf/COPYING.LIB": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+    "share/licenses/glib2/COPYING": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb",
+    "share/licenses/graphite2/COPYING": "2c272829ff23f182c8bf7ea12fedea69b0ae148663123ed5240c117cb129c9c1",
+    "share/licenses/graphite2/LICENSE": "cab46cd45adbfea4b1d0f14b033c70062c73074fa0b56532c2f351576ddf455e",
+    "share/licenses/gtk3/COPYING": "b7993225104d90ddd8024fd838faf300bea5e83d91203eab98e29512acebd69c",
+    "share/licenses/harfbuzz/COPYING": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64",
+    "share/licenses/highway/LICENSE": "e340270d4f64384569a91d546acb5b094d69ce47f0c015db77abb74dc6f815af",
+    "share/licenses/jack2/COPYING": "d8c320ffc0030d1b096ae4732b50d2b811cf95e9a9b7377c1127b2563e0a0388",
+    "share/licenses/jbigkit/COPYING": "91df39d1816bfb17a4dda2d3d2c83b1f6f2d38d53e53e41e8f97ad5ac46a0cad",
+    "share/licenses/lcms2/LICENSE": "6dbd60437f8ef91d8de1f08ad75882547fd4931bfcc3566a0735f28db1484d31",
+    "share/licenses/lcms2/LICENSE-fast_float": "c53a65c2fd561c87eaabf1072ef5dcab8653042bc15308465f52413585eb6271",
+    "share/licenses/lerc/LICENSE": "77a8b761727c75e2167b15bfdf61b2c0bcf8792271228bebe80779106ad00671",
+    "share/licenses/libavif/LICENSE": "165abf92cc04b39e80d29cadea7a6a7e8fddf59407d4ad2616507a7ebe8216f9",
+    "share/licenses/libcacard/COPYING": "48ffe9fc7f1d5462dbd19340bc4dd1d8a9e37c61ed535813e614cbe4a5f0d4df",
+    "share/licenses/libdatrie/COPYING": "a9bdde5616ecdd1e980b44f360600ee8783b1f99b8cc83a2beb163a0a390e861",
+    "share/licenses/libdeflate/COPYING": "4ad69099cb4374836fd27583d9991e2838cd86b6e4666ab26b2d32582c91e73a",
+    "share/licenses/libepoxy/COPYING": "8d5144666f9c4df9bbd69b8900086d5979259152a1060421cdcc0fb9061a1c12",
+    "share/licenses/libffi/LICENSE": "17b64dc60f3b6897a60f971e288b973f655c2edcdf08b25f3c3dd5549857881c",
+    "share/licenses/libgcc/COPYING.RUNTIME": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+    "share/licenses/libgcc/COPYING3": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "share/licenses/libiconv/COPYING": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "share/licenses/libiconv/COPYING.LIB": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+    "share/licenses/libiconv/README": "ff0400ffb0c3dace1a64012f4125f292a3fef58c5b8486c7f9ba0c01a0637f3c",
+    "share/licenses/libiconv/libcharset/COPYING.LIB": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+    "share/licenses/libjpeg-turbo/LICENSE.md": "ba6bceebcba0fdd35488477c2cca8c4632ce82c74dbfbc87d886ce6fc4433579",
+    "share/licenses/libjpeg-turbo/README.ijg": "357a81da5557c265bee5306722ca22836ce79b1e0a6486c58023873fa6ce7233",
+    "share/licenses/libjpeg-turbo/README.md": "e1e42b12d37ab9b55ac574fd418018817478e6ab86a8133bc6d4c8db3c5bb6e2",
+    "share/licenses/libjpeg-turbo/simd/jsimdext.inc": "68c5d236785edf75344cebe8b9bec36568bd35c96eb72cc67ffecd66c17dbd74",
+    "share/licenses/libjxl/LICENSE": "8405932022a556380c2d8c272eff154a923feb197233f348ce5f7334fb0a5ede",
+    "share/licenses/libnfs/COPYING": "edd960c0142b8ada98b43b6396b78f4e557b0bc70ac601a51e397ad04070e2c5",
+    "share/licenses/libnfs/LICENCE-BSD.txt": "d9406ced95457941032aa11d04623b8ab71f2827a3395ebef137aec475be35b1",
+    "share/licenses/libnfs/LICENCE-GPL-3.txt": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "share/licenses/libnfs/LICENCE-LGPL-2.1.txt": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+    "share/licenses/libpng/LICENSE": "bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526",
+    "share/licenses/libpsl/COPYING": "e7c9f0d8498d28a360a7e8293ea70fd7bd952955b636938322c13d60a03b5a45",
+    "share/licenses/libslirp/COPYRIGHT": "5e81ad3841c9073bee91f65c8c74fdc4b67d1f6742cd35fbd22039bb1e920818",
+    "share/licenses/libssh2/COPYING": "f7f9633cf9ff2f1333f3d7ce46973a8716a4d2a2815ad56f30d437d5fea7bafe",
+    "share/licenses/libstdc++/COPYING.RUNTIME": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+    "share/licenses/libstdc++/COPYING3": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "share/licenses/libsystre/LICENSE": "3200024286eb0a33c22da3a31c470df07c7b8cfbead2b9528195d67d107264ec",
+    "share/licenses/libtasn1/COPYING": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "share/licenses/libtasn1/COPYING.LESSERv2": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+    "share/licenses/libthai/COPYING": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+    "share/licenses/libtiff/LICENSE.md": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade",
+    "share/licenses/libtre/LICENSE": "6a50ab50d856b30c965cf2dd899e577ec108c938242fd3a2e7a7a25eed996200",
+    "share/licenses/libunistring/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "share/licenses/libunistring/LICENSE.LIB": "a853c2ffec17057872340eee242ae4d96cbf2b520ae27d903e1b2fef1a5f9d1c",
+    "share/licenses/libusb/COPYING": "5df07007198989c622f5d41de8d703e7bef3d0e79d62e24332ee739a452af62a",
+    "share/licenses/libwebp/COPYING": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+    "share/licenses/libwinpthread/COPYING": "63263614cdd29f2f93cba85e992f041b31f9fc7b4033692f31269489a8a1b177",
+    "share/licenses/libxml2/COPYING": "5d4873884a890122a4b9b20ad56ac6f7da1d796a5bfcf04a427970ac96217626",
+    "share/licenses/libyuv/LICENSE": "2b2cc1180c7e6988328ad2033b04b80117419db9c4c584918bbb3cfec7e9364f",
+    "share/licenses/llvm-libs/LICENSE": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee",
+    "share/licenses/lz4/LICENSE": "4bc9c403f6b679cc076dee210e0e21c27b4e8f6d3fb43d85364c76657bfaaac5",
+    "share/licenses/lzo2/LICENSE": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "share/licenses/mesa/Apache-2.0": "7e4d3fba250d15e9e0afa380d4b611828fa2560cc8fdebe95bcf2f01a487de12",
+    "share/licenses/mesa/BSL-1.0": "9b9fea7520a816107fcac2598b7c0155222f16bc430e989706b22f4367f1df7d",
+    "share/licenses/mesa/GPL-1.0-or-later": "8ff76f1528e6e4e9400c0f6b1f2d19d4979aaac3bcc44bb707a55389132825c4",
+    "share/licenses/mesa/GPL-2.0-only": "6667ad4063569cd53b13500550d93fcd3dc11bcf82c5514296af013a0b720ba5",
+    "share/licenses/mesa/MIT": "323c587d0ccf10e376f8bf9a7f31fb4ca6078105194b42e0b1e0ee2bc9bde71f",
+    "share/licenses/mesa/SGI-B-2.0": "686bf035a1fd22076416fd3b90370ac67771e884bf57f55693d51f8ce7c710a7",
+    "share/licenses/mesa/exceptions/Linux-Syscall-Note": "9b4084655174654608fd037e9ddb4feeadfada01cd042e9c17b05aa7105b2b9f",
+    "share/licenses/ncurses/LICENSE": "708999f95527e1ffa670c6fce288c6c600cb477dd04afcc1171422b3dd4ee226",
+    "share/licenses/nghttp2/COPYING": "6b94f3abc1aabd0c72a7c7d92a77f79dda7c8a0cb3df839a97890b4116a2de2a",
+    "share/licenses/nghttp3/COPYING": "58cc3fc8c6d6cb2485ab35eb5918e849b5bf1e56522974e106d7a39a88d61dcd",
+    "share/licenses/ngtcp2/COPYING": "542dd526d2ea23565f0571cc68df6f05ed11248a90ff0f32de19d8ba589db513",
+    "share/licenses/nspr/LICENSE": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+    "share/licenses/nss/COPYING": "a20c1a32d1f8102432360b42e932869f7c11c7cdbacf9cac554c422132af47f4",
+    "share/licenses/openssl/LICENSE": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+    "share/licenses/opus/COPYING": "01e1167d54a096d123cf6dfbbeb19587278845c6481d2d66d545669846079551",
+    "share/licenses/orc/COPYING": "4f5dabb1b44bb6fc5cd53820b1f103147ad61b395a57903991325bd1b85d97bf",
+    "share/licenses/pango/COPYING": "d245807f90032872d1438d741ed21e2490e1175dc8aa3afa5ddb6c8e529b58e5",
+    "share/licenses/pcre2/LICENSE.md": "197d8a73ffee0d6b09adba2f9c677b5f5aede24edf89258a68e48248d010d811",
+    "share/licenses/pixman/COPYING": "fac9270f0987b96ff4533fca3548c633e02083cbba4a0172a3b149b2e4019793",
+    "share/licenses/qemu/COPYING": "dd3ce02338c3a48abb6ba59b48809f7108a8bd242cb0cc8be90daafa30707c28",
+    "share/licenses/qemu/COPYING.LIB": "31c90ce76b6f5aab90a205851e71d5c27e31c0aa3d7017a4383b98a6fe3f1faa",
+    "share/licenses/qemu/LICENSE": "139c64b7a9ae62858ff969aae622ecfcf4f1519655bd92d2e70a1a2fb615690e",
+    "share/licenses/qemu/docs/about/license.rst": "d9e2fd8771304b76da906b53614454e3ddf0c9557d37eac3c58f440d8f06e035",
+    "share/licenses/qemu/edk2-licenses.txt": "1ddeaed2e7d2e9ecb960bdfc1b8ee45387aff70d056d985d145949af3951657c",
+    "share/licenses/qemu/hexagon-hypervisor-license.txt": "44c38c8e8170268d5c1469c359f46b0a4e11a53f7d68b5a561030c9044b1bb0d",
+    "share/licenses/qemu/linux-headers/COPYING": "fb5a425bd3b3cd6071a3a9aff9909a859e7c1158d54d32e07658398cd67eb6a0",
+    "share/licenses/qemu/linux-headers/LICENSES/exceptions/Linux-syscall-note": "8e378ab93586eb55135d3bc119cce787f7324f48394777d00c34fa3d0be3303f",
+    "share/licenses/qemu/linux-headers/LICENSES/preferred/BSD-2-Clause": "6313108c23efffa36948f8b2cff1560a5935373b527b0e1a837cc77e6ed1bacd",
+    "share/licenses/qemu/linux-headers/LICENSES/preferred/BSD-3-Clause": "7a83b1aeb460458db9a4bd521d7f237c45b1650f6e60ea5ffc71e49472454de3",
+    "share/licenses/qemu/linux-headers/LICENSES/preferred/GPL-2.0": "8780e78a1a737e127f25a65f6d95269bffd36158dc261114de7859b490bfc5aa",
+    "share/licenses/qemu/pc-bios/edk2-licenses.txt": "1ddeaed2e7d2e9ecb960bdfc1b8ee45387aff70d056d985d145949af3951657c",
+    "share/licenses/qemu/pc-bios/hexagon-hypervisor-license.txt": "44c38c8e8170268d5c1469c359f46b0a4e11a53f7d68b5a561030c9044b1bb0d",
+    "share/licenses/qemu/roms/QemuMacDrivers/COPYING": "6f04ae8364d0079a192b14635f4b1da294ce18724c034c39a6a41d1b09df6100",
+    "share/licenses/qemu/roms/SLOF/LICENSE": "94f8ae6572ab531aa08573dbebb98bef255574880eaa6b52d0adef218970aa7f",
+    "share/licenses/qemu/roms/edk2/BaseTools/Source/C/BrotliCompress/brotli/LICENSE": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94",
+    "share/licenses/qemu/roms/edk2/CryptoPkg/Library/MbedTlsLib/mbedtls/LICENSE": "9b405ef4c89342f5eae1dd828882f931747f71001cfba7d114801039b52ad09b",
+    "share/licenses/qemu/roms/edk2/CryptoPkg/Library/OpensslLib/openssl/LICENSE.txt": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+    "share/licenses/qemu/roms/edk2/CryptoPkg/Library/OpensslLib/openssl/external/perl/Text-Template-1.56/LICENSE": "9837f05336ef3cbacb6a96e1672a0426d81ad01191f214b8d48e22ca62338181",
+    "share/licenses/qemu/roms/edk2/License-History.txt": "ffa82412001a194d32486a7c4bcb4f438555b95f438e8c6dc0a25f0710f3f65a",
+    "share/licenses/qemu/roms/edk2/License.txt": "50ce20c9cfdb0e19ee34fe0a51fc0afe961f743697b068359ab2f862b494df80",
+    "share/licenses/qemu/roms/edk2/MdeModulePkg/Library/BrotliCustomDecompressLib/brotli/LICENSE": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94",
+    "share/licenses/qemu/roms/edk2/MdeModulePkg/Universal/RegularExpressionDxe/oniguruma/COPYING": "70ba5469ea0bab6e18a32d7009068f996503168d27be57747e08da34337ff26f",
+    "share/licenses/qemu/roms/edk2/MdePkg/Library/MipiSysTLib/mipisyst/LICENSE": "3be61204a14e1ae0cafc7c98695d985d5efa2b4b573f0b617278a17cd192c6f8",
+    "share/licenses/qemu/roms/edk2/MdePkg/Library/MipiSysTLib/mipisyst/library/doxygen/License.md": "cc5259939006ca99f01ffdbf7455a21f1909de7b8abb4e15bd4a742d1a19efa1",
+    "share/licenses/qemu/roms/edk2/OvmfPkg/Bhyve/License.txt": "25056820038d03b7ef8bfb7e5c4c0b55b1655c3c55f5cd3d83f0024b62d32c64",
+    "share/licenses/qemu/roms/edk2/OvmfPkg/License.txt": "7e194e33a79425bfdc3814511b0bddb58823c90ddc95dfb54e8a9a23f4a7dc0a",
+    "share/licenses/qemu/roms/edk2/RedfishPkg/Library/JsonLib/jansson/LICENSE": "1fff7d37d22157bcd81ab53b6c54da755d7c2f868f15807d9bde920f10730da0",
+    "share/licenses/qemu/roms/edk2/SecurityPkg/DeviceSecurity/SpdmLib/libspdm/LICENSE.md": "8c891ecf439cca84ceab33fc819c029a72c198f31818aa53a3788a0553841d6e",
+    "share/licenses/qemu/roms/edk2/TcgTpmPkg/Library/TpmLib/TPM/LICENSE": "4864dd6cffe2a536b0d6f5884a195db739ce2fd50673b86f3503d8c517fa9bd1",
+    "share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/CmockaLib/cmocka/COPYING": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/CmockaLib/cmocka/cmake/Modules/COPYING-CMAKE-SCRIPTS": "46cde7dc11e64c78d650b4851b88f6704b4665ff60f22a1caf68ceb15e217e5b",
+    "share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/CmockaLib/cmocka/doc/that_style/LICENSE": "54e50cdc116a90e300006d50d02199dcec7317cc903a9d43a7dc800ce289f580",
+    "share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/GoogleTestLib/googletest/LICENSE": "9702de7e4117a8e2b20dafab11ffda58c198aede066406496bef670d40a22138",
+    "share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/SubhookLib/subhook/LICENSE.txt": "1f260e70653e37184b34d8d0102d0bbac37518de5e8324af83569d84d7edd59c",
+    "share/licenses/qemu/roms/hexagon-hypervisor/LICENSE.txt": "44c38c8e8170268d5c1469c359f46b0a4e11a53f7d68b5a561030c9044b1bb0d",
+    "share/licenses/qemu/roms/ipxe/COPYING": "275c34960cfe7bb213df43bc00b0079dd1b9ebc2f3b8d6acff269cb217db938c",
+    "share/licenses/qemu/roms/ipxe/COPYING.GPLv2": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "share/licenses/qemu/roms/ipxe/COPYING.UBDL": "5be9d2f0268908f2eeb87578d9b730caf6f7b36bdc7a520b1a176f9ac0bf1db8",
+    "share/licenses/qemu/roms/openbios/COPYING": "92631ffdabb156acb8b8d5a041d85da7ec0792c4810c82ec6d86d09221540666",
+    "share/licenses/qemu/roms/openbios/Documentation/kernel/COPYING": "cb1687ecd3d766ba17519d1391f51309ba4d6e2527361746f7268db69e7ccca9",
+    "share/licenses/qemu/roms/openbios/utils/devbios/COPYING": "03c8fb9e1cd73dabf558f37e089d973deebf25cd4e3b52be8f3149a84308b783",
+    "share/licenses/qemu/roms/opensbi/COPYING.BSD": "82d13fb1bf6bb162629deeea9eb9c117e74548d3b707e478967691fe79a68e21",
+    "share/licenses/qemu/roms/opensbi/scripts/Kconfiglib/LICENSE.txt": "4a5f66f112ae14d59e106d55186ec0ea873f694d6b70e218ca5c8a6bc608058a",
+    "share/licenses/qemu/roms/qboot/LICENSE": "c03cea027b4b40e4402fabd08557736727ec3d5bc54ad64ab6472de432198cad",
+    "share/licenses/qemu/roms/qemu-palcode/COPYING": "6f04ae8364d0079a192b14635f4b1da294ce18724c034c39a6a41d1b09df6100",
+    "share/licenses/qemu/roms/seabios-hppa/COPYING": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "share/licenses/qemu/roms/seabios-hppa/COPYING.LESSER": "a853c2ffec17057872340eee242ae4d96cbf2b520ae27d903e1b2fef1a5f9d1c",
+    "share/licenses/qemu/roms/seabios/COPYING": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "share/licenses/qemu/roms/seabios/COPYING.LESSER": "a853c2ffec17057872340eee242ae4d96cbf2b520ae27d903e1b2fef1a5f9d1c",
+    "share/licenses/qemu/roms/skiboot/ccan/array_size/LICENSE": "5c37e41135091a39821cfb306ad8516625b0bb49510ce56ad85c347bbc46df29",
+    "share/licenses/qemu/roms/skiboot/ccan/build_assert/LICENSE": "5c37e41135091a39821cfb306ad8516625b0bb49510ce56ad85c347bbc46df29",
+    "share/licenses/qemu/roms/skiboot/ccan/check_type/LICENSE": "5c37e41135091a39821cfb306ad8516625b0bb49510ce56ad85c347bbc46df29",
+    "share/licenses/qemu/roms/skiboot/ccan/container_of/LICENSE": "5c37e41135091a39821cfb306ad8516625b0bb49510ce56ad85c347bbc46df29",
+    "share/licenses/qemu/roms/skiboot/ccan/endian/LICENSE": "5c37e41135091a39821cfb306ad8516625b0bb49510ce56ad85c347bbc46df29",
+    "share/licenses/qemu/roms/skiboot/ccan/heap/LICENSE": "89807acf2309bd285f033404ee78581602f3cd9b819a16ac2f0e5f60ff4a473e",
+    "share/licenses/qemu/roms/skiboot/ccan/list/LICENSE": "89807acf2309bd285f033404ee78581602f3cd9b819a16ac2f0e5f60ff4a473e",
+    "share/licenses/qemu/roms/skiboot/ccan/short_types/LICENSE": "5c37e41135091a39821cfb306ad8516625b0bb49510ce56ad85c347bbc46df29",
+    "share/licenses/qemu/roms/skiboot/ccan/str/LICENSE": "5c37e41135091a39821cfb306ad8516625b0bb49510ce56ad85c347bbc46df29",
+    "share/licenses/qemu/roms/skiboot/libmctp/LICENSE": "9d5db4885b9e461a9609a85283c081b7d856c0649f11a6f87b469fdf6fe4b1ab",
+    "share/licenses/qemu/roms/skiboot/libstb/crypto/mbedtls/LICENSE": "d4412d97a34e5dd3263394d02f14be1c4a99794ef66669a3a8b4b87dce31aa9f",
+    "share/licenses/qemu/roms/u-boot-sam460ex/Licenses/Exceptions": "3b4731b3cb8f1920b529d8926446e4a922a025aa9d9278531c511cb9d88cbd65",
+    "share/licenses/qemu/roms/u-boot-sam460ex/Licenses/README": "84fb2c81af02a6179e32a371d21e22861491c9b01b212a50642c3e5aa42d7c2f",
+    "share/licenses/qemu/roms/u-boot-sam460ex/Licenses/gpl-2.0.txt": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "share/licenses/qemu/roms/u-boot-sam460ex/board/ACube/bios_emulator/scitech/src/x86emu/LICENSE": "7078a3fa7e1a6b9d975d8591884f473739e2305b89393b9e31507b853e463388",
+    "share/licenses/qemu/roms/u-boot-sam460ex/lib/lzma/license.txt": "69499fbc4f26431070088852195dc311093cbfcf885b6ea5d8e5b25f7ad9026f",
+    "share/licenses/qemu/roms/u-boot/Licenses/Exceptions": "3b4731b3cb8f1920b529d8926446e4a922a025aa9d9278531c511cb9d88cbd65",
+    "share/licenses/qemu/roms/u-boot/Licenses/OFL.txt": "8516b9d081305625f6e95c686b396f4d740615df7777d91e4aa5d88437abaecc",
+    "share/licenses/qemu/roms/u-boot/Licenses/README": "050bd541ef2ab90bb0b55359756832bb9281b4554be0e9be6b33eea3be8669f0",
+    "share/licenses/qemu/roms/u-boot/Licenses/bsd-2-clause.txt": "3139f288c2e4cbe4a8c0e8c13c82661f3c798d446e1fbbc27a48a69aa7b4ec0d",
+    "share/licenses/qemu/roms/u-boot/Licenses/bsd-3-clause.txt": "e27a3e87706b3aa5ff2e50eaafe2e6ed5397fbf2d7679eaf444a6d000518a3a6",
+    "share/licenses/qemu/roms/u-boot/Licenses/eCos-2.0.txt": "8fce3e36a3199b788f2662722f105522703ca02c1835847be49d3d2e14db4d63",
+    "share/licenses/qemu/roms/u-boot/Licenses/gpl-2.0.txt": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "share/licenses/qemu/roms/u-boot/Licenses/ibm-pibs.txt": "6c6dae9021bcb77096732327d221ea7d2c4a64e251486db6b1162d43c1e5eba5",
+    "share/licenses/qemu/roms/u-boot/Licenses/isc.txt": "492e801f1b0632185431472f148885a4fe8e990b10da57b4986a8bcf140a5374",
+    "share/licenses/qemu/roms/u-boot/Licenses/lgpl-2.0.txt": "b7993225104d90ddd8024fd838faf300bea5e83d91203eab98e29512acebd69c",
+    "share/licenses/qemu/roms/u-boot/Licenses/lgpl-2.1.txt": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+    "share/licenses/qemu/roms/u-boot/Licenses/mit.txt": "bd53240dd357ae51323b0522fa033d79e1d947178bc4811f8a02101d30855946",
+    "share/licenses/qemu/roms/u-boot/Licenses/r8a779x_usb3.txt": "794f8cda805228ea982b00c3b3041dcd955661c9dee0004538c8c01aceb33945",
+    "share/licenses/qemu/roms/u-boot/Licenses/x11.txt": "0241716e5d707404629340065210a959a40831c5632d3defb16c13193410bd57",
+    "share/licenses/qemu/roms/u-boot/lib/lzma/license.txt": "69499fbc4f26431070088852195dc311093cbfcf885b6ea5d8e5b25f7ad9026f",
+    "share/licenses/qemu/roms/vbootrom/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "share/licenses/qemu/subprojects/berkeley-softfloat-3/COPYING.txt": "145ea96b4a4a04a1a7738d2a2bf9e830f861971e69606187b018d9e8fc0b95c7",
+    "share/licenses/qemu/subprojects/berkeley-testfloat-3/COPYING.txt": "862c7f1238c07addea5e7af00ae4a9b6e59150029091c4261c896bcdce02a059",
+    "share/licenses/qemu/subprojects/keycodemapdb/LICENSE.BSD": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb",
+    "share/licenses/qemu/subprojects/keycodemapdb/LICENSE.GPL2": "ab15fd526bd8dd18a9e77ebc139656bf4d33e97fc7238cd11bf60e2b9b8666c6",
+    "share/licenses/qemu/subprojects/libvfio-user/LICENSE": "a1e59449379c0c9f43688a2ff1e0d8135c1720e07d60c88404036b126b226688",
+    "share/licenses/qemu/tests/lcitool/libvirt-ci/COPYING": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "share/licenses/qemu/tests/uefi-test-tools/LICENSE": "075489a49d7837af8225dde644936d7d171a17e8e4a339cde3a0808b7ea19614",
+    "share/licenses/rav1e/LICENSE": "2dd0a109751e939dec3f80ddcfbc1ba91553f18c574399e85c159632182a2c0a",
+    "share/licenses/rav1e/PATENTS": "7b14a70c194b19dbd0625e7eac839a63200f67484521ce5e8d8244b127e8907a",
+    "share/licenses/sdl2-compat/LICENSE.txt": "0164aec3168ca9606c1f6066e879b4e8c7f2e46a838391f284348ab0aa1eabf2",
+    "share/licenses/spice/COPYING": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+    "share/licenses/spirv-tools/LICENSE": "7d52847928f607914a1218a7afd40d8d0fe1570dcf094205c276c8aa52d5a816",
+    "share/licenses/svt-av1/LICENSE": "0acc2fcb27472bdc9aaf8b71f37055bbdac4f54671b7d922f241bd7fcd0dd3e6",
+    "share/licenses/svt-av1/PATENTS.md": "20678ab10402659106dc4c147c97b2a6e94b5c0695415e15a8f195ebc3547922",
+    "share/licenses/usbredir/COPYING": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "share/licenses/usbredir/COPYING.LIB": "592987e8510228d546540b84a22444bde98e48d03078d3b2eefcd889bec5ce8c",
+    "share/licenses/virglrenderer/COPYING": "3b32caf16e2402c2aff2b716858713f3e1feded85c25e71bf829816ee5009402",
+    "share/licenses/xz/COPYING": "616a3ad264ce29b8f1cb97e53037b139d406899ca8d1f799651e17bfa09830b8",
+    "share/licenses/xz/COPYING.0BSD": "0b01625d853911cd0e2e088dcfb743261034a091bb379246cb25a14cc4c74bf1",
+    "share/licenses/xz/COPYING.GPLv2": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+    "share/licenses/xz/COPYING.GPLv3": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "share/licenses/xz/COPYING.LGPLv2.1": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+    "share/licenses/zlib/LICENSE": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+    "share/licenses/zstd/LICENSE": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8",
+    "share/linuxboot_dma.bin": "9c49e255340c78fc12e54ed043462bca02fb7fca29b7cfab62ff88a5344b6950",
+    "share/multiboot_dma.bin": "46def003b1c413cc4a5880d858ca54456ad6978d5fdb6e1b7d086b2905a66df0",
+    "share/pvh.bin": "918ff03a118615c2f4611a5df2d9496aabe099b5cfaaf69e544ebf973305d59d",
+    "share/pxe-e1000.rom": "981a728f95b7a01645645e9b753cfb764c9eb59266fa888ac58d7008fbb48c10",
+    "share/pxe-eepro100.rom": "07b89a742e0f6d0e92dafe57b0f28c493436d0e1e07b7b77e728490c1f7b45dd",
+    "share/pxe-ne2k_pci.rom": "bb9c0eaad36b9b4ce26c5f348bd05a832c8bf83ef38391db0ce9b51de8523ac7",
+    "share/pxe-pcnet.rom": "92358396c05b3346c6bfd52bbf2a47978d0a8c6ddea932ee091a24faefbd489e",
+    "share/pxe-rtl8139.rom": "d491351e37a50eb5a40e98a9f6b4d85010ee60fb9e64129d65ea10839287f138",
+    "share/pxe-virtio.rom": "6994337fe07783a6233072e33771dc4f58260edc3269debe677a5227b264bfdc",
+    "share/qboot.rom": "9b9dfc6c25740d6225625570d71cab6805cc9216e68c8932e343266daaeb8c4b",
+    "share/vgabios-ati.bin": "f033484968c31c066c0e9fbc77127e0d41211496c7559f57076c9344885665b0",
+    "share/vgabios-bochs-display.bin": "da07e26661279edb7935284a99f8ddfa77dbf04ddb939e4a8c7bc7e36e40cdc7",
+    "share/vgabios-cirrus.bin": "10ecbac600620eb589f0c6d98f3f32a073d745c8a7f390b1704155d46a6b59d7",
+    "share/vgabios-qxl.bin": "33f6e0775ff725026e6f7eba21c8a0ad816ecfe238c4923fa26e8eeaa2aa0b04",
+    "share/vgabios-ramfb.bin": "24f6b98b2c263f3f562b1180df23e949f7dd27f194fa26aeba27f36bbf6265c6",
+    "share/vgabios-stdvga.bin": "e8fc9e55790dbe3cb31f019a3deb57206ba6c54f5e581adb2ab2677a9d391472",
+    "share/vgabios-virtio.bin": "02853140c262001ecb7245b151ffe47a0f0c79767a6fb2a9eb60f5f1938c5cee",
+    "share/vgabios-vmware.bin": "00bfccc4e09b832a98a727c0fa5bceaaad0556e38b7718f5a6579189abbe627b",
+    "share/vgabios.bin": "a7ea86bb06a58ff969fd0942e73b8eae00cb58e4c90bccbd900f6a3a01f54fbb",
+    "zlib1.dll": "768ea55978163ba5bbdf311e7d8a4bb88c1c268109a969121a62897f10a40dfe"
+  },
+  "index_sha256": "6097d3e5cecc399ec1a3c4d80a5dff20b9dca930f3820c1f4ac63706217dae2b",
+  "native_sources": [
+    "mingw-w64-binutils-2.47-5.src.tar.zst",
+    "mingw-w64-ca-certificates-20261123-2.src.tar.zst",
+    "mingw-w64-crt-14.0.0.r777.g38da246f8-2.src.tar.zst",
+    "mingw-w64-gcc-16.2.0-7.src.tar.zst",
+    "mingw-w64-gettext-1.0-1.src.tar.zst",
+    "mingw-w64-gmp-6.3.0-3.src.tar.zst",
+    "mingw-w64-headers-14.0.0.r777.g38da246f8-2.src.tar.zst",
+    "mingw-w64-isl-0.28-1.src.tar.zst",
+    "mingw-w64-libffi-3.8.3-1.src.tar.zst",
+    "mingw-w64-libiconv-1.19.1-1.src.tar.zst",
+    "mingw-w64-libtasn1-4.21.0-2.src.tar.zst",
+    "mingw-w64-mpc-1.4.1-1.src.tar.zst",
+    "mingw-w64-mpfr-4.2.2-4.src.tar.zst",
+    "mingw-w64-openssl-4.1.1-3.src.tar.zst",
+    "mingw-w64-p11-kit-0.26.6-1.src.tar.zst",
+    "mingw-w64-tzdata-2026f-1.src.tar.zst",
+    "mingw-w64-windows-default-manifest-20260815-1.src.tar.zst",
+    "mingw-w64-winpthreads-14.0.0.r777.g38da246f8-2.src.tar.zst",
+    "mingw-w64-zlib-1.4-3.src.tar.zst",
+    "mingw-w64-zstd-1.6.0-1.src.tar.zst"
+  ],
+  "packages": {
+    "mingw-w64-ucrt-x86_64-aom-3.15.3-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libaom.dll": [
+          "libaom.dll"
+        ],
+        "ucrt64/share/licenses/aom/LICENSE": [
+          "share/licenses/aom/LICENSE"
+        ],
+        "ucrt64/share/licenses/aom/PATENTS": [
+          "share/licenses/aom/PATENTS"
+        ]
+      },
+      "sha256": "0fcdc93058a9b937e4f4faa0d6b03aa901c2ef568f5bb68ed88bd9c05a7a33f7",
+      "size": 3800930,
+      "source": "mingw-w64-aom-3.15.3-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-atk-2.62.2-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libatk-1.0-0.dll": [
+          "libatk-1.0-0.dll"
+        ],
+        "ucrt64/share/licenses/at-spi2-core/COPYING": [
+          "share/licenses/at-spi2-core/COPYING"
+        ]
+      },
+      "sha256": "8f4ff29e1289e50c39a3bc68e4419634ab67f96d17d45a8870b86c4e6e69a3df",
+      "size": 418725,
+      "source": "mingw-w64-at-spi2-core-2.62.2-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-brotli-1.2.1-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libbrotlicommon.dll": [
+          "libbrotlicommon.dll"
+        ],
+        "ucrt64/bin/libbrotlidec.dll": [
+          "libbrotlidec.dll"
+        ],
+        "ucrt64/bin/libbrotlienc.dll": [
+          "libbrotlienc.dll"
+        ],
+        "ucrt64/share/licenses/brotli/LICENSE": [
+          "share/licenses/brotli/LICENSE"
+        ]
+      },
+      "sha256": "bbb3902c8d814bb32e8dee71859ec8742f74ed94ef3e8d2da23518caf329e168",
+      "size": 522187,
+      "source": "mingw-w64-brotli-1.2.1-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-bzip2-1.0.8-4-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libbz2-1.dll": [
+          "libbz2-1.dll"
+        ],
+        "ucrt64/share/licenses/bzip2/LICENSE": [
+          "share/licenses/bzip2/LICENSE"
+        ]
+      },
+      "sha256": "f03a2174034ddd2d96cecd34f617c5f8e2ef86c812b8d2bb3b8875257f2c8bfa",
+      "size": 94396,
+      "source": "mingw-w64-bzip2-1.0.8-4.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-cairo-1.18.6-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libcairo-2.dll": [
+          "libcairo-2.dll"
+        ],
+        "ucrt64/bin/libcairo-gobject-2.dll": [
+          "libcairo-gobject-2.dll"
+        ],
+        "ucrt64/share/licenses/cairo/COPYING": [
+          "share/licenses/cairo/COPYING"
+        ],
+        "ucrt64/share/licenses/cairo/COPYING-LGPL-2.1": [
+          "share/licenses/cairo/COPYING-LGPL-2.1"
+        ],
+        "ucrt64/share/licenses/cairo/COPYING-MPL-1.1": [
+          "share/licenses/cairo/COPYING-MPL-1.1"
+        ]
+      },
+      "sha256": "021c0a4d1df463d08d0cac170818a7cbaccaa5b09ac6edc7948e461cb5a46e85",
+      "size": 893167,
+      "source": "mingw-w64-cairo-1.18.6-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-capstone-5.0.9-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libcapstone.dll": [
+          "libcapstone.dll"
+        ],
+        "ucrt64/share/licenses/capstone/LICENSE.TXT": [
+          "share/licenses/capstone/LICENSE.TXT"
+        ]
+      },
+      "sha256": "be5f6ef080c1ccc64f96572e52e9f025bf95d826e58de34775b443ce80edd079",
+      "size": 1463394,
+      "source": "mingw-w64-capstone-5.0.9-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-curl-8.24.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libcurl-4.dll": [
+          "libcurl-4.dll"
+        ],
+        "ucrt64/share/licenses/curl/COPYING": [
+          "share/licenses/curl/COPYING"
+        ]
+      },
+      "sha256": "e0d2d2a3b89cc3b61e7fd19199ba22fd0754279058fc35fb20ac5a73c515f653",
+      "size": 2179917,
+      "source": "mingw-w64-curl-8.24.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-cyrus-sasl-2.1.28-9-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libsasl2-3.dll": [
+          "libsasl2-3.dll"
+        ],
+        "ucrt64/share/licenses/cyrus-sasl/COPYING": [
+          "share/licenses/cyrus-sasl/COPYING"
+        ]
+      },
+      "sha256": "b5e35130f4cd60b2ab5167a32cc6581a232bb01d2ab657415369e6139cf171d0",
+      "size": 196261,
+      "source": "mingw-w64-cyrus-sasl-2.1.28-9.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-dav1d-1.5.5-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libdav1d-7.dll": [
+          "libdav1d-7.dll"
+        ],
+        "ucrt64/share/licenses/dav1d/COPYING": [
+          "share/licenses/dav1d/COPYING"
+        ],
+        "ucrt64/share/licenses/dav1d/PATENTS": [
+          "share/licenses/dav1d/PATENTS"
+        ]
+      },
+      "sha256": "9c52b6d0beb6f1b82107be11d7f98be5b8132b00c787949eba59d5cddc415b84",
+      "size": 902194,
+      "source": "mingw-w64-dav1d-1.5.5-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-db-6.2.32-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libdb-6.2.dll": [
+          "libdb-6.2.dll"
+        ],
+        "ucrt64/share/licenses/db/LICENSE": [
+          "share/licenses/db/LICENSE"
+        ]
+      },
+      "sha256": "cccbf189bcbe893f340d624ada7ee0c6267729a48aae0f840eb3e3c0f02ef787",
+      "size": 1995871,
+      "source": "mingw-w64-db-6.2.32-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-dtc-1.8.1-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libfdt-1.dll": [
+          "libfdt-1.dll"
+        ],
+        "ucrt64/share/licenses/dtc/GPL": [
+          "share/licenses/dtc/GPL"
+        ]
+      },
+      "sha256": "c9d5295c3c84c98639716efdbce62413b6a44d1e637e8712737d32629e2a0ff3",
+      "size": 403877,
+      "source": "mingw-w64-dtc-1.8.1-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-expat-2.11.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libexpat-1.dll": [
+          "libexpat-1.dll"
+        ],
+        "ucrt64/share/licenses/expat/COPYING": [
+          "share/licenses/expat/COPYING"
+        ]
+      },
+      "sha256": "7bdbb4069fa5540252e03dd91e4914278d1f3735514da7adf45396fba071e7a7",
+      "size": 205658,
+      "source": "mingw-w64-expat-2.11.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-fontconfig-2.18.4-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libfontconfig-1.dll": [
+          "libfontconfig-1.dll"
+        ],
+        "ucrt64/share/licenses/fontconfig/COPYING": [
+          "share/licenses/fontconfig/COPYING"
+        ]
+      },
+      "sha256": "27e97626d0c9198f4967a8256c98f3ed4f46ec82956dc671cbc2c1de631e45de",
+      "size": 301262,
+      "source": "mingw-w64-fontconfig-2.18.4-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-freetype-2.15.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libfreetype-6.dll": [
+          "libfreetype-6.dll"
+        ],
+        "ucrt64/share/licenses/freetype/FTL.TXT": [
+          "share/licenses/freetype/FTL.TXT"
+        ],
+        "ucrt64/share/licenses/freetype/GPLv2.TXT": [
+          "share/licenses/freetype/GPLv2.TXT"
+        ]
+      },
+      "sha256": "a9a691f71d1a553099c54ca666e611abfb2b4ff08dae24f2a5af72e22a7e5feb",
+      "size": 640235,
+      "source": "mingw-w64-freetype-2.15.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-fribidi-1.0.18-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libfribidi-0.dll": [
+          "libfribidi-0.dll"
+        ],
+        "ucrt64/share/licenses/fribidi/COPYING": [
+          "share/licenses/fribidi/COPYING"
+        ]
+      },
+      "sha256": "4837d3626349c617aaa2db3d116f9b7ea208b11644f507a6a83eab36bb3ac920",
+      "size": 85961,
+      "source": "mingw-w64-fribidi-1.0.18-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-gdk-pixbuf2-2.44.8-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libgdk_pixbuf-2.0-0.dll": [
+          "libgdk_pixbuf-2.0-0.dll"
+        ],
+        "ucrt64/share/licenses/gdk-pixbuf2/COPYING": [
+          "share/licenses/gdk-pixbuf2/COPYING"
+        ]
+      },
+      "sha256": "aacfe4bdf635b1ad5bd50ffe9b106f9256e5aee567aec37d4fabe142a0353419",
+      "size": 820387,
+      "source": "mingw-w64-gdk-pixbuf2-2.44.8-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-gettext-runtime-1.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libintl-8.dll": [
+          "libintl-8.dll"
+        ],
+        "ucrt64/share/licenses/gettext-runtime/COPYING": [
+          "share/licenses/gettext-runtime/COPYING"
+        ],
+        "ucrt64/share/licenses/gettext-runtime/intl/COPYING.LIB": [
+          "share/licenses/gettext-runtime/intl/COPYING.LIB"
+        ],
+        "ucrt64/share/licenses/gettext-runtime/libasprintf/COPYING": [
+          "share/licenses/gettext-runtime/libasprintf/COPYING"
+        ],
+        "ucrt64/share/licenses/gettext-runtime/libasprintf/COPYING.LIB": [
+          "share/licenses/gettext-runtime/libasprintf/COPYING.LIB"
+        ]
+      },
+      "sha256": "ba693dda4ac375af76ce481ff3a6e7481286546cc7dc6d56c7021dae34084157",
+      "size": 417977,
+      "source": "mingw-w64-gettext-1.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-glib2-2.90.3-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libgio-2.0-0.dll": [
+          "libgio-2.0-0.dll"
+        ],
+        "ucrt64/bin/libglib-2.0-0.dll": [
+          "libglib-2.0-0.dll"
+        ],
+        "ucrt64/bin/libgmodule-2.0-0.dll": [
+          "libgmodule-2.0-0.dll"
+        ],
+        "ucrt64/bin/libgobject-2.0-0.dll": [
+          "libgobject-2.0-0.dll"
+        ],
+        "ucrt64/share/licenses/glib2/COPYING": [
+          "share/licenses/glib2/COPYING"
+        ]
+      },
+      "sha256": "4ac92b7196ad96467ce4606133bcc116dc22de52035bba3f1979ed9780105701",
+      "size": 8293506,
+      "source": "mingw-w64-glib2-2.90.3-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-gmp-6.3.0-3-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libgmp-10.dll": [
+          "libgmp-10.dll"
+        ]
+      },
+      "sha256": "c9b9a57e997e450ce420adc8878aac8a5625b918f40eba399a38b0d2cbc5aa91",
+      "size": 702295,
+      "source": "mingw-w64-gmp-6.3.0-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-gnutls-3.8.14-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libgnutls-30.dll": [
+          "libgnutls-30.dll"
+        ]
+      },
+      "sha256": "830c3dad6434b2a68a13178474761df8e417f53c43e0101fe110057246240460",
+      "size": 2414981,
+      "source": "mingw-w64-gnutls-3.8.14-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-graphite2-1.3.15-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libgraphite2.dll": [
+          "libgraphite2.dll"
+        ],
+        "ucrt64/share/licenses/graphite2/COPYING": [
+          "share/licenses/graphite2/COPYING"
+        ],
+        "ucrt64/share/licenses/graphite2/LICENSE": [
+          "share/licenses/graphite2/LICENSE"
+        ]
+      },
+      "sha256": "34ca1f88bff10ef182a6b1c8e5622d5029f13b05748e361af13b552b422ea849",
+      "size": 152553,
+      "source": "mingw-w64-graphite2-1.3.15-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-gst-plugins-base-1.28.10-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libgstapp-1.0-0.dll": [
+          "libgstapp-1.0-0.dll"
+        ]
+      },
+      "sha256": "252480d6f427f8ab8029496f1361d3634d27f48aa3c6228a7ea9dc8f0ed48a1e",
+      "size": 3490226,
+      "source": "mingw-w64-gst-plugins-base-1.28.10-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-gstreamer-1.28.10-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libgstbase-1.0-0.dll": [
+          "libgstbase-1.0-0.dll"
+        ],
+        "ucrt64/bin/libgstreamer-1.0-0.dll": [
+          "libgstreamer-1.0-0.dll"
+        ]
+      },
+      "sha256": "59ad2550d7fd74bac92d05575e65cfbb214775dd6ef0900110ed80ba65fb7e6f",
+      "size": 3208418,
+      "source": "mingw-w64-gstreamer-1.28.10-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-gtk3-3.24.52-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libgdk-3-0.dll": [
+          "libgdk-3-0.dll"
+        ],
+        "ucrt64/bin/libgtk-3-0.dll": [
+          "libgtk-3-0.dll"
+        ],
+        "ucrt64/share/licenses/gtk3/COPYING": [
+          "share/licenses/gtk3/COPYING"
+        ]
+      },
+      "sha256": "1cdcac269932b5ac613ae6df0c097c8593029ef5d8651e7471ab252922dc8e97",
+      "size": 11594020,
+      "source": "mingw-w64-gtk3-3.24.52-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-harfbuzz-15.2.0-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libharfbuzz-0.dll": [
+          "libharfbuzz-0.dll"
+        ],
+        "ucrt64/share/licenses/harfbuzz/COPYING": [
+          "share/licenses/harfbuzz/COPYING"
+        ]
+      },
+      "sha256": "70fc614d535313c5b5476b79f3febf8486172b8e3cb99ef42f0f8cb9aa4642a1",
+      "size": 5884850,
+      "source": "mingw-w64-harfbuzz-15.2.0-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-highway-1.4.0-3-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libhwy.dll": [
+          "libhwy.dll"
+        ],
+        "ucrt64/share/licenses/highway/LICENSE": [
+          "share/licenses/highway/LICENSE"
+        ]
+      },
+      "sha256": "4d2ed7c528c2323e1bf05921963181412b7a33eee1cde798fdd7e613f59b2ab3",
+      "size": 1578590,
+      "source": "mingw-w64-highway-1.4.0-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-jack2-1.9.22-4-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libjack64.dll": [
+          "libjack64.dll"
+        ],
+        "ucrt64/share/licenses/jack2/COPYING": [
+          "share/licenses/jack2/COPYING"
+        ]
+      },
+      "sha256": "377ad979254104c52bde75a8ccdcf973991479371d6fd4bae7ee9008a7f80554",
+      "size": 487174,
+      "source": "mingw-w64-jack2-1.9.22-4.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-jbigkit-2.2-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libjbig-0.dll": [
+          "libjbig-0.dll"
+        ],
+        "ucrt64/share/licenses/jbigkit/COPYING": [
+          "share/licenses/jbigkit/COPYING"
+        ]
+      },
+      "sha256": "19cca297cc393036972d6cef1c42e63271241a3334df4e573c980f05b2a825ad",
+      "size": 122602,
+      "source": "mingw-w64-jbigkit-2.2-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-lcms2-2.20-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/liblcms2-2.dll": [
+          "liblcms2-2.dll"
+        ],
+        "ucrt64/share/licenses/lcms2/LICENSE": [
+          "share/licenses/lcms2/LICENSE"
+        ],
+        "ucrt64/share/licenses/lcms2/LICENSE-fast_float": [
+          "share/licenses/lcms2/LICENSE-fast_float"
+        ]
+      },
+      "sha256": "4e1d12047e72c63832f2b50c2fc87c7ec9d2e5a8bd40ce6e820ccbeedf2e7b8f",
+      "size": 400105,
+      "source": "mingw-w64-lcms2-2.20-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-lerc-4.3.1-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libLerc.dll": [
+          "libLerc.dll"
+        ],
+        "ucrt64/share/licenses/lerc/LICENSE": [
+          "share/licenses/lerc/LICENSE"
+        ]
+      },
+      "sha256": "80336f65b73bf6eaa3e84581dc1ddfce8b6bdba2f53031c128bb764501bf9ed0",
+      "size": 376388,
+      "source": "mingw-w64-lerc-4.3.1-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libavif-1.4.2-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libavif-16.dll": [
+          "libavif-16.dll"
+        ],
+        "ucrt64/share/licenses/libavif/LICENSE": [
+          "share/licenses/libavif/LICENSE"
+        ]
+      },
+      "sha256": "61c5a3c3c24905a4d4b726c209a19660b7e69bb7d91ffdd5ac4aa501f26aa2b3",
+      "size": 431486,
+      "source": "mingw-w64-libavif-1.4.2-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libcacard-2.8.2-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libcacard-0.dll": [
+          "libcacard-0.dll"
+        ],
+        "ucrt64/share/licenses/libcacard/COPYING": [
+          "share/licenses/libcacard/COPYING"
+        ]
+      },
+      "sha256": "e8e6fa9972ebc85bea5186d4877152881635f1e5f4f2a225d87f2f0e0fc07f35",
+      "size": 80229,
+      "source": "mingw-w64-libcacard-2.8.2-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libdatrie-0.2.14-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libdatrie-1.dll": [
+          "libdatrie-1.dll"
+        ],
+        "ucrt64/share/licenses/libdatrie/COPYING": [
+          "share/licenses/libdatrie/COPYING"
+        ]
+      },
+      "sha256": "ea92777801ad325278193a362967540752ae37035016df2f6bcee2d89928a195",
+      "size": 80929,
+      "source": "mingw-w64-libdatrie-0.2.14-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libdeflate-1.27-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libdeflate.dll": [
+          "libdeflate.dll"
+        ],
+        "ucrt64/share/licenses/libdeflate/COPYING": [
+          "share/licenses/libdeflate/COPYING"
+        ]
+      },
+      "sha256": "eb22af2c0fa5c4873073fbc5f3741cc153a494d9e39fbadf33f0d8983f69bbe4",
+      "size": 98620,
+      "source": "mingw-w64-libdeflate-1.27-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libepoxy-1.5.10-7-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libepoxy-0.dll": [
+          "libepoxy-0.dll"
+        ],
+        "ucrt64/share/licenses/libepoxy/COPYING": [
+          "share/licenses/libepoxy/COPYING"
+        ]
+      },
+      "sha256": "c6c6994e8ec49071f06cc1fae475406bdf17603d4687ad0bcac2e11078cfd7c8",
+      "size": 873124,
+      "source": "mingw-w64-libepoxy-1.5.10-7.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libffi-3.8.3-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libffi-8.dll": [
+          "libffi-8.dll"
+        ],
+        "ucrt64/share/licenses/libffi/LICENSE": [
+          "share/licenses/libffi/LICENSE"
+        ]
+      },
+      "sha256": "b34142533d04a900377450afd19f634a520cb2bd22d44ab42bdd6de4c35191f5",
+      "size": 55126,
+      "source": "mingw-w64-libffi-3.8.3-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libgcc-16.2.0-7-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libgcc_s_seh-1.dll": [
+          "libgcc_s_seh-1.dll"
+        ],
+        "ucrt64/share/licenses/libgcc/COPYING.RUNTIME": [
+          "share/licenses/libgcc/COPYING.RUNTIME"
+        ],
+        "ucrt64/share/licenses/libgcc/COPYING3": [
+          "share/licenses/libgcc/COPYING3"
+        ]
+      },
+      "sha256": "bc0ae31c582e0847964b4c8c4b55bb2404a9b7ddce7ebf0b176b6693b76e0c62",
+      "size": 77135,
+      "source": "mingw-w64-gcc-16.2.0-7.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libiconv-2.dll": [
+          "libiconv-2.dll"
+        ],
+        "ucrt64/share/licenses/libiconv/COPYING": [
+          "share/licenses/libiconv/COPYING"
+        ],
+        "ucrt64/share/licenses/libiconv/COPYING.LIB": [
+          "share/licenses/libiconv/COPYING.LIB"
+        ],
+        "ucrt64/share/licenses/libiconv/README": [
+          "share/licenses/libiconv/README"
+        ],
+        "ucrt64/share/licenses/libiconv/libcharset/COPYING.LIB": [
+          "share/licenses/libiconv/libcharset/COPYING.LIB"
+        ]
+      },
+      "sha256": "8a45dc317a285a036bddd79e01505d67b79e44ff49fc3f6e7177a5ea98d098cf",
+      "size": 742799,
+      "source": "mingw-w64-libiconv-1.19.1-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libidn2-2.3.8-5-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libidn2-0.dll": [
+          "libidn2-0.dll"
+        ]
+      },
+      "sha256": "64d0be239a20c841919f5f3d085c77cb9c631e4ecbfcfb14ba7ca668b5026ebc",
+      "size": 173272,
+      "source": "mingw-w64-libidn2-2.3.8-5.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libjpeg-turbo-3.2.2-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libjpeg-8.dll": [
+          "libjpeg-8.dll"
+        ],
+        "ucrt64/share/licenses/libjpeg-turbo/LICENSE.md": [
+          "share/licenses/libjpeg-turbo/LICENSE.md"
+        ],
+        "ucrt64/share/licenses/libjpeg-turbo/README.ijg": [
+          "share/licenses/libjpeg-turbo/README.ijg"
+        ],
+        "ucrt64/share/licenses/libjpeg-turbo/README.md": [
+          "share/licenses/libjpeg-turbo/README.md"
+        ],
+        "ucrt64/share/licenses/libjpeg-turbo/simd/jsimdext.inc": [
+          "share/licenses/libjpeg-turbo/simd/jsimdext.inc"
+        ]
+      },
+      "sha256": "9506260ab33fe5dcee87ae6832d8308f5978863ca968a2fdc6f8c5ceec434953",
+      "size": 1363440,
+      "source": "mingw-w64-libjpeg-turbo-3.2.2-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libjxl-0.13.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libjxl.dll": [
+          "libjxl.dll"
+        ],
+        "ucrt64/bin/libjxl_cms.dll": [
+          "libjxl_cms.dll"
+        ],
+        "ucrt64/share/licenses/libjxl/LICENSE": [
+          "share/licenses/libjxl/LICENSE"
+        ]
+      },
+      "sha256": "85c7c2d81b153a3219072cca8a9fd331a0829a8ecc15b891df995460d4e4ffee",
+      "size": 2677982,
+      "source": "mingw-w64-libjxl-0.13.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libnfs-6.0.2-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libnfs-16.dll": [
+          "libnfs-16.dll"
+        ],
+        "ucrt64/share/licenses/libnfs/COPYING": [
+          "share/licenses/libnfs/COPYING"
+        ],
+        "ucrt64/share/licenses/libnfs/LICENCE-BSD.txt": [
+          "share/licenses/libnfs/LICENCE-BSD.txt"
+        ],
+        "ucrt64/share/licenses/libnfs/LICENCE-GPL-3.txt": [
+          "share/licenses/libnfs/LICENCE-GPL-3.txt"
+        ],
+        "ucrt64/share/licenses/libnfs/LICENCE-LGPL-2.1.txt": [
+          "share/licenses/libnfs/LICENCE-LGPL-2.1.txt"
+        ]
+      },
+      "sha256": "16c1af952b68bc1ace8443fb1fae3dd6031cc07f6e1fa4064ecde9b288671a37",
+      "size": 283562,
+      "source": "mingw-w64-libnfs-6.0.2-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libpng-1.6.59-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libpng16-16.dll": [
+          "libpng16-16.dll"
+        ],
+        "ucrt64/share/licenses/libpng/LICENSE": [
+          "share/licenses/libpng/LICENSE"
+        ]
+      },
+      "sha256": "6cc296f5029220e1a226c4bc50294212b20ab8fcabeb00b5a002667f4a882edc",
+      "size": 401066,
+      "source": "mingw-w64-libpng-1.6.59-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libpsl-0.23.3-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libpsl-5.dll": [
+          "libpsl-5.dll"
+        ],
+        "ucrt64/share/licenses/libpsl/COPYING": [
+          "share/licenses/libpsl/COPYING"
+        ]
+      },
+      "sha256": "3e7ff095afb0443626e3b8496d78431429675c6af683c3610268a92600ad5b22",
+      "size": 109428,
+      "source": "mingw-w64-libpsl-0.23.3-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libslirp-4.9.8-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libslirp-0.dll": [
+          "libslirp-0.dll"
+        ],
+        "ucrt64/share/licenses/libslirp/COPYRIGHT": [
+          "share/licenses/libslirp/COPYRIGHT"
+        ]
+      },
+      "sha256": "1906b33c885e1bf8c567310b9650c58884e139d5f032ca8adffa3629ca7b9c28",
+      "size": 167545,
+      "source": "mingw-w64-libslirp-4.9.8-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libssh-0.12.2-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libssh.dll": [
+          "libssh.dll"
+        ]
+      },
+      "sha256": "94792281ae1291582ad84e39a6c67eae1982ba8e46012af6ddaeeb4f67bf2e0e",
+      "size": 421646,
+      "source": "mingw-w64-libssh-0.12.2-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libssh2-wincng-1.11.1-4-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libssh2-1.dll": [
+          "libssh2-1.dll"
+        ],
+        "ucrt64/share/licenses/libssh2/COPYING": [
+          "share/licenses/libssh2/COPYING"
+        ]
+      },
+      "sha256": "6d0a2fd0c4364cd5fd6a5c033c0387995ccffbf0b5a71ea9db23404b90883d0a",
+      "size": 421219,
+      "source": "mingw-w64-libssh2-1.11.1-4.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libstdc++-16.2.0-7-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libstdc++-6.dll": [
+          "libstdc++-6.dll"
+        ],
+        "ucrt64/share/licenses/libstdc++/COPYING.RUNTIME": [
+          "share/licenses/libstdc++/COPYING.RUNTIME"
+        ],
+        "ucrt64/share/licenses/libstdc++/COPYING3": [
+          "share/licenses/libstdc++/COPYING3"
+        ]
+      },
+      "sha256": "4dd4b216b0e92ffa160127dd50620372609e98cb219ff1c5dcb9b3fbfe153253",
+      "size": 795665,
+      "source": "mingw-w64-gcc-16.2.0-7.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libsystre-1.0.2-3-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libsystre-0.dll": [
+          "libsystre-0.dll"
+        ],
+        "ucrt64/share/licenses/libsystre/LICENSE": [
+          "share/licenses/libsystre/LICENSE"
+        ]
+      },
+      "sha256": "62f564b1395d4862db1599b77f6588c32de5c80936845751cf369b31eee1560b",
+      "size": 8603,
+      "source": "mingw-w64-libsystre-1.0.2-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libtasn1-4.21.0-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libtasn1-6.dll": [
+          "libtasn1-6.dll"
+        ],
+        "ucrt64/share/licenses/libtasn1/COPYING": [
+          "share/licenses/libtasn1/COPYING"
+        ],
+        "ucrt64/share/licenses/libtasn1/COPYING.LESSERv2": [
+          "share/licenses/libtasn1/COPYING.LESSERv2"
+        ]
+      },
+      "sha256": "3aebc3458de49f6c8bc22aabcc9f8eddec643d8d01bd56f683aa1074b0998f6f",
+      "size": 200559,
+      "source": "mingw-w64-libtasn1-4.21.0-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libthai-0.1.30-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libthai-0.dll": [
+          "libthai-0.dll"
+        ],
+        "ucrt64/share/licenses/libthai/COPYING": [
+          "share/licenses/libthai/COPYING"
+        ]
+      },
+      "sha256": "c90ebbca3e7b4c34f4b3ffa501ba8d00cdaf6340cff7db3c46d79d5e01ef207c",
+      "size": 214246,
+      "source": "mingw-w64-libthai-0.1.30-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libtiff-4.7.2-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libtiff-6.dll": [
+          "libtiff-6.dll"
+        ],
+        "ucrt64/share/licenses/libtiff/LICENSE.md": [
+          "share/licenses/libtiff/LICENSE.md"
+        ]
+      },
+      "sha256": "258e08a91e6b1703d41730ffe6080c2a40968fe90896b45716c1b41042775076",
+      "size": 709209,
+      "source": "mingw-w64-libtiff-4.7.2-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libtre-0.9.0-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libtre-5.dll": [
+          "libtre-5.dll"
+        ],
+        "ucrt64/share/licenses/libtre/LICENSE": [
+          "share/licenses/libtre/LICENSE"
+        ]
+      },
+      "sha256": "d50f22545c50d7c0cd584474bba83f0c7a2cd8aab1aed1ad6c1f9c6452f3c4fc",
+      "size": 82227,
+      "source": "mingw-w64-libtre-0.9.0-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libunistring-1.5-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libunistring-5.dll": [
+          "libunistring-5.dll"
+        ],
+        "ucrt64/share/licenses/libunistring/LICENSE": [
+          "share/licenses/libunistring/LICENSE"
+        ],
+        "ucrt64/share/licenses/libunistring/LICENSE.LIB": [
+          "share/licenses/libunistring/LICENSE.LIB"
+        ]
+      },
+      "sha256": "4e95c884bba699a77973645ea39a106708c68011e40d793088a72e58ebbc25f5",
+      "size": 876487,
+      "source": "mingw-w64-libunistring-1.5-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libusb-1.0.30-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libusb-1.0.dll": [
+          "libusb-1.0.dll"
+        ],
+        "ucrt64/share/licenses/libusb/COPYING": [
+          "share/licenses/libusb/COPYING"
+        ]
+      },
+      "sha256": "20106e6ff31b4581bb111b28a68b6b79a50dc3e5fc3033944e1c4b3ff8cd812e",
+      "size": 174097,
+      "source": "mingw-w64-libusb-1.0.30-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libwebp-1.6.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libsharpyuv-0.dll": [
+          "libsharpyuv-0.dll"
+        ],
+        "ucrt64/bin/libwebp-7.dll": [
+          "libwebp-7.dll"
+        ],
+        "ucrt64/bin/libwebpdemux-2.dll": [
+          "libwebpdemux-2.dll"
+        ],
+        "ucrt64/share/licenses/libwebp/COPYING": [
+          "share/licenses/libwebp/COPYING"
+        ]
+      },
+      "sha256": "34ff8396c403d484c8777ad49ad0fc06dfb94fadf6f14bcf84d50c45bc6fd17e",
+      "size": 623411,
+      "source": "mingw-w64-libwebp-1.6.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libwinpthread-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libwinpthread-1.dll": [
+          "libwinpthread-1.dll"
+        ],
+        "ucrt64/share/licenses/libwinpthread/COPYING": [
+          "share/licenses/libwinpthread/COPYING"
+        ]
+      },
+      "sha256": "521ff237e112e56378d0a29457e88dabdccc1d8d1718d26cd813ab22e25ea875",
+      "size": 39344,
+      "source": "mingw-w64-winpthreads-14.0.0.r777.g38da246f8-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libxml2-2.15.4-3-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libxml2-16.dll": [
+          "libxml2-16.dll"
+        ],
+        "ucrt64/share/licenses/libxml2/COPYING": [
+          "share/licenses/libxml2/COPYING"
+        ]
+      },
+      "sha256": "e774c85139c004ce9b4085474d6b3450526c718d2e8c555a87e47adc11f376b1",
+      "size": 1003188,
+      "source": "mingw-w64-libxml2-2.15.4-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-libyuv-1924.r2921.644251f25-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libyuv.dll": [
+          "libyuv.dll"
+        ],
+        "ucrt64/share/licenses/libyuv/LICENSE": [
+          "share/licenses/libyuv/LICENSE"
+        ]
+      },
+      "sha256": "3016e0f97bf38313bb336447739f636c8622fc0ca2236fe48e3f6cd662ef56cb",
+      "size": 552897,
+      "source": "mingw-w64-libyuv-1924.r2921.644251f25-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-llvm-libs-23.1.8-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libLLVM-23.dll": [
+          "libLLVM-23.dll"
+        ],
+        "ucrt64/share/licenses/llvm-libs/LICENSE": [
+          "share/licenses/llvm-libs/LICENSE"
+        ]
+      },
+      "sha256": "e3f04c9b721395f1ad550cb8789d1bce7b589d10b05b5683a1a7267c9983c9e9",
+      "size": 42918141,
+      "source": "mingw-w64-llvm-23.1.8-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-lz4-1.11.1-3-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/liblz4.dll": [
+          "liblz4.dll"
+        ],
+        "ucrt64/share/licenses/lz4/LICENSE": [
+          "share/licenses/lz4/LICENSE"
+        ]
+      },
+      "sha256": "0ecc9880b20cf7a1d82bf079a1b4272d9093abfa1a40a299cef4dd9bcf364d4e",
+      "size": 273451,
+      "source": "mingw-w64-lz4-1.11.1-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-lzo2-2.10-3-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/liblzo2-2.dll": [
+          "liblzo2-2.dll"
+        ],
+        "ucrt64/share/licenses/lzo2/LICENSE": [
+          "share/licenses/lzo2/LICENSE"
+        ]
+      },
+      "sha256": "717c8065996bea51543518a0d3ab46837bf9a990c41886348bd2fa9484ea23f3",
+      "size": 102253,
+      "source": "mingw-w64-lzo2-2.10-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-mesa-26.3.2-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libgallium_wgl.dll": [
+          "libgallium_wgl.dll"
+        ],
+        "ucrt64/bin/opengl32.dll": [
+          "opengl32.dll"
+        ],
+        "ucrt64/share/licenses/mesa/Apache-2.0": [
+          "share/licenses/mesa/Apache-2.0"
+        ],
+        "ucrt64/share/licenses/mesa/BSL-1.0": [
+          "share/licenses/mesa/BSL-1.0"
+        ],
+        "ucrt64/share/licenses/mesa/GPL-1.0-or-later": [
+          "share/licenses/mesa/GPL-1.0-or-later"
+        ],
+        "ucrt64/share/licenses/mesa/GPL-2.0-only": [
+          "share/licenses/mesa/GPL-2.0-only"
+        ],
+        "ucrt64/share/licenses/mesa/MIT": [
+          "share/licenses/mesa/MIT"
+        ],
+        "ucrt64/share/licenses/mesa/SGI-B-2.0": [
+          "share/licenses/mesa/SGI-B-2.0"
+        ],
+        "ucrt64/share/licenses/mesa/exceptions/Linux-Syscall-Note": [
+          "share/licenses/mesa/exceptions/Linux-Syscall-Note"
+        ]
+      },
+      "sha256": "d92824ecf6bd8ab0e9c66b443125d7b4bd54a0a86cd66530cf9be8e46133e075",
+      "size": 24898257,
+      "source": "mingw-w64-mesa-26.3.2-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-ncurses-6.6-5-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libncursesw6.dll": [
+          "libncursesw6.dll"
+        ],
+        "ucrt64/share/licenses/ncurses/LICENSE": [
+          "share/licenses/ncurses/LICENSE"
+        ]
+      },
+      "sha256": "1b06207bdd4fb14f9d227775d29527ffc06bb75d7457a4796e00c6480677c432",
+      "size": 1600511,
+      "source": "mingw-w64-ncurses-6.6-5.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-nettle-4.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libhogweed-7.dll": [
+          "libhogweed-7.dll"
+        ],
+        "ucrt64/bin/libnettle-9.dll": [
+          "libnettle-9.dll"
+        ]
+      },
+      "sha256": "47b49f1723ef2c75ff3042b6e463910c47cdffa3342e175b6409fb9d630e64ed",
+      "size": 576939,
+      "source": "mingw-w64-nettle-4.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-nghttp2-1.71.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libnghttp2-14.dll": [
+          "libnghttp2-14.dll"
+        ],
+        "ucrt64/share/licenses/nghttp2/COPYING": [
+          "share/licenses/nghttp2/COPYING"
+        ]
+      },
+      "sha256": "ce394855ca96785b75ec9b8bf03de29cded23770228131c1dc459f96a2ff087e",
+      "size": 204020,
+      "source": "mingw-w64-nghttp2-1.71.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-nghttp3-1.19.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libnghttp3-9.dll": [
+          "libnghttp3-9.dll"
+        ],
+        "ucrt64/share/licenses/nghttp3/COPYING": [
+          "share/licenses/nghttp3/COPYING"
+        ]
+      },
+      "sha256": "d2917a08bea179c0de58023d57fe8572f905b90f5d2f8d8798789bedfbbe5634",
+      "size": 139567,
+      "source": "mingw-w64-nghttp3-1.19.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-ngtcp2-1.26.0-3-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libngtcp2-16.dll": [
+          "libngtcp2-16.dll"
+        ],
+        "ucrt64/bin/libngtcp2_crypto_ossl-0.dll": [
+          "libngtcp2_crypto_ossl-0.dll"
+        ],
+        "ucrt64/share/licenses/ngtcp2/COPYING": [
+          "share/licenses/ngtcp2/COPYING"
+        ]
+      },
+      "sha256": "76e9803547b986f386d61b4dd2d6efd25ab51801a23e159b1f80d41f4157f9fc",
+      "size": 315683,
+      "source": "mingw-w64-ngtcp2-1.26.0-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-nspr-4.41-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libnspr4.dll": [
+          "libnspr4.dll"
+        ],
+        "ucrt64/bin/libplc4.dll": [
+          "libplc4.dll"
+        ],
+        "ucrt64/bin/libplds4.dll": [
+          "libplds4.dll"
+        ],
+        "ucrt64/share/licenses/nspr/LICENSE": [
+          "share/licenses/nspr/LICENSE"
+        ]
+      },
+      "sha256": "c76f402993da9ea0650290cee289bc38e55b2edefb2a9f01fa71696bf8e917ef",
+      "size": 340157,
+      "source": "mingw-w64-nspr-4.41-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-nss-3.135-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/nss3.dll": [
+          "nss3.dll"
+        ],
+        "ucrt64/bin/nssutil3.dll": [
+          "nssutil3.dll"
+        ],
+        "ucrt64/share/licenses/nss/COPYING": [
+          "share/licenses/nss/COPYING"
+        ]
+      },
+      "sha256": "875a99ac295d7df35838e388e19d15aa9bb7dfc71da6e2bb677377d9188e7dc2",
+      "size": 3068270,
+      "source": "mingw-w64-nss-3.135-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-openssl-4.1.1-3-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libcrypto-4-x64.dll": [
+          "libcrypto-4-x64.dll"
+        ],
+        "ucrt64/bin/libssl-4-x64.dll": [
+          "libssl-4-x64.dll"
+        ],
+        "ucrt64/share/licenses/openssl/LICENSE": [
+          "share/licenses/openssl/LICENSE"
+        ]
+      },
+      "sha256": "1359ca71bb15cabd8104a0421eaf88af72e3fbaec56c8789fcb28678908e9a12",
+      "size": 12546342,
+      "source": "mingw-w64-openssl-4.1.1-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-opus-1.6.1-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libopus-0.dll": [
+          "libopus-0.dll"
+        ],
+        "ucrt64/share/licenses/opus/COPYING": [
+          "share/licenses/opus/COPYING"
+        ]
+      },
+      "sha256": "bb114bcf26225f50f874497ebfd6b8224fff2a20bda3f8ee45cd07ce5f02657b",
+      "size": 344930,
+      "source": "mingw-w64-opus-1.6.1-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-orc-0.4.44-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/liborc-0.4-0.dll": [
+          "liborc-0.4-0.dll"
+        ],
+        "ucrt64/share/licenses/orc/COPYING": [
+          "share/licenses/orc/COPYING"
+        ]
+      },
+      "sha256": "f333a8207fbec0178e34d6293e412015c7450e3e73dfa1627279cd922f5d622f",
+      "size": 255963,
+      "source": "mingw-w64-orc-0.4.44-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-p11-kit-0.26.6-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libp11-kit-0.dll": [
+          "libp11-kit-0.dll"
+        ]
+      },
+      "sha256": "837ec9421987bc663bcac1bdc6bb4d3250e1449bc5cc406cdb769d2a89d6df6f",
+      "size": 668098,
+      "source": "mingw-w64-p11-kit-0.26.6-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-pango-1.59.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libpango-1.0-0.dll": [
+          "libpango-1.0-0.dll"
+        ],
+        "ucrt64/bin/libpangocairo-1.0-0.dll": [
+          "libpangocairo-1.0-0.dll"
+        ],
+        "ucrt64/bin/libpangoft2-1.0-0.dll": [
+          "libpangoft2-1.0-0.dll"
+        ],
+        "ucrt64/bin/libpangowin32-1.0-0.dll": [
+          "libpangowin32-1.0-0.dll"
+        ],
+        "ucrt64/share/licenses/pango/COPYING": [
+          "share/licenses/pango/COPYING"
+        ]
+      },
+      "sha256": "28358ded1df195f4c9838f4be0de12a5762299709a97c5850b160399899316ed",
+      "size": 966422,
+      "source": "mingw-w64-pango-1.59.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-pcre2-10.50-2-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libpcre2-8-0.dll": [
+          "libpcre2-8-0.dll"
+        ],
+        "ucrt64/share/licenses/pcre2/LICENSE.md": [
+          "share/licenses/pcre2/LICENSE.md"
+        ]
+      },
+      "sha256": "27d024ddb232d43f899f7f0e858a27606d4948b97b206d9cd1046b0bffc3e9c2",
+      "size": 2503111,
+      "source": "mingw-w64-pcre2-10.50-2.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-pixman-0.46.4-3-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libpixman-1-0.dll": [
+          "libpixman-1-0.dll"
+        ],
+        "ucrt64/share/licenses/pixman/COPYING": [
+          "share/licenses/pixman/COPYING"
+        ]
+      },
+      "sha256": "4c01b986563d2b5f7ad6fcec2d0ec9915d2f242ddac5eacddc19971964241cc5",
+      "size": 356199,
+      "source": "mingw-w64-pixman-0.46.4-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-qemu-11.2.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/qemu-system-x86_64.exe": [
+          "qemu-system-x86_64.exe"
+        ],
+        "ucrt64/share/qemu/bios-256k.bin": [
+          "share/bios-256k.bin"
+        ],
+        "ucrt64/share/qemu/bios-microvm.bin": [
+          "share/bios-microvm.bin"
+        ],
+        "ucrt64/share/qemu/bios.bin": [
+          "share/bios.bin"
+        ],
+        "ucrt64/share/qemu/efi-e1000.rom": [
+          "share/efi-e1000.rom"
+        ],
+        "ucrt64/share/qemu/efi-e1000e.rom": [
+          "share/efi-e1000e.rom"
+        ],
+        "ucrt64/share/qemu/efi-eepro100.rom": [
+          "share/efi-eepro100.rom"
+        ],
+        "ucrt64/share/qemu/efi-ne2k_pci.rom": [
+          "share/efi-ne2k_pci.rom"
+        ],
+        "ucrt64/share/qemu/efi-pcnet.rom": [
+          "share/efi-pcnet.rom"
+        ],
+        "ucrt64/share/qemu/efi-rtl8139.rom": [
+          "share/efi-rtl8139.rom"
+        ],
+        "ucrt64/share/qemu/efi-virtio.rom": [
+          "share/efi-virtio.rom"
+        ],
+        "ucrt64/share/qemu/efi-vmxnet3.rom": [
+          "share/efi-vmxnet3.rom"
+        ],
+        "ucrt64/share/qemu/keymaps/ar": [
+          "share/keymaps/ar"
+        ],
+        "ucrt64/share/qemu/keymaps/bepo": [
+          "share/keymaps/bepo"
+        ],
+        "ucrt64/share/qemu/keymaps/cz": [
+          "share/keymaps/cz"
+        ],
+        "ucrt64/share/qemu/keymaps/da": [
+          "share/keymaps/da"
+        ],
+        "ucrt64/share/qemu/keymaps/de": [
+          "share/keymaps/de"
+        ],
+        "ucrt64/share/qemu/keymaps/de-ch": [
+          "share/keymaps/de-ch"
+        ],
+        "ucrt64/share/qemu/keymaps/en-gb": [
+          "share/keymaps/en-gb"
+        ],
+        "ucrt64/share/qemu/keymaps/en-us": [
+          "share/keymaps/en-us"
+        ],
+        "ucrt64/share/qemu/keymaps/es": [
+          "share/keymaps/es"
+        ],
+        "ucrt64/share/qemu/keymaps/et": [
+          "share/keymaps/et"
+        ],
+        "ucrt64/share/qemu/keymaps/fi": [
+          "share/keymaps/fi"
+        ],
+        "ucrt64/share/qemu/keymaps/fo": [
+          "share/keymaps/fo"
+        ],
+        "ucrt64/share/qemu/keymaps/fr": [
+          "share/keymaps/fr"
+        ],
+        "ucrt64/share/qemu/keymaps/fr-be": [
+          "share/keymaps/fr-be"
+        ],
+        "ucrt64/share/qemu/keymaps/fr-ca": [
+          "share/keymaps/fr-ca"
+        ],
+        "ucrt64/share/qemu/keymaps/fr-ch": [
+          "share/keymaps/fr-ch"
+        ],
+        "ucrt64/share/qemu/keymaps/hr": [
+          "share/keymaps/hr"
+        ],
+        "ucrt64/share/qemu/keymaps/hu": [
+          "share/keymaps/hu"
+        ],
+        "ucrt64/share/qemu/keymaps/is": [
+          "share/keymaps/is"
+        ],
+        "ucrt64/share/qemu/keymaps/it": [
+          "share/keymaps/it"
+        ],
+        "ucrt64/share/qemu/keymaps/ja": [
+          "share/keymaps/ja"
+        ],
+        "ucrt64/share/qemu/keymaps/lt": [
+          "share/keymaps/lt"
+        ],
+        "ucrt64/share/qemu/keymaps/lv": [
+          "share/keymaps/lv"
+        ],
+        "ucrt64/share/qemu/keymaps/mk": [
+          "share/keymaps/mk"
+        ],
+        "ucrt64/share/qemu/keymaps/nl": [
+          "share/keymaps/nl"
+        ],
+        "ucrt64/share/qemu/keymaps/no": [
+          "share/keymaps/no"
+        ],
+        "ucrt64/share/qemu/keymaps/pl": [
+          "share/keymaps/pl"
+        ],
+        "ucrt64/share/qemu/keymaps/pt": [
+          "share/keymaps/pt"
+        ],
+        "ucrt64/share/qemu/keymaps/pt-br": [
+          "share/keymaps/pt-br"
+        ],
+        "ucrt64/share/qemu/keymaps/ru": [
+          "share/keymaps/ru"
+        ],
+        "ucrt64/share/qemu/keymaps/sl": [
+          "share/keymaps/sl"
+        ],
+        "ucrt64/share/qemu/keymaps/sv": [
+          "share/keymaps/sv"
+        ],
+        "ucrt64/share/qemu/keymaps/th": [
+          "share/keymaps/th"
+        ],
+        "ucrt64/share/qemu/keymaps/tr": [
+          "share/keymaps/tr"
+        ],
+        "ucrt64/share/qemu/kvmvapic.bin": [
+          "share/kvmvapic.bin"
+        ],
+        "ucrt64/share/qemu/linuxboot_dma.bin": [
+          "share/linuxboot_dma.bin"
+        ],
+        "ucrt64/share/qemu/multiboot_dma.bin": [
+          "share/multiboot_dma.bin"
+        ],
+        "ucrt64/share/qemu/pvh.bin": [
+          "share/pvh.bin"
+        ],
+        "ucrt64/share/qemu/pxe-e1000.rom": [
+          "share/pxe-e1000.rom"
+        ],
+        "ucrt64/share/qemu/pxe-eepro100.rom": [
+          "share/pxe-eepro100.rom"
+        ],
+        "ucrt64/share/qemu/pxe-ne2k_pci.rom": [
+          "share/pxe-ne2k_pci.rom"
+        ],
+        "ucrt64/share/qemu/pxe-pcnet.rom": [
+          "share/pxe-pcnet.rom"
+        ],
+        "ucrt64/share/qemu/pxe-rtl8139.rom": [
+          "share/pxe-rtl8139.rom"
+        ],
+        "ucrt64/share/qemu/pxe-virtio.rom": [
+          "share/pxe-virtio.rom"
+        ],
+        "ucrt64/share/qemu/qboot.rom": [
+          "share/qboot.rom"
+        ],
+        "ucrt64/share/qemu/vgabios-ati.bin": [
+          "share/vgabios-ati.bin"
+        ],
+        "ucrt64/share/qemu/vgabios-bochs-display.bin": [
+          "share/vgabios-bochs-display.bin"
+        ],
+        "ucrt64/share/qemu/vgabios-cirrus.bin": [
+          "share/vgabios-cirrus.bin"
+        ],
+        "ucrt64/share/qemu/vgabios-qxl.bin": [
+          "share/vgabios-qxl.bin"
+        ],
+        "ucrt64/share/qemu/vgabios-ramfb.bin": [
+          "share/vgabios-ramfb.bin"
+        ],
+        "ucrt64/share/qemu/vgabios-stdvga.bin": [
+          "share/vgabios-stdvga.bin"
+        ],
+        "ucrt64/share/qemu/vgabios-virtio.bin": [
+          "share/vgabios-virtio.bin"
+        ],
+        "ucrt64/share/qemu/vgabios-vmware.bin": [
+          "share/vgabios-vmware.bin"
+        ],
+        "ucrt64/share/qemu/vgabios.bin": [
+          "share/vgabios.bin"
+        ]
+      },
+      "sha256": "caee131308d9d18c943088ba883c34a86aadd06414e96c1ffc27c1c0dc4af885",
+      "size": 226786677,
+      "source": "mingw-w64-qemu-11.2.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-qemu-common-11.2.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/share/licenses/qemu/COPYING": [
+          "share/licenses/qemu/COPYING"
+        ],
+        "ucrt64/share/licenses/qemu/COPYING.LIB": [
+          "share/licenses/qemu/COPYING.LIB"
+        ],
+        "ucrt64/share/licenses/qemu/LICENSE": [
+          "share/licenses/qemu/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/docs/about/license.rst": [
+          "share/licenses/qemu/docs/about/license.rst"
+        ],
+        "ucrt64/share/licenses/qemu/edk2-licenses.txt": [
+          "share/licenses/qemu/edk2-licenses.txt"
+        ],
+        "ucrt64/share/licenses/qemu/hexagon-hypervisor-license.txt": [
+          "share/licenses/qemu/hexagon-hypervisor-license.txt"
+        ],
+        "ucrt64/share/licenses/qemu/linux-headers/COPYING": [
+          "share/licenses/qemu/linux-headers/COPYING"
+        ],
+        "ucrt64/share/licenses/qemu/linux-headers/LICENSES/exceptions/Linux-syscall-note": [
+          "share/licenses/qemu/linux-headers/LICENSES/exceptions/Linux-syscall-note"
+        ],
+        "ucrt64/share/licenses/qemu/linux-headers/LICENSES/preferred/BSD-2-Clause": [
+          "share/licenses/qemu/linux-headers/LICENSES/preferred/BSD-2-Clause"
+        ],
+        "ucrt64/share/licenses/qemu/linux-headers/LICENSES/preferred/BSD-3-Clause": [
+          "share/licenses/qemu/linux-headers/LICENSES/preferred/BSD-3-Clause"
+        ],
+        "ucrt64/share/licenses/qemu/linux-headers/LICENSES/preferred/GPL-2.0": [
+          "share/licenses/qemu/linux-headers/LICENSES/preferred/GPL-2.0"
+        ],
+        "ucrt64/share/licenses/qemu/pc-bios/edk2-licenses.txt": [
+          "share/licenses/qemu/pc-bios/edk2-licenses.txt"
+        ],
+        "ucrt64/share/licenses/qemu/pc-bios/hexagon-hypervisor-license.txt": [
+          "share/licenses/qemu/pc-bios/hexagon-hypervisor-license.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/QemuMacDrivers/COPYING": [
+          "share/licenses/qemu/roms/QemuMacDrivers/COPYING"
+        ],
+        "ucrt64/share/licenses/qemu/roms/SLOF/LICENSE": [
+          "share/licenses/qemu/roms/SLOF/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/BaseTools/Source/C/BrotliCompress/brotli/LICENSE": [
+          "share/licenses/qemu/roms/edk2/BaseTools/Source/C/BrotliCompress/brotli/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/CryptoPkg/Library/MbedTlsLib/mbedtls/LICENSE": [
+          "share/licenses/qemu/roms/edk2/CryptoPkg/Library/MbedTlsLib/mbedtls/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/CryptoPkg/Library/OpensslLib/openssl/LICENSE.txt": [
+          "share/licenses/qemu/roms/edk2/CryptoPkg/Library/OpensslLib/openssl/LICENSE.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/CryptoPkg/Library/OpensslLib/openssl/external/perl/Text-Template-1.56/LICENSE": [
+          "share/licenses/qemu/roms/edk2/CryptoPkg/Library/OpensslLib/openssl/external/perl/Text-Template-1.56/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/License-History.txt": [
+          "share/licenses/qemu/roms/edk2/License-History.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/License.txt": [
+          "share/licenses/qemu/roms/edk2/License.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/MdeModulePkg/Library/BrotliCustomDecompressLib/brotli/LICENSE": [
+          "share/licenses/qemu/roms/edk2/MdeModulePkg/Library/BrotliCustomDecompressLib/brotli/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/MdeModulePkg/Universal/RegularExpressionDxe/oniguruma/COPYING": [
+          "share/licenses/qemu/roms/edk2/MdeModulePkg/Universal/RegularExpressionDxe/oniguruma/COPYING"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/MdePkg/Library/MipiSysTLib/mipisyst/LICENSE": [
+          "share/licenses/qemu/roms/edk2/MdePkg/Library/MipiSysTLib/mipisyst/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/MdePkg/Library/MipiSysTLib/mipisyst/library/doxygen/License.md": [
+          "share/licenses/qemu/roms/edk2/MdePkg/Library/MipiSysTLib/mipisyst/library/doxygen/License.md"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/OvmfPkg/Bhyve/License.txt": [
+          "share/licenses/qemu/roms/edk2/OvmfPkg/Bhyve/License.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/OvmfPkg/License.txt": [
+          "share/licenses/qemu/roms/edk2/OvmfPkg/License.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/RedfishPkg/Library/JsonLib/jansson/LICENSE": [
+          "share/licenses/qemu/roms/edk2/RedfishPkg/Library/JsonLib/jansson/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/SecurityPkg/DeviceSecurity/SpdmLib/libspdm/LICENSE.md": [
+          "share/licenses/qemu/roms/edk2/SecurityPkg/DeviceSecurity/SpdmLib/libspdm/LICENSE.md"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/TcgTpmPkg/Library/TpmLib/TPM/LICENSE": [
+          "share/licenses/qemu/roms/edk2/TcgTpmPkg/Library/TpmLib/TPM/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/CmockaLib/cmocka/COPYING": [
+          "share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/CmockaLib/cmocka/COPYING"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/CmockaLib/cmocka/cmake/Modules/COPYING-CMAKE-SCRIPTS": [
+          "share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/CmockaLib/cmocka/cmake/Modules/COPYING-CMAKE-SCRIPTS"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/CmockaLib/cmocka/doc/that_style/LICENSE": [
+          "share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/CmockaLib/cmocka/doc/that_style/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/GoogleTestLib/googletest/LICENSE": [
+          "share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/GoogleTestLib/googletest/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/SubhookLib/subhook/LICENSE.txt": [
+          "share/licenses/qemu/roms/edk2/UnitTestFrameworkPkg/Library/SubhookLib/subhook/LICENSE.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/hexagon-hypervisor/LICENSE.txt": [
+          "share/licenses/qemu/roms/hexagon-hypervisor/LICENSE.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/ipxe/COPYING": [
+          "share/licenses/qemu/roms/ipxe/COPYING"
+        ],
+        "ucrt64/share/licenses/qemu/roms/ipxe/COPYING.GPLv2": [
+          "share/licenses/qemu/roms/ipxe/COPYING.GPLv2"
+        ],
+        "ucrt64/share/licenses/qemu/roms/ipxe/COPYING.UBDL": [
+          "share/licenses/qemu/roms/ipxe/COPYING.UBDL"
+        ],
+        "ucrt64/share/licenses/qemu/roms/openbios/COPYING": [
+          "share/licenses/qemu/roms/openbios/COPYING"
+        ],
+        "ucrt64/share/licenses/qemu/roms/openbios/Documentation/kernel/COPYING": [
+          "share/licenses/qemu/roms/openbios/Documentation/kernel/COPYING"
+        ],
+        "ucrt64/share/licenses/qemu/roms/openbios/utils/devbios/COPYING": [
+          "share/licenses/qemu/roms/openbios/utils/devbios/COPYING"
+        ],
+        "ucrt64/share/licenses/qemu/roms/opensbi/COPYING.BSD": [
+          "share/licenses/qemu/roms/opensbi/COPYING.BSD"
+        ],
+        "ucrt64/share/licenses/qemu/roms/opensbi/scripts/Kconfiglib/LICENSE.txt": [
+          "share/licenses/qemu/roms/opensbi/scripts/Kconfiglib/LICENSE.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/qboot/LICENSE": [
+          "share/licenses/qemu/roms/qboot/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/qemu-palcode/COPYING": [
+          "share/licenses/qemu/roms/qemu-palcode/COPYING"
+        ],
+        "ucrt64/share/licenses/qemu/roms/seabios-hppa/COPYING": [
+          "share/licenses/qemu/roms/seabios-hppa/COPYING"
+        ],
+        "ucrt64/share/licenses/qemu/roms/seabios-hppa/COPYING.LESSER": [
+          "share/licenses/qemu/roms/seabios-hppa/COPYING.LESSER"
+        ],
+        "ucrt64/share/licenses/qemu/roms/seabios/COPYING": [
+          "share/licenses/qemu/roms/seabios/COPYING"
+        ],
+        "ucrt64/share/licenses/qemu/roms/seabios/COPYING.LESSER": [
+          "share/licenses/qemu/roms/seabios/COPYING.LESSER"
+        ],
+        "ucrt64/share/licenses/qemu/roms/skiboot/ccan/array_size/LICENSE": [
+          "share/licenses/qemu/roms/skiboot/ccan/array_size/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/skiboot/ccan/build_assert/LICENSE": [
+          "share/licenses/qemu/roms/skiboot/ccan/build_assert/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/skiboot/ccan/check_type/LICENSE": [
+          "share/licenses/qemu/roms/skiboot/ccan/check_type/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/skiboot/ccan/container_of/LICENSE": [
+          "share/licenses/qemu/roms/skiboot/ccan/container_of/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/skiboot/ccan/endian/LICENSE": [
+          "share/licenses/qemu/roms/skiboot/ccan/endian/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/skiboot/ccan/heap/LICENSE": [
+          "share/licenses/qemu/roms/skiboot/ccan/heap/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/skiboot/ccan/list/LICENSE": [
+          "share/licenses/qemu/roms/skiboot/ccan/list/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/skiboot/ccan/short_types/LICENSE": [
+          "share/licenses/qemu/roms/skiboot/ccan/short_types/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/skiboot/ccan/str/LICENSE": [
+          "share/licenses/qemu/roms/skiboot/ccan/str/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/skiboot/libmctp/LICENSE": [
+          "share/licenses/qemu/roms/skiboot/libmctp/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/skiboot/libstb/crypto/mbedtls/LICENSE": [
+          "share/licenses/qemu/roms/skiboot/libstb/crypto/mbedtls/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot-sam460ex/Licenses/Exceptions": [
+          "share/licenses/qemu/roms/u-boot-sam460ex/Licenses/Exceptions"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot-sam460ex/Licenses/README": [
+          "share/licenses/qemu/roms/u-boot-sam460ex/Licenses/README"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot-sam460ex/Licenses/gpl-2.0.txt": [
+          "share/licenses/qemu/roms/u-boot-sam460ex/Licenses/gpl-2.0.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot-sam460ex/board/ACube/bios_emulator/scitech/src/x86emu/LICENSE": [
+          "share/licenses/qemu/roms/u-boot-sam460ex/board/ACube/bios_emulator/scitech/src/x86emu/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot-sam460ex/lib/lzma/license.txt": [
+          "share/licenses/qemu/roms/u-boot-sam460ex/lib/lzma/license.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/Exceptions": [
+          "share/licenses/qemu/roms/u-boot/Licenses/Exceptions"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/OFL.txt": [
+          "share/licenses/qemu/roms/u-boot/Licenses/OFL.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/README": [
+          "share/licenses/qemu/roms/u-boot/Licenses/README"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/bsd-2-clause.txt": [
+          "share/licenses/qemu/roms/u-boot/Licenses/bsd-2-clause.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/bsd-3-clause.txt": [
+          "share/licenses/qemu/roms/u-boot/Licenses/bsd-3-clause.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/eCos-2.0.txt": [
+          "share/licenses/qemu/roms/u-boot/Licenses/eCos-2.0.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/gpl-2.0.txt": [
+          "share/licenses/qemu/roms/u-boot/Licenses/gpl-2.0.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/ibm-pibs.txt": [
+          "share/licenses/qemu/roms/u-boot/Licenses/ibm-pibs.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/isc.txt": [
+          "share/licenses/qemu/roms/u-boot/Licenses/isc.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/lgpl-2.0.txt": [
+          "share/licenses/qemu/roms/u-boot/Licenses/lgpl-2.0.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/lgpl-2.1.txt": [
+          "share/licenses/qemu/roms/u-boot/Licenses/lgpl-2.1.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/mit.txt": [
+          "share/licenses/qemu/roms/u-boot/Licenses/mit.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/r8a779x_usb3.txt": [
+          "share/licenses/qemu/roms/u-boot/Licenses/r8a779x_usb3.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/Licenses/x11.txt": [
+          "share/licenses/qemu/roms/u-boot/Licenses/x11.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/u-boot/lib/lzma/license.txt": [
+          "share/licenses/qemu/roms/u-boot/lib/lzma/license.txt"
+        ],
+        "ucrt64/share/licenses/qemu/roms/vbootrom/LICENSE": [
+          "share/licenses/qemu/roms/vbootrom/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/subprojects/berkeley-softfloat-3/COPYING.txt": [
+          "share/licenses/qemu/subprojects/berkeley-softfloat-3/COPYING.txt"
+        ],
+        "ucrt64/share/licenses/qemu/subprojects/berkeley-testfloat-3/COPYING.txt": [
+          "share/licenses/qemu/subprojects/berkeley-testfloat-3/COPYING.txt"
+        ],
+        "ucrt64/share/licenses/qemu/subprojects/keycodemapdb/LICENSE.BSD": [
+          "share/licenses/qemu/subprojects/keycodemapdb/LICENSE.BSD"
+        ],
+        "ucrt64/share/licenses/qemu/subprojects/keycodemapdb/LICENSE.GPL2": [
+          "share/licenses/qemu/subprojects/keycodemapdb/LICENSE.GPL2"
+        ],
+        "ucrt64/share/licenses/qemu/subprojects/libvfio-user/LICENSE": [
+          "share/licenses/qemu/subprojects/libvfio-user/LICENSE"
+        ],
+        "ucrt64/share/licenses/qemu/tests/lcitool/libvirt-ci/COPYING": [
+          "share/licenses/qemu/tests/lcitool/libvirt-ci/COPYING"
+        ],
+        "ucrt64/share/licenses/qemu/tests/uefi-test-tools/LICENSE": [
+          "share/licenses/qemu/tests/uefi-test-tools/LICENSE"
+        ]
+      },
+      "sha256": "30bc33b956167053aa86cc137137d3562301f380989a47763ad97481b52aaa28",
+      "size": 9531191,
+      "source": "mingw-w64-qemu-11.2.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-qemu-image-util-11.2.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/qemu-img.exe": [
+          "qemu-img.exe"
+        ]
+      },
+      "sha256": "310e9ca84d22f90e8b47e43ed8c7e8eb9977955d15affdfbb99a9fad3269f8f2",
+      "size": 882756,
+      "source": "mingw-w64-qemu-11.2.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-rav1e-0.8.1-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/librav1e.dll": [
+          "librav1e.dll"
+        ],
+        "ucrt64/share/licenses/rav1e/LICENSE": [
+          "share/licenses/rav1e/LICENSE"
+        ],
+        "ucrt64/share/licenses/rav1e/PATENTS": [
+          "share/licenses/rav1e/PATENTS"
+        ]
+      },
+      "sha256": "00a03a734f96f66405ad79bae2ffb1c5cf2b050ef90a4ffa508ddbfdb64c0fb1",
+      "size": 2450140,
+      "source": "mingw-w64-rav1e-0.8.1-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-sdl2-compat-2.32.76-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/SDL2.dll": [
+          "SDL2.dll"
+        ],
+        "ucrt64/share/licenses/sdl2-compat/LICENSE.txt": [
+          "share/licenses/sdl2-compat/LICENSE.txt"
+        ]
+      },
+      "sha256": "680a43d259d4415856ea6798104d3da511038d34ff52dfafb09119882a4927f0",
+      "size": 2866088,
+      "source": "mingw-w64-sdl2-compat-2.32.76-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-sdl2-image-2.8.12-3-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/SDL2_image.dll": [
+          "SDL2_image.dll"
+        ],
+        "ucrt64/share/licenses/SDL2_image/LICENSE.txt": [
+          "share/licenses/SDL2_image/LICENSE.txt"
+        ]
+      },
+      "sha256": "a1f0fef885b8b30c45796e1cfcfe77ba6778e33b32cbf082bcc41378977c11b1",
+      "size": 113124,
+      "source": "mingw-w64-sdl2-image-2.8.12-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-sdl3-3.4.22-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/SDL3.dll": [
+          "SDL3.dll"
+        ],
+        "ucrt64/share/licenses/SDL3/LICENSE.txt": [
+          "share/licenses/SDL3/LICENSE.txt"
+        ]
+      },
+      "sha256": "88f52d2cee6fd5aaa91a3389ba974e0fe089005d5f8bd36867997ca59f1cfa81",
+      "size": 2498338,
+      "source": "mingw-w64-sdl3-3.4.22-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-snappy-1.3.1-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libsnappy.dll": [
+          "libsnappy.dll"
+        ]
+      },
+      "sha256": "a4037212ff1e8a4c12af0b7b5443d3abb46ca7e30849a45160db90add74b54c8",
+      "size": 50623,
+      "source": "mingw-w64-snappy-1.3.1-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-spice-0.16.0-7-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libspice-server-1.dll": [
+          "libspice-server-1.dll"
+        ],
+        "ucrt64/share/licenses/spice/COPYING": [
+          "share/licenses/spice/COPYING"
+        ]
+      },
+      "sha256": "35aa202c5862c24fbbbcfe6b824b2fe68790f0b730397189fea2eddcbf11cb0e",
+      "size": 696872,
+      "source": "mingw-w64-spice-0.16.0-7.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-spirv-tools-3~1.4.370.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libSPIRV-Tools.dll": [
+          "libSPIRV-Tools.dll"
+        ],
+        "ucrt64/share/licenses/spirv-tools/LICENSE": [
+          "share/licenses/spirv-tools/LICENSE"
+        ]
+      },
+      "sha256": "84c13704bb9961326b32bbbf011c1d2288ac6b649ad28368eff44e88143f0450",
+      "size": 6123748,
+      "source": "mingw-w64-spirv-tools-3~1.4.370.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-svt-av1-4.3.1-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libSvtAv1Enc-4.dll": [
+          "libSvtAv1Enc-4.dll"
+        ],
+        "ucrt64/share/licenses/svt-av1/LICENSE": [
+          "share/licenses/svt-av1/LICENSE"
+        ],
+        "ucrt64/share/licenses/svt-av1/PATENTS.md": [
+          "share/licenses/svt-av1/PATENTS.md"
+        ]
+      },
+      "sha256": "ee06ad6b0d5bd4539ed7404fb2adb307e8323e50cb2387d33bb394268945335d",
+      "size": 7328491,
+      "source": "mingw-w64-svt-av1-4.3.1-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-usbredir-0.15.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libusbredirparser-1.dll": [
+          "libusbredirparser-1.dll"
+        ],
+        "ucrt64/share/licenses/usbredir/COPYING": [
+          "share/licenses/usbredir/COPYING"
+        ],
+        "ucrt64/share/licenses/usbredir/COPYING.LIB": [
+          "share/licenses/usbredir/COPYING.LIB"
+        ]
+      },
+      "sha256": "4ea6fb15a6902bb86ab0f190789408cffad53ff308eeb70e29dfffe2742ecddf",
+      "size": 80322,
+      "source": "mingw-w64-usbredir-0.15.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-virglrenderer-1.3.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libvirglrenderer-1.dll": [
+          "libvirglrenderer-1.dll"
+        ],
+        "ucrt64/share/licenses/virglrenderer/COPYING": [
+          "share/licenses/virglrenderer/COPYING"
+        ]
+      },
+      "sha256": "a3fa9f88cb49f769bfc1129276ad2a73bcc2f76972e4bb7e6ad32be2c40eaefb",
+      "size": 453722,
+      "source": "mingw-w64-virglrenderer-1.3.0-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-xz-5.8.5-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/liblzma-5.dll": [
+          "liblzma-5.dll"
+        ],
+        "ucrt64/share/licenses/xz/COPYING": [
+          "share/licenses/xz/COPYING"
+        ],
+        "ucrt64/share/licenses/xz/COPYING.0BSD": [
+          "share/licenses/xz/COPYING.0BSD"
+        ],
+        "ucrt64/share/licenses/xz/COPYING.GPLv2": [
+          "share/licenses/xz/COPYING.GPLv2"
+        ],
+        "ucrt64/share/licenses/xz/COPYING.GPLv3": [
+          "share/licenses/xz/COPYING.GPLv3"
+        ],
+        "ucrt64/share/licenses/xz/COPYING.LGPLv2.1": [
+          "share/licenses/xz/COPYING.LGPLv2.1"
+        ]
+      },
+      "sha256": "7e4c5483916e2e8419c0804a570ddc1cf1e437f4ec88e245d8c4ebad8e30102d",
+      "size": 1136875,
+      "source": "mingw-w64-xz-5.8.5-1.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-zlib-1.4-3-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libz-1.dll": [
+          "libz-1.dll"
+        ],
+        "ucrt64/bin/zlib1.dll": [
+          "zlib1.dll"
+        ],
+        "ucrt64/share/licenses/zlib/LICENSE": [
+          "share/licenses/zlib/LICENSE"
+        ]
+      },
+      "sha256": "6fdf77245cf360cb487e5494178092fc6108fdc6271f8c058af84cf679be9356",
+      "size": 924740,
+      "source": "mingw-w64-zlib-1.4-3.src.tar.zst"
+    },
+    "mingw-w64-ucrt-x86_64-zstd-1.6.0-1-any.pkg.tar.zst": {
+      "members": {
+        "ucrt64/bin/libzstd.dll": [
+          "libzstd.dll"
+        ],
+        "ucrt64/share/licenses/zstd/LICENSE": [
+          "share/licenses/zstd/LICENSE"
+        ]
+      },
+      "sha256": "d3595d9ea9f2f8dc40c497c7386a4a666479833d9b46cc3a4ea8b70cf524e0e5",
+      "size": 564732,
+      "source": "mingw-w64-zstd-1.6.0-1.src.tar.zst"
+    }
+  },
+  "sources": {
+    "mingw-w64-aom-3.15.3-1.src.tar.zst": {
+      "sha256": "a5f213d508c47c0bf0ccd013fd338614d69e8c7610e54d2e06e616ecb340d1c8",
+      "size": 6617786
+    },
+    "mingw-w64-at-spi2-core-2.62.2-1.src.tar.zst": {
+      "sha256": "cc3a8ac372096bc7a27562fe263cedde6813ac0e09d7757390c21eeb6c671d67",
+      "size": 603776
+    },
+    "mingw-w64-binutils-2.47-5.src.tar.zst": {
+      "sha256": "5f10eb00dfc826f85ccd086cc7f23400a14f69ba148d8e24b2baf81e50a0078e",
+      "size": 39012676
+    },
+    "mingw-w64-brotli-1.2.1-2.src.tar.zst": {
+      "sha256": "44b8240951571f703c4429b4742374dc4eb389f94351cc223efa8edd56deb304",
+      "size": 650471
+    },
+    "mingw-w64-bzip2-1.0.8-4.src.tar.zst": {
+      "sha256": "fd9360917314d1cbccb3cb15ed8450d1e56b8a9f733b606504aba52c52159e54",
+      "size": 818825
+    },
+    "mingw-w64-ca-certificates-20261123-2.src.tar.zst": {
+      "sha256": "51890ffabbc0c53ad42514bb53e37b5c357e493d2f974a116dfe56d68a5ee046",
+      "size": 281122
+    },
+    "mingw-w64-cairo-1.18.6-2.src.tar.zst": {
+      "sha256": "ff7124c2155b1169fe102a1dcba1cd7a21f69dace3adf88f1dd8f85ef7ad1e19",
+      "size": 32721088
+    },
+    "mingw-w64-capstone-5.0.9-1.src.tar.zst": {
+      "sha256": "adbb8f9cfef2b5f5eb65493a9de5eb2be9b6627b36c433ac1f82076357a9e938",
+      "size": 7527330
+    },
+    "mingw-w64-crt-14.0.0.r777.g38da246f8-2.src.tar.zst": {
+      "sha256": "21652f591b9a7230b89ff0635c86eb0c9fabb90fef31527325ccea2f357b5566",
+      "size": 64539214
+    },
+    "mingw-w64-curl-8.24.0-1.src.tar.zst": {
+      "sha256": "d018d9caf82229399e57e1e1abf685b37ce8196619667e0502e7ab9d34ade5ed",
+      "size": 3057319
+    },
+    "mingw-w64-cyrus-sasl-2.1.28-9.src.tar.zst": {
+      "sha256": "6c04215136991b6f1878d6726b1e05c880ab3f7d72b62c6bce5841d5a2df4faf",
+      "size": 3716396
+    },
+    "mingw-w64-dav1d-1.5.5-1.src.tar.zst": {
+      "sha256": "6d1b95af045758d4266ed0accd97a1822b12dd98ed9df1fb5ae19f07c0fb18e5",
+      "size": 1053707
+    },
+    "mingw-w64-db-6.2.32-1.src.tar.zst": {
+      "sha256": "66841fc522f62e6f36631f3e21f9b007a058553cc69f0841dac21598ea2607df",
+      "size": 44427684
+    },
+    "mingw-w64-dtc-1.8.1-2.src.tar.zst": {
+      "sha256": "ae1493a0d0d191f69984e9dcc1bb6ec468ebe03a8aaac27c096f77b21226c3cc",
+      "size": 230381
+    },
+    "mingw-w64-expat-2.11.0-1.src.tar.zst": {
+      "sha256": "afc302f73fc25cde665ba49ab43f266d7943a86f57016bb7ac52e42548aca8ec",
+      "size": 562497
+    },
+    "mingw-w64-fontconfig-2.18.4-1.src.tar.zst": {
+      "sha256": "7168fb268671f92ab62864302aaec737c93dbeff514509c31dbff38a717745b6",
+      "size": 669472
+    },
+    "mingw-w64-freetype-2.15.0-1.src.tar.zst": {
+      "sha256": "2f09c60b72bd249642d055aa5a34edf2577392e592415f3f4730dd37990b47ad",
+      "size": 2720468
+    },
+    "mingw-w64-fribidi-1.0.18-1.src.tar.zst": {
+      "sha256": "7cd0b6290516a7d61b1508d79c18d2661170a0e3189582ded99bd9879cc159b2",
+      "size": 1224214
+    },
+    "mingw-w64-gcc-16.2.0-7.src.tar.zst": {
+      "sha256": "bdd1b2cd820cd67d38b42a174180bdd589b80b97af1a8b042d6c4da9176bac93",
+      "size": 107231432
+    },
+    "mingw-w64-gdk-pixbuf2-2.44.8-1.src.tar.zst": {
+      "sha256": "fb6637834e846c35879df9c137f8fc8da2174377657d88c64eb4676a7342e9ab",
+      "size": 6041939
+    },
+    "mingw-w64-gettext-1.0-1.src.tar.zst": {
+      "sha256": "cca0d0c8f60353faccc5ad40405240014e4a7ccc8b1c6ca9f4626aef3097d26e",
+      "size": 10267655
+    },
+    "mingw-w64-glib2-2.90.3-1.src.tar.zst": {
+      "sha256": "36e77695c1eae8ea6c507b4121004e040c1adc754f5965e3a051b6da84dd86b4",
+      "size": 5883056
+    },
+    "mingw-w64-gmp-6.3.0-3.src.tar.zst": {
+      "sha256": "b6c3b65a1d7139fd143b1bc5dd210e59cf5ec8b846692a044732bddfcfe24770",
+      "size": 2097857
+    },
+    "mingw-w64-gnutls-3.8.14-1.src.tar.zst": {
+      "sha256": "2e72998f38e4a41b4e46f8c74dc3129e888a38b5f7dd7fa1d3e96fbbbe62ac94",
+      "size": 7379950
+    },
+    "mingw-w64-graphite2-1.3.15-1.src.tar.zst": {
+      "sha256": "eb76ce274c68ea6bad0883144c21e44a803ec94fed9dc0f6584feb0a8415a1d6",
+      "size": 13317053
+    },
+    "mingw-w64-gst-plugins-base-1.28.10-1.src.tar.zst": {
+      "sha256": "099060a119766d7c4e0ebc6a3def380f600cb3302794173b43086109bd04bd65",
+      "size": 2596750
+    },
+    "mingw-w64-gstreamer-1.28.10-1.src.tar.zst": {
+      "sha256": "0212a254be77fec297feb34383577b40cf3bc7365b185feeb37e2c2998f3cc65",
+      "size": 1985362
+    },
+    "mingw-w64-gtk3-3.24.52-1.src.tar.zst": {
+      "sha256": "b87574f9f86e5afd18dca456e951062f8ade1d2d6b7cd1c0489738b892a24b09",
+      "size": 13583458
+    },
+    "mingw-w64-harfbuzz-15.2.0-2.src.tar.zst": {
+      "sha256": "a5ff55d653dd78984b9db8d9bbd970909588d349985b0f18a34d2bcff1331640",
+      "size": 20769260
+    },
+    "mingw-w64-headers-14.0.0.r777.g38da246f8-2.src.tar.zst": {
+      "sha256": "3808ed566c0e73b7958ceab07e540d28395c512bbf8d295ea1b25b7ce93e2331",
+      "size": 64563374
+    },
+    "mingw-w64-highway-1.4.0-3.src.tar.zst": {
+      "sha256": "ce2cbf7c1c2af92796a35250a3e3e5669968446656dc78b278d89ac650ed14bb",
+      "size": 3691338
+    },
+    "mingw-w64-isl-0.28-1.src.tar.zst": {
+      "sha256": "889246cdeb8b3f731010b2c63edc16ee75a7a0e7336d267fa071710d11751b05",
+      "size": 1944224
+    },
+    "mingw-w64-jack2-1.9.22-4.src.tar.zst": {
+      "sha256": "7faa384d56aec8a232b411b64525e2b3f61a7b342197b69dd19a5f49b7c48779",
+      "size": 937767
+    },
+    "mingw-w64-jbigkit-2.2-1.src.tar.zst": {
+      "sha256": "e178cb1bc49ff50d9a8d4040b61f9a4784baf0b25618e8a3a03c09b83f42c0cb",
+      "size": 444421
+    },
+    "mingw-w64-lcms2-2.20-1.src.tar.zst": {
+      "sha256": "bd64f180388f8389be37b6c1191b8f8d4d624affed963fc453c0fe2a3700d942",
+      "size": 5456512
+    },
+    "mingw-w64-lerc-4.3.1-1.src.tar.zst": {
+      "sha256": "b85a1351c54c9611e7ffe437ea5bd89e103f35335759b56f8eda4d72cadc1796",
+      "size": 4063850
+    },
+    "mingw-w64-libavif-1.4.2-2.src.tar.zst": {
+      "sha256": "ebe5d255562aa6f4d4eb755b12969e7811fe70011bd266bfbf6f26b01303cd6d",
+      "size": 14473678
+    },
+    "mingw-w64-libcacard-2.8.2-1.src.tar.zst": {
+      "sha256": "5ac9cb049bdee727fa545f3ab3a0bd5f7999fcc3480dc1196c02e5cbf734fd31",
+      "size": 415293
+    },
+    "mingw-w64-libdatrie-0.2.14-1.src.tar.zst": {
+      "sha256": "da58ca439051a8cfb1d7f15cdd82af104e1ea1eeefdb090e608d2305a747df7d",
+      "size": 327473
+    },
+    "mingw-w64-libdeflate-1.27-1.src.tar.zst": {
+      "sha256": "e876e2f3e00b852e4516db6cf7f83c8c314de98c55c8d90c9d449bbdf35a1912",
+      "size": 243776
+    },
+    "mingw-w64-libepoxy-1.5.10-7.src.tar.zst": {
+      "sha256": "b3d06dba3c24d3396a4b0c8b853855b5c0acd3872bb8fa8333d0ce07685197f6",
+      "size": 334205
+    },
+    "mingw-w64-libffi-3.8.3-1.src.tar.zst": {
+      "sha256": "3739a70984138b1c3e87672d43320de2d7363f89f6d857c1fdf51786f7f64e42",
+      "size": 1776975
+    },
+    "mingw-w64-libiconv-1.19.1-1.src.tar.zst": {
+      "sha256": "ed46bb1b524ad9bd9d843091bf7b18ab23e5cd21fef6de743c8c943bdc11dabe",
+      "size": 5104269
+    },
+    "mingw-w64-libidn2-2.3.8-5.src.tar.zst": {
+      "sha256": "0d8c964fc0a203bd982070c736e0fad9ca53db409c95e215b907f8a384d2e3ec",
+      "size": 2147264
+    },
+    "mingw-w64-libjpeg-turbo-3.2.2-1.src.tar.zst": {
+      "sha256": "b2726e49b7dec8a57767b13e1e2787d97097ff1a86bb0f2cf67b0bc2542f6c3a",
+      "size": 2564655
+    },
+    "mingw-w64-libjxl-0.13.0-1.src.tar.zst": {
+      "sha256": "5577890f3ca710db4fddad191c1a9673f82fbb57ddd3cabc0056b3a26b912bea",
+      "size": 1736970
+    },
+    "mingw-w64-libnfs-6.0.2-1.src.tar.zst": {
+      "sha256": "c06392d4fce2cd2daa9deaf1fa20dc0da91c01544203a48ce99fc3b1cbf5688e",
+      "size": 340411
+    },
+    "mingw-w64-libpng-1.6.59-2.src.tar.zst": {
+      "sha256": "7f7c029d119427fe7b36be8a79228f831062bedadee1f49c9e0919fe6d7a459a",
+      "size": 1611367
+    },
+    "mingw-w64-libpsl-0.23.3-1.src.tar.zst": {
+      "sha256": "be6c1c3e87945fbd2b2cc0df57a00410540fb2cea435968c82b67fa2ccc7b528",
+      "size": 7191181
+    },
+    "mingw-w64-libslirp-4.9.8-1.src.tar.zst": {
+      "sha256": "47cea699cb452c1de4167f855f43c913350e56e4530912c6bd0c6cd112c637c0",
+      "size": 142848
+    },
+    "mingw-w64-libssh-0.12.2-2.src.tar.zst": {
+      "sha256": "e2c0bb2713326729e301333e6203dee061bfae4e36be02e04d774939dcea251a",
+      "size": 762649
+    },
+    "mingw-w64-libssh2-1.11.1-4.src.tar.zst": {
+      "sha256": "454e838ede47a28229f32ec41f0a95ad39c328b4a1ca4ddd9af418a2200652c7",
+      "size": 1094642
+    },
+    "mingw-w64-libsystre-1.0.2-3.src.tar.zst": {
+      "sha256": "8c70a595f20ba799c226e298cbcb1ca347b1ab1537ce56dca4509e79caa8d90c",
+      "size": 3174
+    },
+    "mingw-w64-libtasn1-4.21.0-2.src.tar.zst": {
+      "sha256": "05f997ad59b7416a575be33e7cd5b1a1d0d46b4cb2872fc1eb4ce5eaf92ec324",
+      "size": 1732412
+    },
+    "mingw-w64-libthai-0.1.30-1.src.tar.zst": {
+      "sha256": "e4f8d840fca132eb47aed311fc2c36dc59604b9ecd0aa310161b9d1e2cee4d03",
+      "size": 438909
+    },
+    "mingw-w64-libtiff-4.7.2-2.src.tar.zst": {
+      "sha256": "a4d55d313764640aaa2ba7b4b377af855877d31fe6fa040d63dc3647cc45622d",
+      "size": 4077318
+    },
+    "mingw-w64-libtre-0.9.0-2.src.tar.zst": {
+      "sha256": "57ee4f3b992e4ebe9b43fc8b5a0a66000ee40defc1089b727799330778344301",
+      "size": 840641
+    },
+    "mingw-w64-libunistring-1.5-1.src.tar.zst": {
+      "sha256": "fb3b29814966cc85ae2e44a4e66f59336d38fa597f3262de960d20e3984756ea",
+      "size": 4869845
+    },
+    "mingw-w64-libusb-1.0.30-1.src.tar.zst": {
+      "sha256": "e1052bbff0fe7a7ce25b847ca5f69d7ecafe1c644a3d07f971e770c3a44724f6",
+      "size": 656634
+    },
+    "mingw-w64-libwebp-1.6.0-1.src.tar.zst": {
+      "sha256": "c8c63f98e018a7595d22e8a3e65b7caf83345fed666866a6e67d153b16f48141",
+      "size": 2589761
+    },
+    "mingw-w64-libxml2-2.15.4-3.src.tar.zst": {
+      "sha256": "a92f2956c25bf7250bb0271dad267fdc142d7c46b932664497c381f68136bba2",
+      "size": 3805883
+    },
+    "mingw-w64-libyuv-1924.r2921.644251f25-2.src.tar.zst": {
+      "sha256": "8a257b0b4e1065361de218c098f7df962245d8a5877576dcd0cddf8705f9ec68",
+      "size": 57193345
+    },
+    "mingw-w64-llvm-23.1.8-1.src.tar.zst": {
+      "sha256": "e5088ed7914b69d021d9906fa32f69e62d05753a28df1feb84cfc87de945316b",
+      "size": 179166847
+    },
+    "mingw-w64-lz4-1.11.1-3.src.tar.zst": {
+      "sha256": "e2cf26dbb3163198e0dc24966fc8ab1b7265ed052256675931a9f961da17d512",
+      "size": 556285
+    },
+    "mingw-w64-lzo2-2.10-3.src.tar.zst": {
+      "sha256": "b26fd2e44589ca9af78921d429404f7d0e7738a1b67ad18e11cd1025bc466176",
+      "size": 599995
+    },
+    "mingw-w64-mesa-26.3.2-1.src.tar.zst": {
+      "sha256": "fe2e3b0c78cd724b57100575908a37a8653733076d4c600b07b230038f1f4a64",
+      "size": 91738700
+    },
+    "mingw-w64-mpc-1.4.1-1.src.tar.zst": {
+      "sha256": "655ed4227108f08f129a0900850ab16330c2e2ad45105900d4327f036ace3a5f",
+      "size": 533531
+    },
+    "mingw-w64-mpfr-4.2.2-4.src.tar.zst": {
+      "sha256": "9df2d1fc4a7b413f4242bdc0fd7b82e6d785227d67aa8507edf6e25b6a60d2ad",
+      "size": 1509619
+    },
+    "mingw-w64-ncurses-6.6-5.src.tar.zst": {
+      "sha256": "add9f687692e06d1570e5bf570ed3aa464047b7845fb958712d09042a8e80f1e",
+      "size": 3786266
+    },
+    "mingw-w64-nettle-4.0-1.src.tar.zst": {
+      "sha256": "453187e86139bce3c5b94542cc709ead7f523f0fc33ce4cc2b8fe9d5a9719cdd",
+      "size": 2630115
+    },
+    "mingw-w64-nghttp2-1.71.0-1.src.tar.zst": {
+      "sha256": "6a68db57bd52eb46c5710af2edf25fef301a8a5a8ce808347cc9d916012ed47f",
+      "size": 1998079
+    },
+    "mingw-w64-nghttp3-1.19.0-1.src.tar.zst": {
+      "sha256": "3520379c8c2a8c9a9414cfb6f857b50c0d5e0c8917745b5554f04db52da5ab93",
+      "size": 421839
+    },
+    "mingw-w64-ngtcp2-1.26.0-3.src.tar.zst": {
+      "sha256": "9153878c349e12826645f8500cd43c3c63a61e01d8696e5c5bf61691f3987dbd",
+      "size": 737188
+    },
+    "mingw-w64-nspr-4.41-1.src.tar.zst": {
+      "sha256": "d38fbac0b27414840cd86d8f693a3798faa13d843a6c1cb044d29988ce832344",
+      "size": 1019332
+    },
+    "mingw-w64-nss-3.135-1.src.tar.zst": {
+      "sha256": "bca62e892b405ddb13588fa78703437c973d877681cdd2d67011a6963d853494",
+      "size": 87715456
+    },
+    "mingw-w64-openssl-4.1.1-3.src.tar.zst": {
+      "sha256": "cdbbfa5700321b894940e6c1c6f7d4012fa872f180b8b12cf18bbeaec595d366",
+      "size": 55874851
+    },
+    "mingw-w64-opus-1.6.1-2.src.tar.zst": {
+      "sha256": "65af241b547b36a0b1b07561b41f35ea6f8825712a22707005b9e783bd9afc72",
+      "size": 10473017
+    },
+    "mingw-w64-orc-0.4.44-1.src.tar.zst": {
+      "sha256": "06fab88f8411649e216a0834ef347c006436ae153a221a67b1f5cd455bd16278",
+      "size": 318921
+    },
+    "mingw-w64-p11-kit-0.26.6-1.src.tar.zst": {
+      "sha256": "88422fd04de790924798e82133e56dc6731b29d785f4e694b7a086d50f7c6ae2",
+      "size": 1161380
+    },
+    "mingw-w64-pango-1.59.0-1.src.tar.zst": {
+      "sha256": "99421bcb6c201325352833da83685fb94ffcab52073646ba9fcdb060ef808e31",
+      "size": 1937704
+    },
+    "mingw-w64-pcre2-10.50-2.src.tar.zst": {
+      "sha256": "b0f7d8e35e348dae41eca74ac31b98cf68eac55393c594ed1cd812710d57d9cc",
+      "size": 2580247
+    },
+    "mingw-w64-pixman-0.46.4-3.src.tar.zst": {
+      "sha256": "2661cb135a6448f6d594e4642a643b2dec6fa0d773ac046aa786987a719160ed",
+      "size": 662111
+    },
+    "mingw-w64-qemu-11.2.0-1.src.tar.zst": {
+      "sha256": "eaab459785ea8d99e8f1c62ce73521c66e1184e9a2f5ed100e0cd1a09cc58d77",
+      "size": 183852582
+    },
+    "mingw-w64-rav1e-0.8.1-1.src.tar.zst": {
+      "sha256": "4a991f3a7d0e4ef23bc5e7eaae9ea0c83d16a18c48a3e621f1f3dfb10464b49d",
+      "size": 3033670
+    },
+    "mingw-w64-sdl2-compat-2.32.76-1.src.tar.zst": {
+      "sha256": "2c68e301a911852b5e4e27f3f2c7105615b5f2e0d976bfd2e19ccf7917e1fd92",
+      "size": 2778251
+    },
+    "mingw-w64-sdl2-image-2.8.12-3.src.tar.zst": {
+      "sha256": "5925009360ed119e95d4c6c171dedf58a42959c69ed255f127867e08de752472",
+      "size": 6832844
+    },
+    "mingw-w64-sdl3-3.4.22-1.src.tar.zst": {
+      "sha256": "90936f2f04e3050402783d3eea81d120dde1370df2784ae0cc0e2f210403c8ba",
+      "size": 15591150
+    },
+    "mingw-w64-snappy-1.3.1-1.src.tar.zst": {
+      "sha256": "fd5151722f18a5ba30758d296c8e6ce0b9429c8f926229ba8e43297643add23e",
+      "size": 1114597
+    },
+    "mingw-w64-spice-0.16.0-7.src.tar.zst": {
+      "sha256": "266a34a0f02da581309745688667fdc5636f6920962bdc86d6496bfa26491ce0",
+      "size": 1685949
+    },
+    "mingw-w64-spirv-tools-3~1.4.370.0-1.src.tar.zst": {
+      "sha256": "3077f8a82e78ff3930175fb7286c6dd5635406b3be0e9d98317ec63e388415ef",
+      "size": 3622702
+    },
+    "mingw-w64-svt-av1-4.3.1-1.src.tar.zst": {
+      "sha256": "c9f4258741fdc80575cc59be9f9b74095d77e9bb9501300dffea1c27db9c4c6d",
+      "size": 11290459
+    },
+    "mingw-w64-tzdata-2026f-1.src.tar.zst": {
+      "sha256": "755bf5b647580917d6b0ea72e56b1009fee7d4c1609d46667852cc4e8226913f",
+      "size": 695541
+    },
+    "mingw-w64-usbredir-0.15.0-1.src.tar.zst": {
+      "sha256": "2f3d9ee59258bcb277e68a52b42ea62ff3decd7effbfb2b38be0e403bfa95e33",
+      "size": 72485
+    },
+    "mingw-w64-virglrenderer-1.3.0-1.src.tar.zst": {
+      "sha256": "62441bf5542431c93579beccf0e19012b4d9f244244b562911b06190bdc18e0a",
+      "size": 906003
+    },
+    "mingw-w64-windows-default-manifest-20260815-1.src.tar.zst": {
+      "sha256": "bed6d206e13c6ef0149f59fb7ed0a20c8665b8f39297247aded467860830f954",
+      "size": 1973
+    },
+    "mingw-w64-winpthreads-14.0.0.r777.g38da246f8-2.src.tar.zst": {
+      "sha256": "7d9ae822487749732b49471da08490e239f3d690ff23faf6e18fe4faa5913c7a",
+      "size": 64561635
+    },
+    "mingw-w64-xz-5.8.5-1.src.tar.zst": {
+      "sha256": "6282f600288c6bcc476881abe892b47f3f8a5b17bec0f78eef4e17978a4935bc",
+      "size": 1681546
+    },
+    "mingw-w64-zlib-1.4-3.src.tar.zst": {
+      "sha256": "eb1622b2b3d51f1f9e9ad763a681338730a2a2b8c1adafdd4f3a5bd5388dca65",
+      "size": 1325610
+    },
+    "mingw-w64-zstd-1.6.0-1.src.tar.zst": {
+      "sha256": "cbb7c46ed61864321b58e272f7330d8c9926d19697d79398d24c91c05e8d459d",
+      "size": 2530643
+    }
+  }
+}

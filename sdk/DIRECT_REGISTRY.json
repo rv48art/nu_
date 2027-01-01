@@ -1,0 +1,37 @@
+{
+  "registry": {
+    "version": 2,
+    "commands": [
+      {
+        "id": 256,
+        "opcode": 128,
+        "name": "square",
+        "inputs": 1,
+        "outputs": 1
+      },
+      {
+        "id": 257,
+        "opcode": 129,
+        "name": "hypot",
+        "inputs": 2,
+        "outputs": 1
+      },
+      {
+        "id": 258,
+        "opcode": 130,
+        "name": "sum3",
+        "inputs": 3,
+        "outputs": 1
+      },
+      {
+        "id": 259,
+        "opcode": 131,
+        "name": "mean2",
+        "inputs": 2,
+        "outputs": 1
+      }
+    ],
+    "semantics": "numeric only; hypot and mean use overflow-resistant floating point; sum3 right associative"
+  },
+  "sha256": "6bd4e393efb7810e1023c8b5aa1942dd9b906477d87d125e61cca2d42a096931"
+}

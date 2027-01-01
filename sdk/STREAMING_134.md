@@ -1,0 +1,2 @@
+# Streaming folder recovery 1.0.34
+HPV1 authenticated chunks feed TAR stream extraction directly, without a plaintext intermediate TAR. The terminal authentication tag is verified before publication, including when TAR parsing stops early. Output files remain plaintext in a private staging directory. Existing publication is not atomic across the whole folder; physical removal and crash cleanup remain untested. No archive format change. Run `python -m unittest test_stream_reader test_stream_writer test_foldervault test_monitored_folder test_managed_folder`.

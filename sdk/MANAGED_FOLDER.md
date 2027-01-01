@@ -1,0 +1,3 @@
+# 1.0.28 Managed folder operations
+`managed_vault.operate(..., folder=True, decrypt=False)` seals a directory; `decrypt=True` restores it. The existing registry lock covers authentication and the complete operation. No key is returned. Default file behavior is unchanged.
+Tests use mocked storage credential reads. Existing foldervault uses temporary plaintext TAR files and staging directories; deletion is not secure erasure. Use trusted directories on encrypted storage. Source trees must not be modified concurrently. This is not a hardware-backed security boundary; legacy APIs can bypass policy. No automatic device removal locking or physical hardware validation. Full suite not rerun.

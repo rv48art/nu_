@@ -1,0 +1,6 @@
+# HaruDots 1.0.1 developer preview — file vault
+Use an existing PatternKey credential (HPK1 or original PNG). Run `python vault.py seal personal.hkey input.bin output.hpv` and `python vault.py unlock personal.hkey output.hpv restored.bin`. Password prompted interactively. Original files remain untouched. Output must not exist. Use a trusted destination directory on a filesystem supporting hard links.
+
+HPV1: big-endian header magic (4), random salt (16), plaintext length (8). HKDF-SHA256 with info `HaruDots HPV1` derives a 32-byte file key from the PatternKey. Each 1 MiB chunk (last may be shorter) uses AES-256-GCM, nonce = zero-based index as 12-byte big-endian integer, AAD = header || nonce || ASCII D. Final empty authenticated record uses next nonce and ASCII E. Each tag is 16 bytes. Exact length required. Maximum format length (2^32-1)*1 MiB; only 65 MiB tested. No compression, folder packaging or metadata preservation. Temporary plaintext exists during unlocking, and crashes can leave it behind; use encrypted storage. No secure deletion or physical USB validation. Source must remain unchanged during processing. Not independently audited.
+
+Two new test methods passed, covering five file sizes and tampering, truncation, wrong keys and overwrite rejection. Previous 146-test baseline was not rerun in this preview. Core VM unchanged.

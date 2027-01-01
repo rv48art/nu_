@@ -1,0 +1,46 @@
+# Android release inspection. A positive result only admits a build to the lab.
+# @input handset
+ 0
+ wrong_product
+# @input user_build
+ 0
+ test_image
+# @input current
+ 0
+ patch
+# @input locked_config
+ 0
+ config
+# @input files
+ 0
+ catalogue
+# @input signed_boot
+ 0
+ verify
+ "test-on-hardware"
+
+
+wrong_product:
+ "wrong-device"
+
+
+test_image:
+ "replace-test-build"
+
+
+patch:
+ "update-patches"
+
+
+config:
+ "check-security-settings"
+
+
+catalogue:
+ "inspect-installed-apps"
+
+
+verify:
+ "verify-signed-images"
+
+

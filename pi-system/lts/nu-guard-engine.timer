@@ -1,0 +1,11 @@
+[Unit]
+Description=Check the nu_ Guard scan engine daily
+
+[Timer]
+OnBootSec=12min
+OnCalendar=daily
+RandomizedDelaySec=45min
+Persistent=yes
+
+[Install]
+WantedBy=timers.target

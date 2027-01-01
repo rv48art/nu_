@@ -1,0 +1,27 @@
+nu_ OS 2.0 RC4
+Copyright 2026 nu_ OS contributors
+
+Original nu_ OS Linux distribution integration, desktop source and artwork
+in this release are distributed under the GNU General Public License,
+version 3 or (at your option) any later version. No warranty is provided,
+including the implied warranties of merchantability and fitness for a
+particular purpose. See /usr/share/common-licenses/GPL-3 and the LICENSE
+file supplied with the source tree.
+
+The nu_ Mono typeface is distributed under the SIL Open Font License 1.1.
+See /usr/share/doc/nu-os/OFL-NuMono.txt for its copyright and license.
+
+Local assistant components
+  llama.cpp and whisper.cpp, Copyright (c) 2023-2026 The ggml authors
+  Whisper model, Copyright (c) 2022 OpenAI
+  See /usr/share/doc/nu-os/assistant-MIT.txt for the MIT license.
+  The Qwen3 model is provided under the Apache License, version 2.0.
+  See /usr/share/common-licenses/Apache-2.0 and the pinned model sources
+  in /usr/lib/nu-os/assistant/inputs.json.
+
+Third-party software, including Debian, the Linux kernel, Qt and Xfce,
+retains its own terms. See /usr/share/doc/<package>/copyright.
+
+The nu_ language and earlier workspace are supplied by the project owner.
+This private build includes derivatives of those inputs. Verify rights to
+redistribute those components and the original SDK before public release.

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=nu_ Symbols
+Exec=/usr/local/bin/nu_ symbols
+Icon=nu-os
+Categories=Development;
+Terminal=false

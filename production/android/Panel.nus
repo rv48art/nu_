@@ -1,0 +1,33 @@
+# Entry points for the Windows maintenance window.
+# An installation requires a fresh check and a separate, explicit action.
+# @input busy
+ 0
+ idle
+ "wait"
+
+
+idle:
+# @input checked
+ 0
+ inspect
+# @input available
+ 0
+ current
+# @input consent
+ 0
+ offer
+ "apply"
+
+
+offer:
+ "offer"
+
+
+current:
+ "current"
+
+
+inspect:
+ "inspect"
+
+

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=nu_ Workspace
+Comment=Open the desktop and Studio after login
+Exec=/usr/local/bin/nu-session
+OnlyShowIn=XFCE;
+StartupNotify=false

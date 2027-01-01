@@ -1,0 +1,65 @@
+[
+  {
+    "name": "libbrotli-dev",
+    "version": "1.1.0-2+deb13u1",
+    "url": "https://deb.debian.org/debian/pool/main/b/brotli/libbrotli-dev_1.1.0-2+deb13u1_riscv64.deb",
+    "size": 797144,
+    "sha256": "8caf4769655d94e5faca8a22594afcc296a32d46df59a408099c4c2387766f79"
+  },
+  {
+    "name": "busybox-static",
+    "version": "1:1.37.0-6+b9",
+    "url": "https://deb.debian.org/debian/pool/main/b/busybox/busybox-static_1.37.0-6+b9_riscv64.deb",
+    "size": 941532,
+    "sha256": "4add476d2b185c5b487c285b38d790f0881a7e4a8e2ddde835f917e770eb8633"
+  },
+  {
+    "name": "libbz2-dev",
+    "version": "1.0.8-6",
+    "url": "https://deb.debian.org/debian/pool/main/b/bzip2/libbz2-dev_1.0.8-6_riscv64.deb",
+    "size": 69908,
+    "sha256": "af48a4456b682611c223767725430b3ce41b647da74c0daeba5aceb84ca11f2c"
+  },
+  {
+    "name": "libfreetype-dev",
+    "version": "2.13.3+dfsg-1+deb13u2",
+    "url": "https://deb.debian.org/debian/pool/main/f/freetype/libfreetype-dev_2.13.3+dfsg-1+deb13u2_riscv64.deb",
+    "size": 1143132,
+    "sha256": "04685381b6753590b4e86e05aa4e0aeb0c0313902bfb8b23609be101006ecf6a"
+  },
+  {
+    "name": "libpng-dev",
+    "version": "1.6.48-1+deb13u6",
+    "url": "https://deb.debian.org/debian/pool/main/libp/libpng1.6/libpng-dev_1.6.48-1+deb13u6_riscv64.deb",
+    "size": 515016,
+    "sha256": "16d81255c3a0a4711252faa8e11f332d403556f074304284e659553be928f10f"
+  },
+  {
+    "name": "libzstd-dev",
+    "version": "1.5.7+dfsg-1",
+    "url": "https://deb.debian.org/debian/pool/main/libz/libzstd/libzstd-dev_1.5.7+dfsg-1_riscv64.deb",
+    "size": 1392500,
+    "sha256": "1fe5ab15a353ae2278691d4ebd6ba5c24807304af9aff63f3f5fd36a087211ab"
+  },
+  {
+    "name": "opensbi",
+    "version": "1.6-1",
+    "url": "https://deb.debian.org/debian/pool/main/o/opensbi/opensbi_1.6-1_all.deb",
+    "size": 204072,
+    "sha256": "dc4a43bd21a0ca11771ed8b19ee6fa8476d1d0f4976bd0b27c0357c699d27e1e"
+  },
+  {
+    "name": "libssl-dev",
+    "version": "3.5.9-1~deb13u1",
+    "url": "https://deb.debian.org/debian/pool/main/o/openssl/libssl-dev_3.5.9-1~deb13u1_riscv64.deb",
+    "size": 5846716,
+    "sha256": "c3b513ad675a34197d1145f05c0f592e98af553e4e2763f9dac0b8c2ee131b7d"
+  },
+  {
+    "name": "zlib1g-dev",
+    "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+    "url": "https://deb.debian.org/debian/pool/main/z/zlib/zlib1g-dev_1.3.dfsg+really1.3.1-1+deb13u1_riscv64.deb",
+    "size": 978960,
+    "sha256": "e3f1b21ed1204ddfbdfcec2c0ebd7dc2dfb4c8f3402fc7c288375a03c652cc10"
+  }
+]

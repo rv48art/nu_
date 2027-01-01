@@ -1,0 +1,3 @@
+# Bulk migration preview 1.0.5
+Run `python bulkrotation.py old.hpk new.hpk new-directory archive1 archive2`.
+The destination must not exist. Use trusted local directories and immutable source files during migration. Each archive is authenticated and rotated independently. Successful outputs are retained if another archive fails. Inspect migration.json and require complete=true before retiring credentials. No source is deleted. This is not a transactional batch, resumable migration, or independent credential revocation. Old copies remain decryptable with old keys. The report is local and unsigned; interrupted runs may lack a report. Requires filesystem hard-link support.

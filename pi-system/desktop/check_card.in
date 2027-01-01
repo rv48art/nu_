@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Read only the compressed nu_ image beside this file. No network or devices."""
+import hashlib
+import lzma
+from pathlib import Path
+import struct
+import sys
+
+NAME = 'nu_OS-2.1-RC1-Raspberry-Pi-4-5-arm64.img.xz'
+SIZE = 2594134524
+RAW_SIZE = 10116661248
+XZ = '@XZ@'
+RAW = '@RAW@'
+FIRMWARE = '7a5392d5c1a147baa9a1aca7fa3b2e23069d719ca382401393cd5948dcb3271d'
+START = 16384 * 512
+ROOT = 1064960 * 512
+BLOCK = 4 * 1024 * 1024
+
+def require(test, error):
+    if not test:
+        raise ValueError(error)
+
+def section(data, offset, start, end):
+    return memoryview(data)[max(0, start - offset):max(0, end - offset)]
+
+def boot_record(data):
+    require(len(data) == 512 and data[-2:] == b'\x55\xaa', 'Boot record')
+    require(data[440:444] == bytes.fromhex('bf305d8c'), 'Card ID')
+    parts = [struct.unpack_from('<B3xII', data, 450 + 16 * index) for index in range(4)]
+    require(parts == [(12, 16384, 1048576), (131, 1064960, 18694144), (0,0,0), (0,0,0)], 'Partition table')
+
+def inspect(path):
+    require(path.is_file() and not path.is_symlink() and path.resolve() == path, 'Keep the original image beside this script.')
+    initial = path.stat()
+    require(initial.st_size == SIZE, 'Compressed size differs.')
+    raw, compressed, firmware = (hashlib.sha256() for _ in range(3))
+    pos = count = 0
+    mbr, ext4 = bytearray(), bytearray()
+    decoder = lzma.LZMADecompressor(format=lzma.FORMAT_XZ, memlimit=96 * 1024**2)
+    progress = 1
+    with path.open('rb') as stream:
+        while not decoder.eof:
+            block = b''
+            if decoder.needs_input:
+                block = stream.read(BLOCK)
+                require(block, 'Truncated archive.')
+                count += len(block)
+                require(count <= SIZE, 'Extra compressed bytes.')
+                compressed.update(block)
+            data = decoder.decompress(block, max_length=BLOCK)
+            require(pos + len(data) <= RAW_SIZE, 'Expanded size is too large.')
+            if pos < 512:
+                mbr.extend(section(data, pos, 0, 512))
+                if len(mbr) == 512:
+                    boot_record(mbr)
+            if pos < ROOT:
+                firmware.update(section(data, pos, START, ROOT))
+            if pos < ROOT + 2048:
+                ext4.extend(section(data, pos, ROOT + 1024, ROOT + 2048))
+            raw.update(data)
+            pos += len(data)
+            if pos >= progress * 1024**3:
+                print('Read %d GiB' % progress, flush=True)
+                progress += 1
+        require(not decoder.unused_data and not stream.read(1) and count == SIZE, 'Unexpected trailing data.')
+    require(decoder.check == lzma.CHECK_CRC64, 'Expected XZ CRC64.')
+    require(pos == RAW_SIZE and len(mbr) == 512 and len(ext4) == 1024, 'Incomplete image.')
+    require(ext4[56:58] == b'\x53\xef' and ext4[104:120] == bytes.fromhex('0c21954b9817454cb6b7bf132b445f21'), 'Root filesystem differs.')
+    require(firmware.hexdigest() == FIRMWARE, 'Firmware partition differs.')
+    require(raw.hexdigest() == RAW, 'Expanded SHA-256 differs.')
+    require(compressed.hexdigest() == XZ, 'Compressed SHA-256 differs.')
+    end = path.stat()
+    require((end.st_size,end.st_mtime_ns,end.st_ino) == (initial.st_size,initial.st_mtime_ns,initial.st_ino), 'File changed during verification.')
+    return compressed.hexdigest(), raw.hexdigest()
+
+def main():
+    if len(sys.argv) != 1:
+        print('Run with no arguments beside the original .img.xz file.', file=sys.stderr)
+        return 2
+    try:
+        archived, disk = inspect(Path(__file__).resolve().with_name(NAME))
+    except (ValueError, OSError, lzma.LZMAError, EOFError) as exc:
+        print('Image verification failed. Do not write this image.', exc, file=sys.stderr)
+        return 1
+    print('Archive SHA-256', archived)
+    print('Disk SHA-256   ', disk)
+    print('Verified both digests, the boot record, the firmware partition and the root filesystem identity.')
+    print('No storage device was written. Use the official Imager on a spare card.')
+    return 0
+
+if __name__ == '__main__':
+    sys.exit(main())

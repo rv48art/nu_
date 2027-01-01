@@ -1,0 +1,46 @@
+# Assess the resources, checkout and selected product before building.
+# @input workstation
+ 0
+ linux
+# @input memory
+ 0
+ ram
+# @input storage
+ 0
+ disk
+# @input checkout
+ 0
+ sources
+# @input layer
+ 0
+ integrate
+# @input product
+ 0
+ choose
+ "review-board"
+
+
+linux:
+ "need-linux"
+
+
+ram:
+ "need-ram"
+
+
+disk:
+ "need-space"
+
+
+sources:
+ "prepare-source"
+
+
+integrate:
+ "install-layer"
+
+
+choose:
+ "choose-product"
+
+

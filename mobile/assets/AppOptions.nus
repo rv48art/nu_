@@ -1,0 +1,64 @@
+# Rows of icon, title, explanation and action for the current Android user.
+# Only the Android bridge can ask the system for an uninstall confirmation.
+ "Delete"
+
+ "Delete"
+
+# @input removable
+ 0
+ protected
+ "Review uninstall in Android"
+
+ "confirm"
+
+ shortcut
+protected:
+# @input built_in
+ 1
+ managed
+ "Preinstalled app"
+
+ locked
+managed:
+ "Unavailable for this profile"
+
+locked:
+ "locked"
+
+shortcut:
+ "Home"
+
+ "Home screen"
+
+# @input pinned
+ 0
+ available
+ "Remove shortcut"
+
+ "unpin"
+
+ details
+available:
+# @input room
+ 0
+ crowded
+ "Add shortcut"
+
+ "pin"
+
+ details
+crowded:
+ "Full · manage shortcuts"
+
+ "arrange"
+
+details:
+ "Info"
+
+ "Information"
+
+ "Storage, permissions and more"
+
+ "info"
+
+

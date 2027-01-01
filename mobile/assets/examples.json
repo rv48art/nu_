@@ -1,0 +1,1433 @@
+{
+ "format": 1,
+ "language": "nu_ 1.0.89",
+ "origin": "desktop reference",
+ "tested_on_android": false,
+ "fonts": {
+  "NuGeometry.ttf": "34e1953a1aac895aabce69d129855768057bf38aa23a822f7674e5035affea76",
+  "NuSymbols.ttf": "b7f976a7004252a4135d95e135bd85f699642a9a6678f5df885bc3e4be13a35f"
+ },
+ "symbols": [
+  {
+   "name": "halt",
+   "source": "push 7\nprint\nhalt",
+   "glyphs": " 7\n\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AQAOAQALAA==",
+   "nub_sha256": "c897033a5d0f49aa9a6ce7ed8bfa26918fee9ca086473c0e07ec40f9355fe56e",
+   "id": 0,
+   "codepoint": "U+E000",
+   "canonical": "halt",
+   "geometry": false,
+   "raw": "Vk02AQAOAQALAA=="
+  },
+  {
+   "name": "const",
+   "source": "const 7\nprint\nhalt",
+   "glyphs": " 7\n\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AQAOAQALAA==",
+   "nub_sha256": "c897033a5d0f49aa9a6ce7ed8bfa26918fee9ca086473c0e07ec40f9355fe56e",
+   "id": 1,
+   "codepoint": "U+E001",
+   "canonical": "const",
+   "geometry": false,
+   "raw": "Vk02AQAOAQALAA=="
+  },
+  {
+   "name": "load",
+   "source": "push 7\nstore 0\nload 0\nprint\nhalt",
+   "glyphs": " 7\n 0\n 0\n\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AQAOAQADAAIACwA=",
+   "nub_sha256": "0e67966c41aac5d12d6d73b2d38be4c5ad14ad6b867430a0d235d4f27545f546",
+   "id": 2,
+   "codepoint": "U+E002",
+   "canonical": "load",
+   "geometry": false,
+   "raw": "Vk02AQAOAQADAAIACwA="
+  },
+  {
+   "name": "store",
+   "source": "push 7\nstore 0\nload 0\nprint\nhalt",
+   "glyphs": " 7\n 0\n 0\n\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AQAOAQADAAIACwA=",
+   "nub_sha256": "0e67966c41aac5d12d6d73b2d38be4c5ad14ad6b867430a0d235d4f27545f546",
+   "id": 3,
+   "codepoint": "U+E003",
+   "canonical": "store",
+   "geometry": false,
+   "raw": "Vk02AQAOAQADAAIACwA="
+  },
+  {
+   "name": "add",
+   "source": "push 8\npush 3\nadd\nprint\nhalt",
+   "glyphs": " 8\n 3\n\n\n",
+   "expected": [
+    11
+   ],
+   "nub_base64": "Vk02AgAQAAYBAAEBBAsA",
+   "nub_sha256": "c353cebf9ba9dbc9ed96b3cda9b145dd83830a8211b513848e6741c85129a8c0",
+   "id": 4,
+   "codepoint": "U+E004",
+   "canonical": "add",
+   "geometry": false,
+   "raw": "Vk02AgAQAAYBAAEBBAsA"
+  },
+  {
+   "name": "sub",
+   "source": "push 8\npush 3\nsub\nprint\nhalt",
+   "glyphs": " 8\n 3\n\n\n",
+   "expected": [
+    5
+   ],
+   "nub_base64": "Vk02AgAQAAYBAAEBBQsA",
+   "nub_sha256": "219eba6b499147409cb1c471841b96e0be4c6f1488926908a483f1696ad02633",
+   "id": 5,
+   "codepoint": "U+E005",
+   "canonical": "sub",
+   "geometry": false,
+   "raw": "Vk02AgAQAAYBAAEBBQsA"
+  },
+  {
+   "name": "mul",
+   "source": "push 8\npush 3\nmul\nprint\nhalt",
+   "glyphs": " 8\n 3\n\n\n",
+   "expected": [
+    24
+   ],
+   "nub_base64": "Vk02AgAQAAYBAAEBBgsA",
+   "nub_sha256": "88d0716fb4967d799c49c5f89dcc2b9e087e186acea8075f96976ae5d1d17fa3",
+   "id": 6,
+   "codepoint": "U+E006",
+   "canonical": "mul",
+   "geometry": false,
+   "raw": "Vk02AgAQAAYBAAEBBgsA"
+  },
+  {
+   "name": "div",
+   "source": "push 8\npush 3\ndiv\nprint\nhalt",
+   "glyphs": " 8\n 3\n\n\n",
+   "expected": [
+    2
+   ],
+   "nub_base64": "Vk02AgAQAAYBAAEBBwsA",
+   "nub_sha256": "eb4d05f1a9ef2520a13915689bfc300ee8465bd5a322020d8b6b23f826b2624e",
+   "id": 7,
+   "codepoint": "U+E007",
+   "canonical": "div",
+   "geometry": false,
+   "raw": "Vk02AgAQAAYBAAEBBwsA"
+  },
+  {
+   "name": "mod",
+   "source": "push 8\npush 3\nmod\nprint\nhalt",
+   "glyphs": " 8\n 3\n\n\n",
+   "expected": [
+    2
+   ],
+   "nub_base64": "Vk02AgAQAAYBAAEBCAsA",
+   "nub_sha256": "b2ef6d0dd4eecfbfd1818a7bdca6085d8dfd9d5dec82c303b3801b5d7bc6c576",
+   "id": 8,
+   "codepoint": "U+E008",
+   "canonical": "mod",
+   "geometry": false,
+   "raw": "Vk02AgAQAAYBAAEBCAsA"
+  },
+  {
+   "name": "lt",
+   "source": "push 8\npush 3\nlt\nprint\nhalt",
+   "glyphs": " 8\n 3\n\n\n",
+   "expected": [
+    0
+   ],
+   "nub_base64": "Vk02AgAQAAYBAAEBCQsA",
+   "nub_sha256": "b9d4150ca8179d66f6cacdc0a67d4ef30e9fca7cef86851bb2a03d0187ae9c66",
+   "id": 9,
+   "codepoint": "U+E009",
+   "canonical": "lt",
+   "geometry": false,
+   "raw": "Vk02AgAQAAYBAAEBCQsA"
+  },
+  {
+   "name": "eq",
+   "source": "push 8\npush 3\neq\nprint\nhalt",
+   "glyphs": " 8\n 3\n\n\n",
+   "expected": [
+    0
+   ],
+   "nub_base64": "Vk02AgAQAAYBAAEBCgsA",
+   "nub_sha256": "c5f1177babe0853890baee236af22cff3976868644e348a3a2627bf01fe37870",
+   "id": 10,
+   "codepoint": "U+E00A",
+   "canonical": "eq",
+   "geometry": false,
+   "raw": "Vk02AgAQAAYBAAEBCgsA"
+  },
+  {
+   "name": "print",
+   "source": "push 7\nprint\nhalt",
+   "glyphs": " 7\n\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AQAOAQALAA==",
+   "nub_sha256": "c897033a5d0f49aa9a6ce7ed8bfa26918fee9ca086473c0e07ec40f9355fe56e",
+   "id": 11,
+   "codepoint": "U+E00B",
+   "canonical": "print",
+   "geometry": false,
+   "raw": "Vk02AQAOAQALAA=="
+  },
+  {
+   "name": "jump",
+   "source": "jump next\npush 2\nhalt\nnext:\npush 7\nprint\nhalt",
+   "glyphs": " next\n 2\n\nnext:\n 7\n\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AgAEAA4MAwEAAAEBCwA=",
+   "nub_sha256": "f7852e5ef918681fc69fcbf05385aae0ce1b2112472b1d60323944dc8a1de8a4",
+   "id": 12,
+   "codepoint": "U+E00C",
+   "canonical": "jump",
+   "geometry": false,
+   "raw": "Vk02AgAEAA4MAwEAAAEBCwA="
+  },
+  {
+   "name": "jz",
+   "source": "push 0\njz next\npush 2\nhalt\nnext:\npush 7\nprint\nhalt",
+   "glyphs": " 0\n next\n 2\n\nnext:\n 7\n\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AwAAAAQADgEADQQBAQABAgsA",
+   "nub_sha256": "eb2531cb527a69695fb955e5380e60f850900176e05b3b213fcfa9993e9e323b",
+   "id": 13,
+   "codepoint": "U+E00D",
+   "canonical": "jz",
+   "geometry": false,
+   "raw": "Vk02AwAAAAQADgEADQQBAQABAgsA"
+  },
+  {
+   "name": "call",
+   "source": "call value\nprint\nhalt\nvalue:\npush 7\nret",
+   "glyphs": " value\n\n\nvalue:\n 7\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AQAODgMLAAEADw==",
+   "nub_sha256": "20b12285cc7e08eb94db2c99ce9689dfac4d7c14e1cd27ba418c0907c397e98c",
+   "id": 14,
+   "codepoint": "U+E00E",
+   "canonical": "call",
+   "geometry": false,
+   "raw": "Vk02AQAODgMLAAEADw=="
+  },
+  {
+   "name": "ret",
+   "source": "call value\nprint\nhalt\nvalue:\npush 7\nret",
+   "glyphs": " value\n\n\nvalue:\n 7\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AQAODgMLAAEADw==",
+   "nub_sha256": "20b12285cc7e08eb94db2c99ce9689dfac4d7c14e1cd27ba418c0907c397e98c",
+   "id": 15,
+   "codepoint": "U+E00F",
+   "canonical": "ret",
+   "geometry": false,
+   "raw": "Vk02AQAODgMLAAEADw=="
+  },
+  {
+   "name": "array",
+   "source": "push 7\narray 1\npush 0\nindex\nprint\nhalt",
+   "glyphs": " 7\n 1\n 0\n\n\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AgAOAAABABABAQERCwA=",
+   "nub_sha256": "ee46c718833233b4812b3084fac58c9c4f3f25f933e76d614c98ee9b1488e43f",
+   "id": 16,
+   "codepoint": "U+E010",
+   "canonical": "array",
+   "geometry": false,
+   "raw": "Vk02AgAOAAABABABAQERCwA="
+  },
+  {
+   "name": "index",
+   "source": "push 3\npush 6\narray 2\npush 1\nindex\nprint\nhalt",
+   "glyphs": " 3\n 6\n 2\n 1\n\n\n",
+   "expected": [
+    6
+   ],
+   "nub_base64": "Vk02AwAGAAwAAgEAAQEQAgECEQsA",
+   "nub_sha256": "e6a273560925a97d37263c063319c08e3979eda176deb1ed99df1a5d3a8a1301",
+   "id": 17,
+   "codepoint": "U+E011",
+   "canonical": "index",
+   "geometry": false,
+   "raw": "Vk02AwAGAAwAAgEAAQEQAgECEQsA"
+  },
+  {
+   "name": "len",
+   "source": "push 2\npush 4\npush 8\narray 3\nlen\nprint\nhalt",
+   "glyphs": " 2\n 4\n 8\n 3\n\n\n",
+   "expected": [
+    3
+   ],
+   "nub_base64": "Vk02AwAEAAgAEAEAAQEBAhADEgsA",
+   "nub_sha256": "82d290b99b48887e31a35c52fbcc884a138f8d44d32d7954e9a5827ea2a4f387",
+   "id": 18,
+   "codepoint": "U+E012",
+   "canonical": "len",
+   "geometry": false,
+   "raw": "Vk02AwAEAAgAEAEAAQEBAhADEgsA"
+  },
+  {
+   "name": "pop",
+   "source": "push 7\npush 5\npop\nprint\nhalt",
+   "glyphs": " 7\n 5\n\n\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AgAOAAoBAAEBEwsA",
+   "nub_sha256": "02bf1056aea7f9b04b8cbdc8435ae554f4bc0d97f65f65bc32d255e70a20d08c",
+   "id": 19,
+   "codepoint": "U+E013",
+   "canonical": "pop",
+   "geometry": false,
+   "raw": "Vk02AgAOAAoBAAEBEwsA"
+  },
+  {
+   "name": "le",
+   "source": "push 8\npush 3\nle\nprint\nhalt",
+   "glyphs": " 8\n 3\n\n\n",
+   "expected": [
+    0
+   ],
+   "nub_base64": "Vk02AgAQAAYBAAEBFAsA",
+   "nub_sha256": "95dbd2ee009e033525b475808a613a84f3c167eb0362f79288c6e4782aaacf85",
+   "id": 20,
+   "codepoint": "U+E014",
+   "canonical": "le",
+   "geometry": false,
+   "raw": "Vk02AgAQAAYBAAEBFAsA"
+  },
+  {
+   "name": "gt",
+   "source": "push 8\npush 3\ngt\nprint\nhalt",
+   "glyphs": " 8\n 3\n\n\n",
+   "expected": [
+    1
+   ],
+   "nub_base64": "Vk02AgAQAAYBAAEBFQsA",
+   "nub_sha256": "c7960a9390e6c5ff4378ae6a571c0c906b9c669a7f4cfe2f3e463fd323cf0b21",
+   "id": 21,
+   "codepoint": "U+E015",
+   "canonical": "gt",
+   "geometry": false,
+   "raw": "Vk02AgAQAAYBAAEBFQsA"
+  },
+  {
+   "name": "ge",
+   "source": "push 8\npush 3\nge\nprint\nhalt",
+   "glyphs": " 8\n 3\n\n\n",
+   "expected": [
+    1
+   ],
+   "nub_base64": "Vk02AgAQAAYBAAEBFgsA",
+   "nub_sha256": "15732435cccd468212a121f2dbcbd59d10a1a2575a70a2f446ba7dba4d1f2c9a",
+   "id": 22,
+   "codepoint": "U+E016",
+   "canonical": "ge",
+   "geometry": false,
+   "raw": "Vk02AgAQAAYBAAEBFgsA"
+  },
+  {
+   "name": "ne",
+   "source": "push 8\npush 3\nne\nprint\nhalt",
+   "glyphs": " 8\n 3\n\n\n",
+   "expected": [
+    1
+   ],
+   "nub_base64": "Vk02AgAQAAYBAAEBFwsA",
+   "nub_sha256": "d13761a27bb4ae4a63edbcaccbb2e5479978594c87f5a2a41504fd91103623a1",
+   "id": 23,
+   "codepoint": "U+E017",
+   "canonical": "ne",
+   "geometry": false,
+   "raw": "Vk02AgAQAAYBAAEBFwsA"
+  },
+  {
+   "name": "true_div",
+   "source": "push 8\npush 3\ntrue_div\nprint\nhalt",
+   "glyphs": " 8\n 3\n\n\n",
+   "expected": [
+    2.6666666666666665
+   ],
+   "nub_base64": "Vk02AgAQAAYBAAEBGAsA",
+   "nub_sha256": "cb4aca58fccca64b035cb53d5f2b6d9ddfc3e1e241724e64cf31b91f4a04f3fa",
+   "id": 24,
+   "codepoint": "U+E018",
+   "canonical": "true_div",
+   "geometry": false,
+   "raw": "Vk02AgAQAAYBAAEBGAsA"
+  },
+  {
+   "name": "sqrt",
+   "source": "push 9\nsqrt\nprint\nhalt",
+   "glyphs": " 9\n\n\n",
+   "expected": [
+    3.0
+   ],
+   "nub_base64": "Vk02AQASAQAZCwA=",
+   "nub_sha256": "a1eee8d78d49748e31b8ff375c23419e102da924cd64c5a0e69ebd121ff9d2bd",
+   "id": 25,
+   "codepoint": "U+E019",
+   "canonical": "sqrt",
+   "geometry": false,
+   "raw": "Vk02AQASAQAZCwA="
+  },
+  {
+   "name": "sin",
+   "source": "push 0\nsin\nprint\nhalt",
+   "glyphs": " 0\n\n\n",
+   "expected": [
+    0.0
+   ],
+   "nub_base64": "Vk02AQAAAQAaCwA=",
+   "nub_sha256": "8499490f1f4c2220ec77f941755770055cb3236885fbb95d92c80c86e4d6e81f",
+   "id": 26,
+   "codepoint": "U+E01A",
+   "canonical": "sin",
+   "geometry": false,
+   "raw": "Vk02AQAAAQAaCwA="
+  },
+  {
+   "name": "cos",
+   "source": "push 0\ncos\nprint\nhalt",
+   "glyphs": " 0\n\n\n",
+   "expected": [
+    1.0
+   ],
+   "nub_base64": "Vk02AQAAAQAbCwA=",
+   "nub_sha256": "4c642e021b31f3e7d7bc867d24176cd1db633f0b2cbc7d6f944b8b36ce7a82d9",
+   "id": 27,
+   "codepoint": "U+E01B",
+   "canonical": "cos",
+   "geometry": false,
+   "raw": "Vk02AQAAAQAbCwA="
+  },
+  {
+   "name": "setindex",
+   "source": "push 1\narray 1\nstore 0\nload 0\npush 0\npush 7\nsetindex\nload 0\npush 0\nindex\nprint\nhalt",
+   "glyphs": " 1\n 1\n 0\n 0\n 0\n 7\n\n 0\n 0\n\n\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AwACAAAADgEAEAEDAAIAAQEBAhwCAAEBEQsA",
+   "nub_sha256": "d632a2b76ef9e781464e92a5d2889f71ea40da4fe0dc96d4f4cae63c3f9b60d8",
+   "id": 28,
+   "codepoint": "U+E01C",
+   "canonical": "setindex",
+   "geometry": false,
+   "raw": "Vk02AwACAAAADgEAEAEDAAIAAQEBAhwCAAEBEQsA"
+  },
+  {
+   "name": "square",
+   "source": "push -5\nsquare\nprint\nhalt",
+   "glyphs": " -5\n\n\n",
+   "expected": [
+    25
+   ],
+   "nub_base64": "Vk02AQAJAQCACwA=",
+   "nub_sha256": "7101b3bd1dac0f443c4bd1b10fe421da9407bd515f999dac04085198e4796ac1",
+   "id": 256,
+   "codepoint": "U+E100",
+   "canonical": "square",
+   "geometry": false,
+   "raw": "Vk02AQAJAQCACwA="
+  },
+  {
+   "name": "hypot",
+   "source": "push 3\npush 4\nhypot\nprint\nhalt",
+   "glyphs": " 3\n 4\n\n\n",
+   "expected": [
+    5.0
+   ],
+   "nub_base64": "Vk02AgAGAAgBAAEBgQsA",
+   "nub_sha256": "a7c44093f3e8911d74495c058fb8ace7848435b9590f132228f7f5cd1fa9ebf4",
+   "id": 257,
+   "codepoint": "U+E101",
+   "canonical": "hypot",
+   "geometry": false,
+   "raw": "Vk02AgAGAAgBAAEBgQsA"
+  },
+  {
+   "name": "sum3",
+   "source": "push 2\npush 3\npush 4\nsum3\nprint\nhalt",
+   "glyphs": " 2\n 3\n 4\n\n\n",
+   "expected": [
+    9
+   ],
+   "nub_base64": "Vk02AwAEAAYACAEAAQEBAoILAA==",
+   "nub_sha256": "25ee061c5114647e142c118cc6004887d6b4ab7db0da4081efde7f454d570a7d",
+   "id": 258,
+   "codepoint": "U+E102",
+   "canonical": "sum3",
+   "geometry": false,
+   "raw": "Vk02AwAEAAYACAEAAQEBAoILAA=="
+  },
+  {
+   "name": "mean2",
+   "source": "push 4\npush 8\nmean2\nprint\nhalt",
+   "glyphs": " 4\n 8\n\n\n",
+   "expected": [
+    6.0
+   ],
+   "nub_base64": "Vk02AgAIABABAAEBgwsA",
+   "nub_sha256": "205ecb2a32ec64d50c13cd53044aa85f1ba50370f0f9770f34f5841fcf02dde5",
+   "id": 259,
+   "codepoint": "U+E103",
+   "canonical": "mean2",
+   "geometry": false,
+   "raw": "Vk02AgAIABABAAEBgwsA"
+  },
+  {
+   "name": "abs",
+   "source": "push -9\nabs\nprint\nhalt",
+   "glyphs": " -9\n\n\n",
+   "expected": [
+    9
+   ],
+   "nub_base64": "Vk02AQARAQCECwA=",
+   "nub_sha256": "bda2ce5b149911f83fb70f39b573247f3b219ea171b07a46140f142460ae5406",
+   "id": 260,
+   "codepoint": "U+E104",
+   "canonical": "abs",
+   "geometry": false,
+   "raw": "Vk02AQARAQCECwA="
+  },
+  {
+   "name": "min2",
+   "source": "push 3\npush 5\nmin2\nprint\nhalt",
+   "glyphs": " 3\n 5\n\n\n",
+   "expected": [
+    3
+   ],
+   "nub_base64": "Vk02AgAGAAoBAAEBhQsA",
+   "nub_sha256": "c009b30443a10d66fd59f79e9d43f536d88385441550a63e959e26f7062a5b17",
+   "id": 261,
+   "codepoint": "U+E105",
+   "canonical": "min2",
+   "geometry": false,
+   "raw": "Vk02AgAGAAoBAAEBhQsA"
+  },
+  {
+   "name": "max2",
+   "source": "push 3\npush 5\nmax2\nprint\nhalt",
+   "glyphs": " 3\n 5\n\n\n",
+   "expected": [
+    5
+   ],
+   "nub_base64": "Vk02AgAGAAoBAAEBhgsA",
+   "nub_sha256": "f72e88060cb1594d2429e36870ec666667a19bae12bc542e9d7bd4f2290f708a",
+   "id": 262,
+   "codepoint": "U+E106",
+   "canonical": "max2",
+   "geometry": false,
+   "raw": "Vk02AgAGAAoBAAEBhgsA"
+  },
+  {
+   "name": "clamp",
+   "source": "push 10\npush 1\npush 7\nclamp\nprint\nhalt",
+   "glyphs": " 10\n 1\n 7\n\n\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AwAUAAIADgEAAQEBAocLAA==",
+   "nub_sha256": "1ed29e6c8f2ff866b71ffca2b645887d20a7e4ea68cb67801da56e63ce059b2d",
+   "id": 263,
+   "codepoint": "U+E107",
+   "canonical": "clamp",
+   "geometry": false,
+   "raw": "Vk02AwAUAAIADgEAAQEBAocLAA=="
+  },
+  {
+   "name": "distance2",
+   "source": "push 0\npush 0\npush 3\npush 4\ndistance2\nprint\nhalt",
+   "glyphs": " 0\n 0\n 3\n 4\n\n\n",
+   "expected": [
+    5.0
+   ],
+   "nub_base64": "Vk02AwAAAAYACAEAAQABAQECiAsA",
+   "nub_sha256": "a491dc56c201db9535abc5d21c661709863f2f564c36dbf5a0f1c33329bc38b7",
+   "id": 264,
+   "codepoint": "U+E108",
+   "canonical": "distance2",
+   "geometry": false,
+   "raw": "Vk02AwAAAAYACAEAAQABAQECiAsA"
+  },
+  {
+   "name": "text_equal",
+   "source": "push \"hi\"\npush \"hi\"\ntext_equal\nprint\nhalt",
+   "glyphs": " \"hi\"\n \"hi\"\n\n\n",
+   "expected": [
+    1
+   ],
+   "nub_base64": "Vk01AQECaGkBAAEAiQsA",
+   "nub_sha256": "e74edcb448647b615fac2f89d2ab909be9f14138c3d59f18c259fc6e73f31149",
+   "id": 265,
+   "codepoint": "U+E109",
+   "canonical": "text_equal",
+   "geometry": false,
+   "raw": "Vk01AQECaGkBAAEAiQsA"
+  },
+  {
+   "name": "array_sum",
+   "source": "push 2\npush 4\npush 6\narray 3\narray_sum\nprint\nhalt",
+   "glyphs": " 2\n 4\n 6\n 3\n\n\n",
+   "expected": [
+    12.0
+   ],
+   "nub_base64": "Vk02AwAEAAgADAEAAQEBAhADigsA",
+   "nub_sha256": "82acb691e058043554b1a625a8273ae61e1d0246028b2ca3ad9d21ec58e61f52",
+   "id": 266,
+   "codepoint": "U+E10A",
+   "canonical": "array_sum",
+   "geometry": false,
+   "raw": "Vk02AwAEAAgADAEAAQEBAhADigsA"
+  },
+  {
+   "name": "dot2",
+   "source": "push 1\npush 2\npush 3\npush 4\ndot2\nprint\nhalt",
+   "glyphs": " 1\n 2\n 3\n 4\n\n\n",
+   "expected": [
+    11.0
+   ],
+   "nub_base64": "Vk02BAACAAQABgAIAQABAQECAQOLCwA=",
+   "nub_sha256": "5eb72485ac440a5c22c0fc6f180e4f1669d385abe571b49a33753973c287b8bb",
+   "id": 267,
+   "codepoint": "U+E10B",
+   "canonical": "dot2",
+   "geometry": false,
+   "raw": "Vk02BAACAAQABgAIAQABAQECAQOLCwA="
+  },
+  {
+   "name": "distance3",
+   "source": "push 1\npush 1\npush 1\npush 3\npush 4\npush 7\ndistance3\nprint\nhalt",
+   "glyphs": " 1\n 1\n 1\n 3\n 4\n 7\n\n\n",
+   "expected": [
+    7.0
+   ],
+   "nub_base64": "Vk02BAACAAYACAAOAQABAAEAAQEBAgEDjAsA",
+   "nub_sha256": "797e19e7fda8aee3d08452ff8080add75d24901eead12259e6e1f9d58406d939",
+   "id": 268,
+   "codepoint": "U+E10C",
+   "canonical": "distance3",
+   "geometry": false,
+   "raw": "Vk02BAACAAYACAAOAQABAAEAAQEBAgEDjAsA"
+  },
+  {
+   "name": "array_mean",
+   "source": "push 1\npush 2\npush 3\narray 3\narray_mean\nprint\nhalt",
+   "glyphs": " 1\n 2\n 3\n 3\n\n\n",
+   "expected": [
+    2.0
+   ],
+   "nub_base64": "Vk02AwACAAQABgEAAQEBAhADjQsA",
+   "nub_sha256": "087b9363ce39736fd30ed738a53b2a2843be48b98e3f6a9432b7078af5b1a392",
+   "id": 269,
+   "codepoint": "U+E10D",
+   "canonical": "array_mean",
+   "geometry": false,
+   "raw": "Vk02AwACAAQABgEAAQEBAhADjQsA"
+  },
+  {
+   "name": "array_min",
+   "source": "push 1\npush 2\npush 3\narray 3\narray_min\nprint\nhalt",
+   "glyphs": " 1\n 2\n 3\n 3\n\n\n",
+   "expected": [
+    1.0
+   ],
+   "nub_base64": "Vk02AwACAAQABgEAAQEBAhADjgsA",
+   "nub_sha256": "06525bd27a99c66c5ab8c665f29166eb021479fab57ef1da769cc99d207e00e1",
+   "id": 270,
+   "codepoint": "U+E10E",
+   "canonical": "array_min",
+   "geometry": false,
+   "raw": "Vk02AwACAAQABgEAAQEBAhADjgsA"
+  },
+  {
+   "name": "array_max",
+   "source": "push 1\npush 2\npush 3\narray 3\narray_max\nprint\nhalt",
+   "glyphs": " 1\n 2\n 3\n 3\n\n\n",
+   "expected": [
+    3.0
+   ],
+   "nub_base64": "Vk02AwACAAQABgEAAQEBAhADjwsA",
+   "nub_sha256": "9c1348ccfa0c1ed3573bb3dfabd077d593d4bf52655370ea7efd714c91334fbd",
+   "id": 271,
+   "codepoint": "U+E10F",
+   "canonical": "array_max",
+   "geometry": false,
+   "raw": "Vk02AwACAAQABgEAAQEBAhADjwsA"
+  },
+  {
+   "name": "array_variance",
+   "source": "push 1\npush 3\narray 2\narray_variance\nprint\nhalt",
+   "glyphs": " 1\n 3\n 2\n\n\n",
+   "expected": [
+    1.0
+   ],
+   "nub_base64": "Vk02AgACAAYBAAEBEAKQCwA=",
+   "nub_sha256": "511f5391c5028cf2707de5469430781923c3a0b5070484835acf37ba5e01c5cb",
+   "id": 272,
+   "codepoint": "U+E110",
+   "canonical": "array_variance",
+   "geometry": false,
+   "raw": "Vk02AgACAAYBAAEBEAKQCwA="
+  },
+  {
+   "name": "dot3",
+   "source": "push 1\npush 2\npush 3\npush 4\npush 5\npush 6\ndot3\nprint\nhalt",
+   "glyphs": " 1\n 2\n 3\n 4\n 5\n 6\n\n\n",
+   "expected": [
+    32.0
+   ],
+   "nub_base64": "Vk02BgACAAQABgAIAAoADAEAAQEBAgEDAQQBBZELAA==",
+   "nub_sha256": "5049562113a9da9f55b44f4b4967b0e40f5a75e793c4ce0ad0782c217470ec74",
+   "id": 273,
+   "codepoint": "U+E111",
+   "canonical": "dot3",
+   "geometry": false,
+   "raw": "Vk02BgACAAQABgAIAAoADAEAAQEBAgEDAQQBBZELAA=="
+  },
+  {
+   "name": "relu",
+   "source": "push -3\nrelu\nprint\nhalt",
+   "glyphs": " -3\n\n\n",
+   "expected": [
+    0.0
+   ],
+   "nub_base64": "Vk02AQAFAQCSCwA=",
+   "nub_sha256": "cf87ee8e0f39060047b5c6aebbf69699e6ce50d531dca6715919371096522602",
+   "id": 274,
+   "codepoint": "U+E112",
+   "canonical": "relu",
+   "geometry": false,
+   "raw": "Vk02AQAFAQCSCwA="
+  },
+  {
+   "name": "sigmoid",
+   "source": "push 0\nsigmoid\nprint\nhalt",
+   "glyphs": " 0\n\n\n",
+   "expected": [
+    0.5
+   ],
+   "nub_base64": "Vk02AQAAAQCTCwA=",
+   "nub_sha256": "53dfc54f137de53eb0eae719a443eb352667c5c2c30af05b497c5a0a8a70143d",
+   "id": 275,
+   "codepoint": "U+E113",
+   "canonical": "sigmoid",
+   "geometry": false,
+   "raw": "Vk02AQAAAQCTCwA="
+  },
+  {
+   "name": "cross3",
+   "source": "push 1\npush 0\npush 0\narray 3\npush 0\npush 1\npush 0\narray 3\ncross3\npush 2\nindex\nprint\nhalt",
+   "glyphs": " 1\n 0\n 0\n 3\n 0\n 1\n 0\n 3\n\n 2\n\n\n",
+   "expected": [
+    1.0
+   ],
+   "nub_base64": "Vk02AwACAAAABAEAAQEBARADAQEBAAEBEAOUAQIRCwA=",
+   "nub_sha256": "0587b741b9f011d9f9f40a61c434af4aac9a4b48cab06895288bd7d243827471",
+   "id": 276,
+   "codepoint": "U+E114",
+   "canonical": "cross3",
+   "geometry": false,
+   "raw": "Vk02AwACAAAABAEAAQEBARADAQEBAAEBEAOUAQIRCwA="
+  },
+  {
+   "name": "normalize3",
+   "source": "push 3\npush 4\npush 0\narray 3\nnormalize3\npush 0\nindex\nprint\nhalt",
+   "glyphs": " 3\n 4\n 0\n 3\n\n 0\n\n\n",
+   "expected": [
+    0.6
+   ],
+   "nub_base64": "Vk02AwAGAAgAAAEAAQEBAhADlQECEQsA",
+   "nub_sha256": "81ce8de8efcd1eb890ccad5c36f9da55a0ab8f7b75a633cbd665534118accad8",
+   "id": 277,
+   "codepoint": "U+E115",
+   "canonical": "normalize3",
+   "geometry": false,
+   "raw": "Vk02AwAGAAgAAAEAAQEBAhADlQECEQsA"
+  },
+  {
+   "name": "matmul",
+   "source": "push 2\npush 3\narray 2\narray 1\npush 4\narray 1\npush 5\narray 1\narray 2\nmatmul\npush 0\nindex\npush 0\nindex\nprint\nhalt",
+   "glyphs": " 2\n 3\n 2\n 1\n 4\n 1\n 5\n 1\n 2\n\n 0\n\n 0\n\n\n",
+   "expected": [
+    23.0
+   ],
+   "nub_base64": "Vk02BQAEAAYACAAKAAABAAEBEAIQAQECEAEBAxABEAKWAQQRAQQRCwA=",
+   "nub_sha256": "bed35735541d2df3fa3551d2642f62a127c8243fc565668ee0473749754c5d1c",
+   "id": 278,
+   "codepoint": "U+E116",
+   "canonical": "matmul",
+   "geometry": false,
+   "raw": "Vk02BQAEAAYACAAKAAABAAEBEAIQAQECEAEBAxABEAKWAQQRAQQRCwA="
+  },
+  {
+   "name": "transpose",
+   "source": "push 1\npush 2\narray 2\npush 3\npush 4\narray 2\narray 2\ntranspose\npush 0\nindex\npush 1\nindex\nprint\nhalt",
+   "glyphs": " 1\n 2\n 2\n 3\n 4\n 2\n 2\n\n 0\n\n 1\n\n\n",
+   "expected": [
+    3.0
+   ],
+   "nub_base64": "Vk02BQACAAQABgAIAAABAAEBEAIBAgEDEAIQApcBBBEBABELAA==",
+   "nub_sha256": "52694808fd504d5c7f863c7afd2f45bc0bb30397fce11b04738adaedd31ec4f4",
+   "id": 279,
+   "codepoint": "U+E117",
+   "canonical": "transpose",
+   "geometry": false,
+   "raw": "Vk02BQACAAQABgAIAAABAAEBEAIBAgEDEAIQApcBBBEBABELAA=="
+  },
+  {
+   "name": "softmax",
+   "source": "push 2\npush 2\narray 2\nsoftmax\npush 1\nindex\nprint\nhalt",
+   "glyphs": " 2\n 2\n 2\n\n 1\n\n\n",
+   "expected": [
+    0.5
+   ],
+   "nub_base64": "Vk02AgAEAAIBAAEAEAKYAQERCwA=",
+   "nub_sha256": "eb6b2cefedc3d49ea768dbc9beecea3d669fde817e44da0bdd4b8ee852d4c18b",
+   "id": 280,
+   "codepoint": "U+E118",
+   "canonical": "softmax",
+   "geometry": false,
+   "raw": "Vk02AgAEAAIBAAEAEAKYAQERCwA="
+  },
+  {
+   "name": "arc:relu-square",
+   "source": "push 4\narc:relu-square\nprint\nhalt",
+   "glyphs": " 4\n\n\n",
+   "expected": [
+    16.0
+   ],
+   "nub_base64": "Vk02AQAIAQCZCwA=",
+   "nub_sha256": "e38bc8d6a9bff5ee302229f43963f099aa95160dd99112397fc9de9872070c20",
+   "id": 281,
+   "codepoint": "U+E119",
+   "canonical": "arc:relu-square",
+   "geometry": false,
+   "raw": "Vk02AQAIAQCZCwA="
+  },
+  {
+   "name": "arc:square-sqrt",
+   "source": "push -3\narc:square-sqrt\nprint\nhalt",
+   "glyphs": " -3\n\n\n",
+   "expected": [
+    3.0
+   ],
+   "nub_base64": "Vk02AQAFAQCaCwA=",
+   "nub_sha256": "b93aff0d477461a004af3b7adffe39310349abfde634adfd4c09e7b6e5db000c",
+   "id": 282,
+   "codepoint": "U+E11A",
+   "canonical": "arc:square-sqrt",
+   "geometry": false,
+   "raw": "Vk02AQAFAQCaCwA="
+  },
+  {
+   "name": "wave:sum3-relu",
+   "source": "push 2\npush -5\npush 1\nwave:sum3-relu\nprint\nhalt",
+   "glyphs": " 2\n -5\n 1\n\n\n",
+   "expected": [
+    0.0
+   ],
+   "nub_base64": "Vk02AwAEAAkAAgEAAQEBApsLAA==",
+   "nub_sha256": "06900c140460ab68d209f7613fb442185a1e8edc785e3f66ab12d12ab5e95c22",
+   "id": 283,
+   "codepoint": "U+E11B",
+   "canonical": "wave:sum3-relu",
+   "geometry": false,
+   "raw": "Vk02AwAEAAkAAgEAAQEBApsLAA=="
+  },
+  {
+   "name": "wave:dot3-relu",
+   "source": "push 1\npush 2\npush 3\npush 4\npush 5\npush 6\nwave:dot3-relu\nprint\nhalt",
+   "glyphs": " 1\n 2\n 3\n 4\n 5\n 6\n\n\n",
+   "expected": [
+    32.0
+   ],
+   "nub_base64": "Vk02BgACAAQABgAIAAoADAEAAQEBAgEDAQQBBZwLAA==",
+   "nub_sha256": "c55465a697f6457aee636c05d13ee4287449a69195558461aacbbcba859a71e2",
+   "id": 284,
+   "codepoint": "U+E11C",
+   "canonical": "wave:dot3-relu",
+   "geometry": false,
+   "raw": "Vk02BgACAAQABgAIAAoADAEAAQEBAgEDAQQBBZwLAA=="
+  },
+  {
+   "name": "ring:mean-relu",
+   "source": "push 2\npush 4\npush 6\narray 3\nring:mean-relu\nprint\nhalt",
+   "glyphs": " 2\n 4\n 6\n 3\n\n\n",
+   "expected": [
+    4.0
+   ],
+   "nub_base64": "Vk02AwAEAAgADAEAAQEBAhADnQsA",
+   "nub_sha256": "9cc080e7b736c8efbaeff5b760b3acf41be1fc7cd09d589e3a80f36902d607c6",
+   "id": 285,
+   "codepoint": "U+E11D",
+   "canonical": "ring:mean-relu",
+   "geometry": false,
+   "raw": "Vk02AwAEAAgADAEAAQEBAhADnQsA"
+  },
+  {
+   "name": "triangle:horizontal",
+   "source": "push -5\ntriangle:horizontal\nprint\nhalt",
+   "glyphs": " -5\n\n\n",
+   "expected": [
+    25
+   ],
+   "nub_base64": "Vk02AQAJAQCACwA=",
+   "nub_sha256": "7101b3bd1dac0f443c4bd1b10fe421da9407bd515f999dac04085198e4796ac1",
+   "id": 256,
+   "codepoint": "U+E100",
+   "canonical": "square",
+   "geometry": true,
+   "raw": "Vk02AQAJAQCACwA="
+  },
+  {
+   "name": "triangle:vertical",
+   "source": "push 3\npush 4\ntriangle:vertical\nprint\nhalt",
+   "glyphs": " 3\n 4\n\n\n",
+   "expected": [
+    5.0
+   ],
+   "nub_base64": "Vk02AgAGAAgBAAEBgQsA",
+   "nub_sha256": "a7c44093f3e8911d74495c058fb8ace7848435b9590f132228f7f5cd1fa9ebf4",
+   "id": 257,
+   "codepoint": "U+E101",
+   "canonical": "hypot",
+   "geometry": true,
+   "raw": "Vk02AgAGAAgBAAEBgQsA"
+  },
+  {
+   "name": "triangle:diagonal",
+   "source": "push 2\npush 3\npush 4\ntriangle:diagonal\nprint\nhalt",
+   "glyphs": " 2\n 3\n 4\n\n\n",
+   "expected": [
+    9
+   ],
+   "nub_base64": "Vk02AwAEAAYACAEAAQEBAoILAA==",
+   "nub_sha256": "25ee061c5114647e142c118cc6004887d6b4ab7db0da4081efde7f454d570a7d",
+   "id": 258,
+   "codepoint": "U+E102",
+   "canonical": "sum3",
+   "geometry": true,
+   "raw": "Vk02AwAEAAYACAEAAQEBAoILAA=="
+  },
+  {
+   "name": "triangle:cross",
+   "source": "push 4\npush 8\ntriangle:cross\nprint\nhalt",
+   "glyphs": " 4\n 8\n\n\n",
+   "expected": [
+    6.0
+   ],
+   "nub_base64": "Vk02AgAIABABAAEBgwsA",
+   "nub_sha256": "205ecb2a32ec64d50c13cd53044aa85f1ba50370f0f9770f34f5841fcf02dde5",
+   "id": 259,
+   "codepoint": "U+E103",
+   "canonical": "mean2",
+   "geometry": true,
+   "raw": "Vk02AgAIABABAAEBgwsA"
+  },
+  {
+   "name": "triangle:ring",
+   "source": "push -9\ntriangle:ring\nprint\nhalt",
+   "glyphs": " -9\n\n\n",
+   "expected": [
+    9
+   ],
+   "nub_base64": "Vk02AQARAQCECwA=",
+   "nub_sha256": "bda2ce5b149911f83fb70f39b573247f3b219ea171b07a46140f142460ae5406",
+   "id": 260,
+   "codepoint": "U+E104",
+   "canonical": "abs",
+   "geometry": true,
+   "raw": "Vk02AQARAQCECwA="
+  },
+  {
+   "name": "square:horizontal",
+   "source": "push 3\npush 5\nsquare:horizontal\nprint\nhalt",
+   "glyphs": " 3\n 5\n\n\n",
+   "expected": [
+    3
+   ],
+   "nub_base64": "Vk02AgAGAAoBAAEBhQsA",
+   "nub_sha256": "c009b30443a10d66fd59f79e9d43f536d88385441550a63e959e26f7062a5b17",
+   "id": 261,
+   "codepoint": "U+E105",
+   "canonical": "min2",
+   "geometry": true,
+   "raw": "Vk02AgAGAAoBAAEBhQsA"
+  },
+  {
+   "name": "square:vertical",
+   "source": "push 3\npush 5\nsquare:vertical\nprint\nhalt",
+   "glyphs": " 3\n 5\n\n\n",
+   "expected": [
+    5
+   ],
+   "nub_base64": "Vk02AgAGAAoBAAEBhgsA",
+   "nub_sha256": "f72e88060cb1594d2429e36870ec666667a19bae12bc542e9d7bd4f2290f708a",
+   "id": 262,
+   "codepoint": "U+E106",
+   "canonical": "max2",
+   "geometry": true,
+   "raw": "Vk02AgAGAAoBAAEBhgsA"
+  },
+  {
+   "name": "square:diagonal",
+   "source": "push 10\npush 1\npush 7\nsquare:diagonal\nprint\nhalt",
+   "glyphs": " 10\n 1\n 7\n\n\n",
+   "expected": [
+    7
+   ],
+   "nub_base64": "Vk02AwAUAAIADgEAAQEBAocLAA==",
+   "nub_sha256": "1ed29e6c8f2ff866b71ffca2b645887d20a7e4ea68cb67801da56e63ce059b2d",
+   "id": 263,
+   "codepoint": "U+E107",
+   "canonical": "clamp",
+   "geometry": true,
+   "raw": "Vk02AwAUAAIADgEAAQEBAocLAA=="
+  },
+  {
+   "name": "square:cross",
+   "source": "push 0\npush 0\npush 3\npush 4\nsquare:cross\nprint\nhalt",
+   "glyphs": " 0\n 0\n 3\n 4\n\n\n",
+   "expected": [
+    5.0
+   ],
+   "nub_base64": "Vk02AwAAAAYACAEAAQABAQECiAsA",
+   "nub_sha256": "a491dc56c201db9535abc5d21c661709863f2f564c36dbf5a0f1c33329bc38b7",
+   "id": 264,
+   "codepoint": "U+E108",
+   "canonical": "distance2",
+   "geometry": true,
+   "raw": "Vk02AwAAAAYACAEAAQABAQECiAsA"
+  },
+  {
+   "name": "square:ring",
+   "source": "push \"hi\"\npush \"hi\"\nsquare:ring\nprint\nhalt",
+   "glyphs": " \"hi\"\n \"hi\"\n\n\n",
+   "expected": [
+    1
+   ],
+   "nub_base64": "Vk01AQECaGkBAAEAiQsA",
+   "nub_sha256": "e74edcb448647b615fac2f89d2ab909be9f14138c3d59f18c259fc6e73f31149",
+   "id": 265,
+   "codepoint": "U+E109",
+   "canonical": "text_equal",
+   "geometry": true,
+   "raw": "Vk01AQECaGkBAAEAiQsA"
+  },
+  {
+   "name": "pentagon:horizontal",
+   "source": "push 2\npush 4\npush 6\narray 3\npentagon:horizontal\nprint\nhalt",
+   "glyphs": " 2\n 4\n 6\n 3\n\n\n",
+   "expected": [
+    12.0
+   ],
+   "nub_base64": "Vk02AwAEAAgADAEAAQEBAhADigsA",
+   "nub_sha256": "82acb691e058043554b1a625a8273ae61e1d0246028b2ca3ad9d21ec58e61f52",
+   "id": 266,
+   "codepoint": "U+E10A",
+   "canonical": "array_sum",
+   "geometry": true,
+   "raw": "Vk02AwAEAAgADAEAAQEBAhADigsA"
+  },
+  {
+   "name": "pentagon:vertical",
+   "source": "push 1\npush 2\npush 3\npush 4\npentagon:vertical\nprint\nhalt",
+   "glyphs": " 1\n 2\n 3\n 4\n\n\n",
+   "expected": [
+    11.0
+   ],
+   "nub_base64": "Vk02BAACAAQABgAIAQABAQECAQOLCwA=",
+   "nub_sha256": "5eb72485ac440a5c22c0fc6f180e4f1669d385abe571b49a33753973c287b8bb",
+   "id": 267,
+   "codepoint": "U+E10B",
+   "canonical": "dot2",
+   "geometry": true,
+   "raw": "Vk02BAACAAQABgAIAQABAQECAQOLCwA="
+  },
+  {
+   "name": "pentagon:diagonal",
+   "source": "push 1\npush 1\npush 1\npush 3\npush 4\npush 7\npentagon:diagonal\nprint\nhalt",
+   "glyphs": " 1\n 1\n 1\n 3\n 4\n 7\n\n\n",
+   "expected": [
+    7.0
+   ],
+   "nub_base64": "Vk02BAACAAYACAAOAQABAAEAAQEBAgEDjAsA",
+   "nub_sha256": "797e19e7fda8aee3d08452ff8080add75d24901eead12259e6e1f9d58406d939",
+   "id": 268,
+   "codepoint": "U+E10C",
+   "canonical": "distance3",
+   "geometry": true,
+   "raw": "Vk02BAACAAYACAAOAQABAAEAAQEBAgEDjAsA"
+  },
+  {
+   "name": "pentagon:cross",
+   "source": "push 1\npush 2\npush 3\narray 3\npentagon:cross\nprint\nhalt",
+   "glyphs": " 1\n 2\n 3\n 3\n\n\n",
+   "expected": [
+    2.0
+   ],
+   "nub_base64": "Vk02AwACAAQABgEAAQEBAhADjQsA",
+   "nub_sha256": "087b9363ce39736fd30ed738a53b2a2843be48b98e3f6a9432b7078af5b1a392",
+   "id": 269,
+   "codepoint": "U+E10D",
+   "canonical": "array_mean",
+   "geometry": true,
+   "raw": "Vk02AwACAAQABgEAAQEBAhADjQsA"
+  },
+  {
+   "name": "pentagon:ring",
+   "source": "push 1\npush 2\npush 3\narray 3\npentagon:ring\nprint\nhalt",
+   "glyphs": " 1\n 2\n 3\n 3\n\n\n",
+   "expected": [
+    1.0
+   ],
+   "nub_base64": "Vk02AwACAAQABgEAAQEBAhADjgsA",
+   "nub_sha256": "06525bd27a99c66c5ab8c665f29166eb021479fab57ef1da769cc99d207e00e1",
+   "id": 270,
+   "codepoint": "U+E10E",
+   "canonical": "array_min",
+   "geometry": true,
+   "raw": "Vk02AwACAAQABgEAAQEBAhADjgsA"
+  },
+  {
+   "name": "hexagon:horizontal",
+   "source": "push 1\npush 2\npush 3\narray 3\nhexagon:horizontal\nprint\nhalt",
+   "glyphs": " 1\n 2\n 3\n 3\n\n\n",
+   "expected": [
+    3.0
+   ],
+   "nub_base64": "Vk02AwACAAQABgEAAQEBAhADjwsA",
+   "nub_sha256": "9c1348ccfa0c1ed3573bb3dfabd077d593d4bf52655370ea7efd714c91334fbd",
+   "id": 271,
+   "codepoint": "U+E10F",
+   "canonical": "array_max",
+   "geometry": true,
+   "raw": "Vk02AwACAAQABgEAAQEBAhADjwsA"
+  },
+  {
+   "name": "hexagon:vertical",
+   "source": "push 1\npush 3\narray 2\nhexagon:vertical\nprint\nhalt",
+   "glyphs": " 1\n 3\n 2\n\n\n",
+   "expected": [
+    1.0
+   ],
+   "nub_base64": "Vk02AgACAAYBAAEBEAKQCwA=",
+   "nub_sha256": "511f5391c5028cf2707de5469430781923c3a0b5070484835acf37ba5e01c5cb",
+   "id": 272,
+   "codepoint": "U+E110",
+   "canonical": "array_variance",
+   "geometry": true,
+   "raw": "Vk02AgACAAYBAAEBEAKQCwA="
+  },
+  {
+   "name": "hexagon:diagonal",
+   "source": "push 1\npush 2\npush 3\npush 4\npush 5\npush 6\nhexagon:diagonal\nprint\nhalt",
+   "glyphs": " 1\n 2\n 3\n 4\n 5\n 6\n\n\n",
+   "expected": [
+    32.0
+   ],
+   "nub_base64": "Vk02BgACAAQABgAIAAoADAEAAQEBAgEDAQQBBZELAA==",
+   "nub_sha256": "5049562113a9da9f55b44f4b4967b0e40f5a75e793c4ce0ad0782c217470ec74",
+   "id": 273,
+   "codepoint": "U+E111",
+   "canonical": "dot3",
+   "geometry": true,
+   "raw": "Vk02BgACAAQABgAIAAoADAEAAQEBAgEDAQQBBZELAA=="
+  },
+  {
+   "name": "hexagon:cross",
+   "source": "push -3\nhexagon:cross\nprint\nhalt",
+   "glyphs": " -3\n\n\n",
+   "expected": [
+    0.0
+   ],
+   "nub_base64": "Vk02AQAFAQCSCwA=",
+   "nub_sha256": "cf87ee8e0f39060047b5c6aebbf69699e6ce50d531dca6715919371096522602",
+   "id": 274,
+   "codepoint": "U+E112",
+   "canonical": "relu",
+   "geometry": true,
+   "raw": "Vk02AQAFAQCSCwA="
+  },
+  {
+   "name": "hexagon:ring",
+   "source": "push 0\nhexagon:ring\nprint\nhalt",
+   "glyphs": " 0\n\n\n",
+   "expected": [
+    0.5
+   ],
+   "nub_base64": "Vk02AQAAAQCTCwA=",
+   "nub_sha256": "53dfc54f137de53eb0eae719a443eb352667c5c2c30af05b497c5a0a8a70143d",
+   "id": 275,
+   "codepoint": "U+E113",
+   "canonical": "sigmoid",
+   "geometry": true,
+   "raw": "Vk02AQAAAQCTCwA="
+  },
+  {
+   "name": "octagon:horizontal",
+   "source": "push 1\npush 0\npush 0\narray 3\npush 0\npush 1\npush 0\narray 3\noctagon:horizontal\npush 2\nindex\nprint\nhalt",
+   "glyphs": " 1\n 0\n 0\n 3\n 0\n 1\n 0\n 3\n\n 2\n\n\n",
+   "expected": [
+    1.0
+   ],
+   "nub_base64": "Vk02AwACAAAABAEAAQEBARADAQEBAAEBEAOUAQIRCwA=",
+   "nub_sha256": "0587b741b9f011d9f9f40a61c434af4aac9a4b48cab06895288bd7d243827471",
+   "id": 276,
+   "codepoint": "U+E114",
+   "canonical": "cross3",
+   "geometry": true,
+   "raw": "Vk02AwACAAAABAEAAQEBARADAQEBAAEBEAOUAQIRCwA="
+  },
+  {
+   "name": "octagon:vertical",
+   "source": "push 3\npush 4\npush 0\narray 3\noctagon:vertical\npush 0\nindex\nprint\nhalt",
+   "glyphs": " 3\n 4\n 0\n 3\n\n 0\n\n\n",
+   "expected": [
+    0.6
+   ],
+   "nub_base64": "Vk02AwAGAAgAAAEAAQEBAhADlQECEQsA",
+   "nub_sha256": "81ce8de8efcd1eb890ccad5c36f9da55a0ab8f7b75a633cbd665534118accad8",
+   "id": 277,
+   "codepoint": "U+E115",
+   "canonical": "normalize3",
+   "geometry": true,
+   "raw": "Vk02AwAGAAgAAAEAAQEBAhADlQECEQsA"
+  },
+  {
+   "name": "octagon:diagonal",
+   "source": "push 2\npush 3\narray 2\narray 1\npush 4\narray 1\npush 5\narray 1\narray 2\noctagon:diagonal\npush 0\nindex\npush 0\nindex\nprint\nhalt",
+   "glyphs": " 2\n 3\n 2\n 1\n 4\n 1\n 5\n 1\n 2\n\n 0\n\n 0\n\n\n",
+   "expected": [
+    23.0
+   ],
+   "nub_base64": "Vk02BQAEAAYACAAKAAABAAEBEAIQAQECEAEBAxABEAKWAQQRAQQRCwA=",
+   "nub_sha256": "bed35735541d2df3fa3551d2642f62a127c8243fc565668ee0473749754c5d1c",
+   "id": 278,
+   "codepoint": "U+E116",
+   "canonical": "matmul",
+   "geometry": true,
+   "raw": "Vk02BQAEAAYACAAKAAABAAEBEAIQAQECEAEBAxABEAKWAQQRAQQRCwA="
+  },
+  {
+   "name": "octagon:cross",
+   "source": "push 1\npush 2\narray 2\npush 3\npush 4\narray 2\narray 2\noctagon:cross\npush 0\nindex\npush 1\nindex\nprint\nhalt",
+   "glyphs": " 1\n 2\n 2\n 3\n 4\n 2\n 2\n\n 0\n\n 1\n\n\n",
+   "expected": [
+    3.0
+   ],
+   "nub_base64": "Vk02BQACAAQABgAIAAABAAEBEAIBAgEDEAIQApcBBBEBABELAA==",
+   "nub_sha256": "52694808fd504d5c7f863c7afd2f45bc0bb30397fce11b04738adaedd31ec4f4",
+   "id": 279,
+   "codepoint": "U+E117",
+   "canonical": "transpose",
+   "geometry": true,
+   "raw": "Vk02BQACAAQABgAIAAABAAEBEAIBAgEDEAIQApcBBBEBABELAA=="
+  },
+  {
+   "name": "octagon:ring",
+   "source": "push 2\npush 2\narray 2\noctagon:ring\npush 1\nindex\nprint\nhalt",
+   "glyphs": " 2\n 2\n 2\n\n 1\n\n\n",
+   "expected": [
+    0.5
+   ],
+   "nub_base64": "Vk02AgAEAAIBAAEAEAKYAQERCwA=",
+   "nub_sha256": "eb6b2cefedc3d49ea768dbc9beecea3d669fde817e44da0bdd4b8ee852d4c18b",
+   "id": 280,
+   "codepoint": "U+E118",
+   "canonical": "softmax",
+   "geometry": true,
+   "raw": "Vk02AgAEAAIBAAEAEAKYAQERCwA="
+  }
+ ],
+ "programs": [
+  {
+   "name": "Signal.nu",
+   "source": "# Shape a signal\npush 7\narc:relu-square\nprint\n\n# Measure three samples\npush 4\npush 8\npush 12\narray 3\nring:mean-relu\nprint\nhalt\n",
+   "glyphs": "# Shape a signal\n 7\n\n\n\n# Measure three samples\n 4\n 8\n 12\n 3\n\n\n\n",
+   "expected": [
+    49.0,
+    8.0
+   ],
+   "nub_base64": "Vk02BAAOAAgAEAAYAQCZCwEBAQIBAxADnQsA",
+   "nub_sha256": "566b6c03ae84b96975dbc6925f8898d1ef09a002fd96c5e1976a1ebd00a8a74c",
+   "raw": "Vk02BAAOAAgAEAAYAQCZCwEBAQIBAxADnQsA"
+  },
+  {
+   "name": "Glyphs.nu",
+   "source": "# Choose Glyphs to read the command names.\n# Square 9 and take the square root of 64.\n 9\n\n\n 64\n\n\n\n",
+   "glyphs": "# Choose Glyphs to read the command names.\n# Square 9 and take the square root of 64.\n 9\n\n\n 64\n\n\n\n",
+   "expected": [
+    81,
+    8.0
+   ],
+   "nub_base64": "Vk02AgASAIABAQCACwEBGQsA",
+   "nub_sha256": "330126a4edce5c295c8c2eed32412dcfd99ad79edb28d9dd0f497b46d4466751",
+   "raw": "Vk02AgASAIABAQCACwEBGQsA"
+  },
+  {
+   "name": "Vector.nu",
+   "source": "# Two 3D vectors\npush 1\npush 2\npush 3\npush 4\npush 5\npush 6\nwave:dot3-relu\nprint\nhalt\n",
+   "glyphs": "# Two 3D vectors\n 1\n 2\n 3\n 4\n 5\n 6\n\n\n\n",
+   "expected": [
+    32.0
+   ],
+   "nub_base64": "Vk02BgACAAQABgAIAAoADAEAAQEBAgEDAQQBBZwLAA==",
+   "nub_sha256": "c55465a697f6457aee636c05d13ee4287449a69195558461aacbbcba859a71e2",
+   "raw": "Vk02BgACAAQABgAIAAoADAEAAQEBAgEDAQQBBZwLAA=="
+  },
+  {
+   "name": "Orbit.nu",
+   "source": "# Count down from five\npush 5\nstore 0\norbit:\nload 0\nprint\nload 0\npush 1\nsub\nstore 0\nload 0\njz done\njump orbit\ndone:\nhalt\n",
+   "glyphs": "# Count down from five\n 5\n 0\norbit:\n 0\n\n 0\n 1\n\n 0\n 0\n done\n orbit\ndone:\n\n",
+   "expected": [
+    5,
+    4,
+    3,
+    2,
+    1
+   ],
+   "nub_base64": "Vk02AgAKAAIBAAMAAgALAgABAQUDAAIADQsMAgA=",
+   "nub_sha256": "c60c257b685029a581723b965229a9af347cef7c795bcfc9f67b3cd4b8cb9666",
+   "raw": "Vk02AgAKAAIBAAMAAgALAgABAQUDAAIADQsMAgA="
+  },
+  {
+   "name": "Pulse.nu",
+   "source": "# Repeat a pulse 32 times\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\npush 3\narc:relu-square\nprint\nhalt\n",
+   "glyphs": "# Repeat a pulse 32 times\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n 3\n\n\n\n",
+   "expected": [
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0,
+    9.0
+   ],
+   "nub_base64": "TloxeNoL8zVjZGBjZJjJPZCYAQCxmBWB",
+   "nub_sha256": "0c1313c30fbdef5278f4635845420181e672173a52b763051230da9ac398d8dd",
+   "raw": "Vk02AQAGAQCZCwEAmQsBAJkLAQCZCwEAmQsBAJkLAQCZCwEAmQsBAJkLAQCZCwEAmQsBAJkLAQCZCwEAmQsBAJkLAQCZCwEAmQsBAJkLAQCZCwEAmQsBAJkLAQCZCwEAmQsBAJkLAQCZCwEAmQsBAJkLAQCZCwEAmQsBAJkLAQCZCwEAmQsA"
+  }
+ ],
+ "policies": [
+  {
+   "name": "Antivirus.nu",
+   "source": "# nu_ Guard  /  generate fixed scanner policies or explain a local status\n# @input mode\npush \"status\"\nstore 0\nload 0\npush \"scanner\"\ntext_equal\njz update\npush \"# nu_ Guard / local Unix socket only\"\nprint\npush \"Foreground yes\"\nprint\npush \"User nuav\"\nprint\npush \"LocalSocket /run/nu-guard/clamd.sock\"\nprint\npush \"LocalSocketMode 660\"\nprint\npush \"FixStaleSocket yes\"\nprint\npush \"DatabaseDirectory /var/lib/nu-definitions\"\nprint\npush \"OfficialDatabaseOnly yes\"\nprint\npush \"SelfCheck 300\"\nprint\npush \"ConcurrentDatabaseReload no\"\nprint\npush \"TemporaryDirectory /tmp\"\nprint\npush \"LogTime yes\"\nprint\npush \"LogClean no\"\nprint\npush \"VirusEvent /usr/bin/touch /var/lib/nu-events/detected\"\nprint\npush \"AlertExceedsMax yes\"\nprint\npush \"ExtendedDetectionInfo no\"\nprint\npush \"MaxThreads 3\"\nprint\npush \"MaxQueue 18\"\nprint\npush \"MaxScanTime 90000\"\nprint\npush \"MaxScanSize 512M\"\nprint\npush \"MaxFileSize 256M\"\nprint\npush \"StreamMaxLength 256M\"\nprint\npush \"MaxFiles 10000\"\nprint\npush \"MaxRecursion 17\"\nprint\npush \"Bytecode yes\"\nprint\npush \"BytecodeSecurity TrustSigned\"\nprint\npush \"BytecodeUnsigned no\"\nprint\npush \"ScanArchive yes\"\nprint\npush \"ScanPE yes\"\nprint\npush \"ScanELF yes\"\nprint\npush \"ScanPDF yes\"\nprint\npush \"ScanOLE2 yes\"\nprint\npush \"ScanHTML yes\"\nprint\npush \"ScanMail yes\"\nprint\npush \"PhishingSignatures yes\"\nprint\npush \"PhishingScanURLs yes\"\nprint\npush \"FollowDirectorySymlinks no\"\nprint\npush \"FollowFileSymlinks no\"\nprint\npush \"OnAccessIncludePath /home\"\nprint\npush \"OnAccessIncludePath /media\"\nprint\npush \"OnAccessExcludeUname nuav\"\nprint\npush \"OnAccessMaxFileSize 100M\"\nprint\npush \"OnAccessMaxThreads 3\"\nprint\npush \"OnAccessPrevention yes\"\nprint\npush \"OnAccessDenyOnError no\"\nprint\npush \"OnAccessRetryAttempts 1\"\nprint\nhalt\nupdate:\nload 0\npush \"update\"\ntext_equal\njz status\npush \"# Update from the official signature distribution service.\"\nprint\npush \"DatabaseOwner nudb\"\nprint\npush \"DatabaseDirectory /var/lib/nu-definitions\"\nprint\npush \"DatabaseMirror database.clamav.net\"\nprint\npush \"Checks 6\"\nprint\npush \"ScriptedUpdates yes\"\nprint\npush \"TestDatabases yes\"\nprint\npush \"Bytecode yes\"\nprint\npush \"MaxAttempts 2\"\nprint\npush \"ConnectTimeout 20\"\nprint\npush \"ReceiveTimeout 100\"\nprint\npush \"LogTime yes\"\nprint\nhalt\nstatus:\nload 0\npush \"status\"\ntext_equal\njz unknown\n# @input running\npush 0\njz unavailable\n# @input watching\npush 0\njz inactive\n# @input automatic\npush 0\njz disabled\n# @input current\npush 0\njz stale\n# @input engine\npush 0\njz check\npush \"File protection active and update checks current.\"\nprint\nhalt\n\nunavailable:\npush \"Scanner starting or unavailable. Check the service before opening downloads.\"\nprint\nhalt\ninactive:\npush \"On-access protection is off. Check the file watcher.\"\nprint\nhalt\ndisabled:\npush \"Automatic checks are off. Review the update timers.\"\nprint\nhalt\nstale:\npush \"Confirm signature updates on a trusted network.\"\nprint\nhalt\ncheck:\npush \"Confirm the current LTS engine and its support window.\"\nprint\nhalt\nunknown:\npush \"Unrecognised antivirus request.\"\nprint\nhalt\n",
+   "count": 1
+  },
+  {
+   "name": "Audit.nu",
+   "source": "# nu_ OS   /   release policy evaluated against the actual image reports\n# Empty inputs fail closed so the Studio preview cannot approve an image.\n# @input edition\npush \"Open\"\nstore 0\n# @input packages\npush 0\nstore 1\n# @input firmware\npush 0\nstore 2\n# @input foreign\npush 0\nstore 3\n# @input programs\npush 0\nstore 4\n# @input mismatch\npush 0\nstore 5\n# @input bios\npush 0\nstore 6\n# @input uefi\npush 0\nstore 7\n# @input hybrid\npush 0\nstore 8\n# @input verified\npush 0\nstore 9\n\nload 1\npush 1000\nge\njz packages\nload 3\npush 0\neq\njz foreign\nload 0\npush \"Open\"\ntext_equal\njz hardware\nload 2\npush 0\neq\njz firmware\njump trace\n\nhardware:\nload 0\npush \"Hardware\"\ntext_equal\njz edition\nload 2\npush 0\ngt\njz firmware\n\ntrace:\nload 4\npush 13\neq\njz programs\nload 5\npush 0\neq\njz programs\nload 6\nload 7\nmul\nload 8\nmul\npush 1\neq\njz boot\nload 9\npush 1\neq\njz digest\npush \"Accept \"\nload 0\nadd\nprint\nhalt\n\npackages:\npush \"Incomplete package inventory\"\nprint\nhalt\nforeign:\npush \"Unexpected package section\"\nprint\nhalt\nfirmware:\npush \"Firmware does not match edition\"\nprint\nhalt\nedition:\npush \"Unknown edition\"\nprint\nhalt\nprograms:\npush \"OS program trace incomplete\"\nprint\nhalt\nboot:\npush \"Incomplete hybrid boot records\"\nprint\nhalt\ndigest:\npush \"Image checksum mismatch\"\nprint\nhalt\n",
+   "count": 1
+  },
+  {
+   "name": "Boot.nu",
+   "source": "# nu_ OS   /   shared boot entries for GRUB and ISOLINUX\n# @input loader\npush \"grub\"\nstore 0\nload 0\npush \"grub\"\ntext_equal\nload 0\npush \"bios\"\ntext_equal\nadd\njz invalid\n\nload 0\npush \"live\"\npush \"l\"\npush \"Try or install nu_ OS\"\npush \"quiet splash\"\ncall entry\nload 0\npush \"verify\"\npush \"v\"\npush \"Check the installation media\"\npush \"verify-checksums\"\ncall entry\nload 0\npush \"basic\"\npush \"g\"\npush \"Basic graphics\"\npush \"nomodeset\"\ncall entry\nload 0\npush \"grub\"\ntext_equal\njz done\npush \"menuentry \\\"Restart the computer\\\" {\"\nprint\npush \"    reboot\"\nprint\npush \"}\"\nprint\npush \"menuentry \\\"Power off\\\" {\"\nprint\npush \"    halt\"\nprint\npush \"}\"\nprint\ndone:\nhalt\n\ninvalid:\npush \"Unknown bootloader\"\nprint\nhalt\n\nentry:\nstore 4\nstore 3\nstore 2\nstore 1\nstore 0\npush \"boot=live components username=nu hostname=nu-live apparmor=1 security=apparmor init_on_alloc=1 init_on_free=1 slab_nomerge page_alloc.shuffle=1 randomize_kstack_offset=on \"\nload 4\nadd\nstore 4\nload 0\npush \"grub\"\ntext_equal\njz bios\npush \"menuentry \\\"\"\nload 3\nadd\npush \"\\\" --hotkey=\"\nadd\nload 2\nadd\npush \" {\"\nadd\nprint\npush \"    unset theme\"\nprint\npush \"    clear\"\nprint\npush \"    echo \\\"  Starting nu_ OS...\\\"\"\nprint\npush \"    linux /live/vmlinuz \"\nload 4\nadd\npush \" findiso=${iso_path}\"\nadd\nprint\npush \"    initrd /live/initrd.img\"\nprint\npush \"}\"\nprint\nret\n\nbios:\npush \"label \"\nload 1\nadd\nprint\npush \"    menu label ^\"\nload 3\nadd\nprint\nload 1\npush \"live\"\ntext_equal\njz options\npush \"    menu default\"\nprint\noptions:\npush \"    linux /live/vmlinuz\"\nprint\npush \"    initrd /live/initrd.img\"\nprint\npush \"    append \"\nload 4\nadd\nprint\nret\n",
+   "count": 27
+  },
+  {
+   "name": "Build.nu",
+   "source": "# nu_ OS   /   Offline build\n# Choose All, Open or Hardware.\n# @input edition\npush \"All\"\nstore 0\n# @input threads\npush 6\nstore 1\n# @input memory\npush 4352\nstore 2\n\nload 0\npush \"Open\"\ntext_equal\nload 0\npush \"All\"\ntext_equal\nadd\nstore 3\nload 0\npush \"Hardware\"\ntext_equal\nload 0\npush \"All\"\ntext_equal\nadd\nstore 4\nload 3\nload 4\nadd\njz invalid\n\n# Reserve one CPU for Windows.\nload 1\npush 1\nsub\npush 1\npush 6\nclamp\nprint\nload 2\npush 4096\npush 6144\nclamp\nprint\n\npush \"verify-inputs\"\nprint\npush \"prepare-base\"\nprint\npush \"test-language\"\nprint\nload 3\njz hardware\npush \"Open\"\ncall image\nhardware:\nload 4\njz package\npush \"Hardware\"\ncall image\npackage:\npush \"package-vm\"\nprint\npush \"verify-bundle\"\nprint\nhalt\n\nimage:\nstore 0\npush \"assemble \"\nload 0\nadd\nprint\npush \"audit \"\nload 0\nadd\nprint\nret\n\ninvalid:\npush \"Unknown edition\"\nprint\nhalt\n",
+   "count": 11
+  },
+  {
+   "name": "Edition.nu",
+   "source": "# nu_ OS   /   edition, kernel, firmware and update sources\n# @input edition\npush \"Open\"\nstore 0\npush \"main\"\nstore 1\nload 0\npush \"Open\"\ntext_equal\njz hardware\npush \"remove-firmware\"\nprint\njump release\nhardware:\nload 0\npush \"Hardware\"\ntext_equal\njz invalid\nload 1\npush \" non-free-firmware\"\nadd\nstore 1\npush \"keep-firmware\"\nprint\n\nrelease:\npush \"6.12.122+deb13-amd64\"\nprint\npush \"nu_OS_2.0-rc3_\"\nload 0\nadd\npush \"_amd64.iso\"\nadd\nprint\npush \"nu_ OS 2.0 RC3 \"\nload 0\nadd\npush \" amd64 / Debian 13.8\"\nadd\nprint\n\npush \"debian trixie \"\npush \"debian trixie-updates \"\npush \"debian-security trixie-security \"\narray 3\nstore 2\npush 0\nstore 3\nnext:\npush \"deb [signed-by=/usr/share/keyrings/debian-archive-keyring.gpg] https://deb.debian.org/\"\nload 2\nload 3\nindex\nadd\nload 1\nadd\nprint\nload 3\npush 1\nadd\nstore 3\nload 3\nload 2\nlen\nlt\njz done\njump next\ndone:\nhalt\n\ninvalid:\npush \"Unknown edition\"\nprint\nhalt\n",
+   "count": 7
+  },
+  {
+   "name": "Firewall.nu",
+   "source": "# nu_ OS   /   dual-stack desktop firewall\n# @input dhcp\npush 1\nstore 0\npush \"#!/usr/sbin/nft -f\"\nprint\npush \"# A desktop host. Leave unrelated tables alone when reloading this file.\"\nprint\npush \"table inet nu_filter\"\nprint\npush \"flush table inet nu_filter\"\nprint\npush \"table inet nu_filter {\"\nprint\npush \"input\"\npush \"drop\"\ncall chain\npush \"    iifname \\\"lo\\\" accept\"\nprint\npush \"    ct state invalid drop\"\nprint\npush \"    ct state established,related accept\"\nprint\npush \"    ip protocol icmp icmp type { destination-unreachable, time-exceeded, parameter-problem } accept\"\nprint\npush \"    meta l4proto ipv6-icmp accept\"\nprint\nload 0\njz end_input\npush \"    udp sport 67 udp dport 68 accept\"\nprint\npush \"    ip6 saddr fe80::/10 udp sport 547 udp dport 546 accept\"\nprint\nend_input:\npush \"    counter drop\"\nprint\npush \"  }\"\nprint\npush \"forward\"\npush \"drop\"\ncall chain\npush \"  }\"\nprint\npush \"output\"\npush \"accept\"\ncall chain\npush \"  }\"\nprint\npush \"}\"\nprint\nhalt\n\nchain:\nstore 1\nstore 0\npush \"  chain \"\nload 0\nadd\npush \" {\"\nadd\nprint\npush \"    type filter hook \"\nload 0\nadd\npush \" priority filter; policy \"\nadd\nload 1\nadd\npush \";\"\nadd\nprint\nret\n",
+   "count": 23
+  },
+  {
+   "name": "Guard.nu",
+   "source": "# nu_ OS  /  prioritise live observations, never apply changes\n# A value of 1 means the helper confirmed the condition locally.\n# @input live\npush 1\njz firewall\npush \"Live session. Use an encrypted installation for persistent work.\"\nprint\nhalt\n\nfirewall:\n# @input filter_active\npush 0\njz network\n# @input profiles\npush 0\njz confinement\n# @input boot_verified\npush 0\njz boot\n# @input disk_private\npush 0\njz disk\n# @input swap_private\npush 0\njz swap\n# @input updates_enabled\npush 0\njz timer\n# @input indexes_fresh\npush 0\njz refresh\n# @input restart_clear\npush 0\njz reboot\n# @input antivirus\npush 0\njz scan\npush \"These checks passed. Run sudo nu-verify --strict for administrator checks.\"\nprint\nhalt\n\nscan:\npush \"Open Guard to check the antivirus and confirm updates.\"\nprint\nhalt\nnetwork:\npush \"Keep the network disconnected until the firewall is active.\"\nprint\nhalt\nconfinement:\npush \"AppArmor is unconfirmed. Check service and profile status.\"\nprint\nhalt\nboot:\npush \"Use Secure Boot with enrolled firmware. Check the original media first.\"\nprint\nhalt\ndisk:\npush \"The root volume needs verified encryption. Back up files before reinstalling.\"\nprint\nhalt\nswap:\npush \"Swap protection needs review. Use encrypted swap or disable swap on disk.\"\nprint\nhalt\ntimer:\npush \"Check the automatic security update service and both APT timers.\"\nprint\nhalt\nrefresh:\npush \"Update the signed package indexes. Connect to a trusted network first.\"\nprint\nhalt\nreboot:\npush \"Save your work and restart to apply pending updates.\"\nprint\nhalt\n",
+   "count": 1
+  },
+  {
+   "name": "Health.nu",
+   "source": "# nu_ OS   /   explain the first system condition that needs attention\n# @input live\npush 0\nstore 0\n# @input firewall\npush \"Active\"\nstore 1\n# @input apparmor\npush \"Active\"\nstore 2\n# @input updates\npush \"Enabled\"\nstore 3\n# @input secure\npush \"On\"\nstore 4\n\nload 1\npush \"Active\"\ntext_equal\njz firewall\nload 2\npush \"Active\"\ntext_equal\njz apparmor\nload 0\njz installed\npush \"Live changes disappear at shutdown. Install to keep your files and receive updates.\"\nprint\nhalt\ninstalled:\nload 3\npush \"Enabled\"\ntext_equal\njz updates\nload 4\npush \"On\"\ntext_equal\njz firmware\npush \"Secure Boot is on. Check firewall rules and enforced profiles with sudo nu-verify.\"\nprint\nhalt\nfirmware:\npush \"Secure Boot is not confirmed. Check UEFI settings. Run nu-verify for system checks.\"\nprint\nhalt\nfirewall:\npush \"Firewall activity is unconfirmed. Keep networking off and check sudo nu-verify.\"\nprint\nhalt\napparmor:\npush \"AppArmor activity is unconfirmed. Run sudo nu-verify to check loaded profiles.\"\nprint\nhalt\nupdates:\npush \"Automatic updates are unconfirmed. Check the update timer and run Updates.\"\nprint\nhalt\n",
+   "count": 1
+  },
+  {
+   "name": "Kernel.nu",
+   "source": "# nu_ OS   /   kernel settings for local users and network interfaces\npush \"# Local information disclosure and memory protection\"\nprint\npush \"kernel.dmesg_restrict = 1\"\nprint\npush \"kernel.kptr_restrict = 2\"\nprint\npush \"kernel.randomize_va_space = 2\"\nprint\npush \"kernel.yama.ptrace_scope = 1\"\nprint\npush \"kernel.unprivileged_bpf_disabled = 2\"\nprint\npush \"kernel.perf_event_paranoid = 3\"\nprint\npush \"fs.protected_hardlinks = 1\"\nprint\npush \"fs.protected_symlinks = 1\"\nprint\npush \"fs.protected_fifos = 2\"\nprint\npush \"fs.protected_regular = 2\"\nprint\npush \"fs.suid_dumpable = 0\"\nprint\n\npush \"net.ipv4.conf.\"\npush \"accept_redirects\"\ncall setting\npush \"net.ipv4.conf.\"\npush \"send_redirects\"\ncall setting\npush \"net.ipv4.conf.\"\npush \"accept_source_route\"\ncall setting\npush \"net.ipv6.conf.\"\npush \"accept_redirects\"\ncall setting\npush \"net.ipv6.conf.\"\npush \"accept_source_route\"\ncall setting\npush \"net.ipv4.tcp_syncookies = 1\"\nprint\npush \"kernel.sysrq = 0\"\nprint\npush \"kernel.kexec_load_disabled = 1\"\nprint\npush \"net.core.bpf_jit_harden = 2\"\nprint\npush \"net.ipv4.conf.all.rp_filter = 2\"\nprint\npush \"net.ipv4.conf.default.rp_filter = 2\"\nprint\npush \"net.ipv4.tcp_rfc1337 = 1\"\nprint\npush \"net.ipv4.ip_forward = 0\"\nprint\npush \"net.ipv6.conf.all.forwarding = 0\"\nprint\nhalt\n\nsetting:\nstore 1\nstore 0\nload 0\npush \"all.\"\nadd\nload 1\nadd\npush \" = 0\"\nadd\nprint\nload 0\npush \"default.\"\nadd\nload 1\nadd\npush \" = 0\"\nadd\nprint\nret\n",
+   "count": 31
+  },
+  {
+   "name": "Privacy.nu",
+   "source": "# nu_ OS   /   operating system configuration generated before packaging\n# @input target\npush \"sudo\"\nstore 0\nload 0\npush \"sudo\"\ntext_equal\njz apt\npush \"Defaults env_reset,use_pty,!pwfeedback\"\nprint\npush \"Defaults timestamp_type=tty,timestamp_timeout=2,passwd_tries=3\"\nprint\npush \"Defaults umask=0077\"\nprint\nhalt\n\napt:\nload 0\npush \"apt\"\ntext_equal\njz limits\npush \"Acquire::AllowInsecureRepositories \\\"false\\\";\"\nprint\npush \"Acquire::AllowDowngradeToInsecureRepositories \\\"false\\\";\"\nprint\npush \"APT::Get::AllowUnauthenticated \\\"false\\\";\"\nprint\npush \"Acquire::Check-Valid-Until \\\"true\\\";\"\nprint\npush \"Acquire::Check-Date \\\"true\\\";\"\nprint\npush \"Acquire::https::Verify-Peer \\\"true\\\";\"\nprint\npush \"Acquire::https::Verify-Host \\\"true\\\";\"\nprint\npush \"APT::Update::Error-Mode \\\"any\\\";\"\nprint\nhalt\n\nlimits:\nload 0\npush \"limits\"\ntext_equal\njz unknown\npush \"* soft core 0\"\nprint\npush \"* hard core 0\"\nprint\npush \"root soft core 0\"\nprint\npush \"root hard core 0\"\nprint\nhalt\n\nunknown:\npush \"Unknown policy target\"\nprint\nhalt\n",
+   "count": 3
+  },
+  {
+   "name": "Services.nu",
+   "source": "# nu_ OS   /   startup policy\n# The first group is needed by live and installed systems.\n# @input installed\npush 0\nstore 0\npush \"enable nftables.service\"\nprint\npush \"enable apparmor.service\"\nprint\npush \"enable apt-daily.timer\"\nprint\npush \"enable apt-daily-upgrade.timer\"\nprint\npush \"enable unattended-upgrades.service\"\nprint\npush \"enable nu-scanner.service\"\nprint\npush \"enable nu-watch.service\"\nprint\npush \"enable nu-signatures.timer\"\nprint\npush \"enable nu-engine.timer\"\nprint\npush \"enable nu-guard.socket\"\nprint\nload 0\njz initial\nhalt\n\n# These features can be turned on later by the owner.\ninitial:\npush \"avahi-daemon.socket\"\npush \"avahi-daemon.service\"\npush \"cups.service\"\npush \"cups.socket\"\npush \"cups.path\"\npush \"cups-browsed.service\"\npush \"ModemManager.service\"\npush \"bluetooth.service\"\narray 8\nstore 1\npush 0\nstore 2\neach:\npush \"disable \"\nload 1\nload 2\nindex\nadd\nprint\nload 2\npush 1\nadd\nstore 2\nload 2\nload 1\nlen\nlt\njz done\njump each\ndone:\nhalt\n",
+   "count": 18
+  },
+  {
+   "name": "Weave.nu",
+   "source": "# nu_ OS   /   wallpaper geometry\n# Draw one band or up to twelve bands within the VM limits.\n# @input first\npush 0\nstore 0\n# @input count\npush 1\npush 1\npush 12\nclamp\nload 0\nadd\npush 168\nmin2\nstore 1\npush 6.283185307179586\nstore 2\n\nband:\nload 0\nload 1\nlt\njz done\nload 0\npush 168\ntrue_div\nload 2\nmul\nstore 3\npush 35\nload 3\ncos\nmul\nprint\npush 0\nstore 4\n\nsample:\nload 4\npush 120\ntrue_div\nload 2\nmul\nstore 5\n\n# Radius changes with both the sample and the band.\npush 285\npush 77\npush 3\nload 5\nmul\nload 3\nadd\ncos\nmul\nadd\npush 31\npush 2\nload 5\nmul\nload 3\nsub\nsin\nmul\nadd\nstore 6\n\n# x and y values for the desktop painter\nload 6\nload 5\ncos\nmul\npush 1.13\nmul\nprint\nload 6\nload 5\nsin\nmul\npush 0.83\nmul\npush 58\npush 2\nload 5\nmul\nload 3\nadd\nsin\nmul\nadd\nprint\nload 4\npush 1\nadd\nstore 4\nload 4\npush 121\nlt\njz advance\njump sample\n\nadvance:\nload 0\npush 1\nadd\nstore 0\njump band\ndone:\nhalt\n",
+   "count": 243
+  },
+  {
+   "name": "Workspace.nu",
+   "source": "# nu_ OS   /   desktop, dock and system applications\n# @input live\npush 1\nstore 0\npush \"[session]\"\nprint\nload 0\njz local\npush \"Live\"\nprint\npush \"Live session   /   Changes are temporary\"\nprint\npush \"Install nu_ OS\"\nprint\njump dock\nlocal:\npush \"Local\"\nprint\npush \"Your Linux workspace\"\nprint\npush \"Browse symbols\"\nprint\n\ndock:\npush \"[dock]\"\nprint\npush \"Files\"\nprint\npush \"Browser\"\nprint\npush \"Terminal\"\nprint\npush \"Writer\"\nprint\npush \"Settings\"\nprint\npush \"All apps\"\nprint\n\npush \"[Desktop]\"\nprint\npush \"Settings\"\nprint\npush \"Network\"\nprint\npush \"Display\"\nprint\npush \"Audio\"\nprint\npush \"Task manager\"\nprint\npush \"Disks\"\nprint\n\npush \"[Software & files]\"\nprint\npush \"Software\"\nprint\npush \"Updates\"\nprint\npush \"Backups\"\nprint\npush \"Passwords\"\nprint\npush \"Files\"\nprint\npush \"Terminal\"\nprint\n\npush \"[Applications]\"\nprint\npush \"Browser\"\nprint\npush \"Text editor\"\nprint\npush \"Writer\"\nprint\npush \"Calc\"\nprint\npush \"Music & video\"\nprint\npush \"Calculator\"\nprint\nhalt\n",
+   "count": 32
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "dictionary": {
+    "name": "python",
+    "version": 1,
+    "base": "f657c7c03a06127837557e16bd0fc16dc1fd4b282e707213726f75692fe05e5f",
+    "aliases": {
+      "print": 11,
+      "add": 4
+    }
+  },
+  "sha256": "e5f16651bdeed0bb119a3f22d45123417b3a253a4e55caab42e4e184abe082af"
+}
